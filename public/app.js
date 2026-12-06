@@ -99,6 +99,7 @@ function poolCount() {
 }
 
 let roomInfo = false;
+let watching = true;
 
 function compositionLine(composition) {
     if (!composition || !composition.got || !composition.got.total) return '';
@@ -957,6 +958,8 @@ function goBack() {
             return;
         }
         if (state && state.status === 'lobby') {
+            watching = false;
+            stopPolling();
             screen = 'home';
             render();
             return;
@@ -979,6 +982,7 @@ async function resumeSession() {
     if (!session) return;
     try {
         state = await call('GET', `/api/rooms/${session.code}/state?playerId=${encodeURIComponent(session.playerId)}&token=${encodeURIComponent(session.token)}`);
+        watching = true;
         screen = 'room';
         roomInfo = false;
         key = '';
@@ -1010,6 +1014,7 @@ async function createRoom(overrides = {}) {
         saveSession({ code: data.code, playerId: data.playerId, token: data.token, name: body.name, config: body });
         form.name = body.name;
         state = data.state;
+        watching = true;
         screen = 'room';
         ui = { bet: null, option: null, text: '' };
         key = '';
@@ -1039,6 +1044,7 @@ async function joinRoom() {
         const data = await call('POST', `/api/rooms/${code}/join`, body);
         saveSession({ code: data.code, playerId: data.playerId, token: data.token, name: body.name, config: null });
         state = data.state;
+        watching = true;
         screen = 'room';
         ui = { bet: null, option: null, text: '' };
         key = '';
@@ -1175,6 +1181,7 @@ function stopPolling() {
 
 async function tick() {
     if (!session || pollBusy) return;
+    if (!watching) return;
     pollBusy = true;
     try {
         const next = await call('GET', `/api/rooms/${session.code}/state?playerId=${encodeURIComponent(session.playerId)}&token=${encodeURIComponent(session.token)}`);
@@ -1201,6 +1208,7 @@ async function tick() {
         if (problem.message.includes('مفيش غرفة')) {
             saveSession(null);
             state = null;
+            watching = false;
             stopPolling();
             screen = 'home';
             error = 'الغرفة اتقفلت. اعمل غرفة جديدة.';

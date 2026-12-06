@@ -77,6 +77,17 @@ const shownCode = await host.$eval('.code-big', (node) => node.textContent.trim(
 check('صاحب الغرفة شايف نفس الكود', shownCode === code, shownCode);
 await shot(host, 'room-3-lobby-host');
 
+// back from the lobby goes home and STAYS home (the poll must not drag us back in)
+check('زرار الرجوع موجود في اللوبي', Boolean(await host.$('#back-go')));
+await host.click('#back-go');
+await sleep(400);
+check('الرجوع من اللوبي بيرجع للرئيسية', Boolean(await host.$('#join-go')));
+await sleep(2600);
+check('الرجوع من اللوبي بيفضل في الرئيسية والغرفة لسه مفتوحة', Boolean(await host.$('#join-go')) && Boolean(await host.$('#resume-room')));
+await host.click('#resume-room');
+await host.waitForSelector('.code-big', { timeout: 10000 });
+check('الرجوع للغرفة من الرئيسية بيرجع للوبي', Boolean(await host.$('#back-go')));
+
 const guest = await newPlayer();
 await guest.goto(`${BASE}/?code=${code}`, { waitUntil: 'networkidle2' });
 await guest.waitForSelector('#join-go');
