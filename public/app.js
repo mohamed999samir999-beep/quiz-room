@@ -16,7 +16,7 @@ let meta = null;
 let session = loadSession();
 let state = null;
 let screen = 'home';
-let form = { name: session?.name || '', code: '', category: 'all', level: 'mix', size: 20 };
+let form = { name: session?.name || '', code: '', category: 'all', level: 'mix', size: 20, timer: 30 };
 let ui = { bet: null, option: null, text: '' };
 let key = '';
 let error = '';
@@ -171,6 +171,15 @@ function renderCreate() {
         <p class="note">الجولة بتتقسم ${form.level === 'mix' ? '40% سهل و40% متوسط و20% صعب، وخُمس الأسئلة إجابة مكتوبة' : 'كلها على الصعوبة اللي اخترتها'}.</p>
         <p class="note">${short ? `البنك فيه ${available} سؤال بالاختيار ده دلوقتي، فالجولة هتكون ${effective} سؤال والباقي بيتكمل بأقرب حاجة متاحة.` : `الجولة ${effective} سؤال.`}</p>
     </div>
+    <div class="card">
+        <span class="label">وقت السؤال</span>
+        <div class="chips" id="timers">
+            ${[15, 20, 25, 30, 35, 45].map((seconds) => `
+                <button class="chip" data-timer="${seconds}" data-on="${form.timer === seconds}">${seconds} ثانية</button>
+            `).join('')}
+        </div>
+        <p class="note">لما الوقت يخلص، السؤال بيتحسب من غير إجابة ومفيش نقاط بتتخصم، والكشف بيظهر على طول.</p>
+    </div>
     <div class="btn-row">
         <button class="primary" id="create-go" ${busy ? 'disabled' : ''}>اعمل الغرفة واستلم الكود</button>
         <button class="ghost wide" data-go="home">رجوع</button>
@@ -239,6 +248,7 @@ function renderRoom() {
             <span class="label">تكوين الجولة</span>
             <p class="hint">${escapeHtml(compositionLine(state.composition))}</p>
             ${(state.composition?.notes || []).map((note) => `<p class="note">${escapeHtml(note)}</p>`).join('')}
+            <p class="note">وقت كل سؤال ${state.timerSeconds || 30} ثانية.</p>
         </div>
         <div class="card">
             <span class="label">اللاعبين (${state.players.length})</span>
@@ -262,6 +272,7 @@ function renderRoom() {
                 <span class="pill">${escapeHtml(state.question.category)}</span>
             </div>
             <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+            <p class="note center" data-live="clock"></p>
             <div class="card waiting">
                 <div class="big">✓</div>
                 <h2>جاوبت</h2>
@@ -296,6 +307,7 @@ function renderRoom() {
             <span class="pill">${escapeHtml(state.question.category)}</span>
         </div>
         <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+        <p class="note center" data-live="clock"></p>
         ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
         <h1 class="question">${escapeHtml(state.question.q)}</h1>
         <div class="card">
@@ -328,8 +340,8 @@ function renderRoom() {
         <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
         <div class="card">
             <div class="reveal-head">
-                <span class="mark ${mine?.right ? 'ok' : 'bad'}">${mine?.right ? '✓' : '×'}</span>
-                <h2>${mine?.right ? 'إجابة صح' : 'الإجابة غلط'}</h2>
+                <span class="mark ${mine?.right ? 'ok' : 'bad'}">${mine?.timedOut ? '⏱' : mine?.right ? '✓' : '×'}</span>
+                <h2>${mine?.timedOut ? 'خلص الوقت' : mine?.right ? 'إجابة صح' : 'الإجابة غلط'}</h2>
             </div>
             <div class="answer-card">
                 <span class="label">الإجابة الصح</span>
@@ -344,7 +356,7 @@ function renderRoom() {
                 <div class="score-row">
                     <div>
                         <div class="player-name">${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}</div>
-                        <div class="player-meta">${escapeHtml(row.choiceText)} · رهان ${row.bet}</div>
+                        <div class="player-meta">${row.timedOut ? 'خلص الوقت · مفيش نقاط' : `${escapeHtml(row.choiceText)} · رهان ${row.bet}`}</div>
                     </div>
                     <span class="${row.delta >= 0 ? 'delta-pos' : 'delta-neg'}">${row.delta >= 0 ? '+' : ''}${row.delta}</span>
                     <span class="total">${row.score}</span>
@@ -418,6 +430,23 @@ function currentKey() {
     ].join('|');
 }
 
+let clockSkew = 0;
+
+function updateClock() {
+    const nodes = app.querySelectorAll('[data-live="clock"]');
+    if (!nodes.length) return;
+    if (!state?.timer || state.status !== 'question') {
+        for (const node of nodes) node.textContent = '';
+        return;
+    }
+    const left = Math.max(0, Math.ceil((state.timer.endsAt - (Date.now() + clockSkew)) / 1000));
+    for (const node of nodes) node.textContent = left > 0 ? `⏱ ${left} ثانية` : 'خلص الوقت';
+    const answerButton = app.querySelector('#answer-go');
+    if (answerButton && left <= 0) answerButton.disabled = true;
+}
+
+setInterval(updateClock, 400);
+
 function refreshBits() {
     if (!state) return;
     const answered = state.players.filter((player) => player.answered).length;
@@ -464,6 +493,9 @@ function bind() {
     }
     for (const chip of app.querySelectorAll('[data-size]')) {
         chip.addEventListener('click', () => { form.size = Number(chip.dataset.size); render(); });
+    }
+    for (const chip of app.querySelectorAll('[data-timer]')) {
+        chip.addEventListener('click', () => { form.timer = Number(chip.dataset.timer); render(); });
     }
 
     const installGo = document.getElementById('install-go');
@@ -566,6 +598,7 @@ async function createRoom(overrides = {}) {
             category: overrides.category || form.category,
             level: overrides.level || form.level,
             size: overrides.size || form.size,
+            timer: overrides.timer || form.timer,
         };
         const data = await call('POST', '/api/rooms', body);
         saveSession({ code: data.code, playerId: data.playerId, token: data.token, name: body.name, config: body });
@@ -722,6 +755,8 @@ async function tick() {
         const previousStatus = state?.status;
         const previousIndex = state?.index;
         state = next;
+        if (state.timer) clockSkew = state.timer.now - Date.now();
+        updateClock();
         if (screen !== 'room') {
             screen = 'room';
             render();

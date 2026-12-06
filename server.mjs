@@ -28,6 +28,9 @@ const questions = JSON.parse(await readFile(QUESTIONS_FILE, 'utf8'));
 /** @type {Map<string, Room>} */
 const rooms = new Map();
 
+const TIMER_OPTIONS = [15, 20, 25, 30, 35, 45];
+const DEFAULT_TIMER = 30;
+
 function newCode() {
     for (let attempt = 0; attempt < 1000; attempt += 1) {
         const bytes = randomBytes(CODE_LENGTH);
@@ -261,6 +264,10 @@ function stateFor(room, player) {
         composition: room.composition,
         bet: betRange(room.deck.length),
         defaultBet: defaultBet(room.deck.length),
+        timerSeconds: room.config.timer || DEFAULT_TIMER,
+        timer: room.status === 'question' && room.questionEndsAt
+            ? { seconds: room.config.timer || DEFAULT_TIMER, endsAt: room.questionEndsAt, now: Date.now() }
+            : null,
         question: room.status === 'lobby' ? null : questionView(room),
         players: publicPlayers(room),
         yourAnswer: own
@@ -282,7 +289,8 @@ function revealNow(room) {
             id: p.id,
             name: p.name,
             bet: answer?.bet ?? 0,
-            choiceText: answer?.choiceText ?? 'مفيش إجابة',
+            choiceText: answer?.choiceText ?? 'خلص الوقت',
+            timedOut: !answer,
             right,
             delta,
             score: p.score,
@@ -313,10 +321,22 @@ class HttpError extends Error {
     }
 }
 
+function startQuestionClock(room) {
+    room.questionEndsAt = Date.now() + (room.config.timer || DEFAULT_TIMER) * 1000;
+}
+
+function applyTimer(room) {
+    if (room.status !== 'question') return;
+    if (!room.questionEndsAt) return;
+    if (Date.now() < room.questionEndsAt) return;
+    revealNow(room);
+}
+
 function requireRoom(code) {
     sweep();
     const room = rooms.get(String(code || '').toUpperCase());
     if (!room) throw new HttpError(404, 'مفيش غرفة بالكود ده');
+    applyTimer(room);
     return room;
 }
 
@@ -408,6 +428,8 @@ export function createServer() {
                     categories: [...categories].map(([name, entry]) => ({ name, count: entry.count, grid: entry.grid })),
                     levels: ['mix', 'easy', 'medium', 'hard'],
                     roundSizes: ROUND_SIZES,
+                    timers: TIMER_OPTIONS,
+                    defaultTimer: DEFAULT_TIMER,
                     startScore: 20,
                 });
                 return;
@@ -420,6 +442,7 @@ export function createServer() {
                     category: body.category || 'all',
                     level: body.level || 'mix',
                     size: Number(body.size) || 20,
+                    timer: TIMER_OPTIONS.includes(Number(body.timer)) ? Number(body.timer) : DEFAULT_TIMER,
                     ids: Array.isArray(body.ids) ? body.ids : undefined,
                 };
                 const { deck, composition } = buildDeck(config);
@@ -436,6 +459,7 @@ export function createServer() {
                     deck,
                     composition,
                     index: 0,
+                    questionEndsAt: null,
                     players: new Map([[host.id, host]]),
                     reveal: null,
                 };
@@ -475,6 +499,7 @@ export function createServer() {
                     room.status = 'question';
                     room.index = 0;
                     room.reveal = null;
+                    startQuestionClock(room);
                     room.updatedAt = Date.now();
                     send(res, 200, stateFor(room, player));
                     return;
@@ -526,6 +551,7 @@ export function createServer() {
                     room.index += 1;
                     room.status = 'question';
                     room.reveal = null;
+                    startQuestionClock(room);
                     room.updatedAt = Date.now();
                     send(res, 200, stateFor(room, player));
                     return;
