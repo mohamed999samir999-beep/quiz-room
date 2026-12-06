@@ -395,6 +395,7 @@ function stateFor(room, player) {
         composition: room.composition,
         bet: betRange(room.deck.length),
         defaultBet: defaultBet(room.deck.length),
+        usedBets: [...(player.usedBets || [])],
         timerSeconds: room.config.timer || DEFAULT_TIMER,
         timer: room.status === 'question' && room.questionEndsAt
             ? { seconds: room.config.timer || DEFAULT_TIMER, endsAt: room.questionEndsAt, now: Date.now() }
@@ -595,7 +596,7 @@ export function createServer() {
                     if (deck.length === 0) throw new HttpError(400, 'مفيش أسئلة بالاختيار ده');
                 }
                 const code = newCode();
-                const host = { id: randomUUID(), name, token: newToken(), score: mode === 'bus' ? 0 : 20, answers: new Map(), busAnswers: {} };
+                const host = { id: randomUUID(), name, token: newToken(), score: mode === 'bus' ? 0 : 20, answers: new Map(), busAnswers: {}, usedBets: new Set() };
                 const room = {
                     code,
                     createdAt: Date.now(),
@@ -634,7 +635,7 @@ export function createServer() {
                     const body = await readJson(req);
                     if (room.status !== 'lobby') throw new HttpError(409, 'اللعبة بدأت بالفعل');
                     const name = String(body.name || '').trim().slice(0, 24) || `لاعب ${room.players.size + 1}`;
-                    const player = { id: randomUUID(), name, token: newToken(), score: room.config.mode === 'bus' ? 0 : 20, answers: new Map(), busAnswers: {} };
+                    const player = { id: randomUUID(), name, token: newToken(), score: room.config.mode === 'bus' ? 0 : 20, answers: new Map(), busAnswers: {}, usedBets: new Set() };
                     room.players.set(player.id, player);
                     room.updatedAt = Date.now();
                     send(res, 200, { code: room.code, playerId: player.id, token: player.token, state: stateFor(room, player) });
@@ -651,6 +652,7 @@ export function createServer() {
                     room.reveal = null;
                     room.busReveal = null;
                     room.stopBy = null;
+                    for (const p of room.players.values()) p.usedBets = new Set();
                     startQuestionClock(room);
                     room.updatedAt = Date.now();
                     send(res, 200, stateFor(room, player));
@@ -728,6 +730,10 @@ export function createServer() {
                     if (!validBet(room.deck.length, bet)) {
                         throw new HttpError(400, `الرهان لازم يكون من 1 لـ ${room.deck.length}`);
                     }
+                    if (!player.usedBets) player.usedBets = new Set();
+                    if (player.usedBets.has(bet)) {
+                        throw new HttpError(409, 'الرقم ده لعبته في الجولة دي، اختار رقم تاني');
+                    }
 
                     let right = false;
                     let choiceText = '';
@@ -744,6 +750,7 @@ export function createServer() {
                         choiceText = option.text;
                     }
                     player.answers.set(room.index, { bet, right, choiceText, at: Date.now() });
+                    player.usedBets.add(bet);
                     room.updatedAt = Date.now();
                     if (everyoneAnswered(room)) revealNow(room);
                     send(res, 200, stateFor(room, player));

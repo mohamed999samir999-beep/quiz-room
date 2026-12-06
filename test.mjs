@@ -177,10 +177,13 @@ for (let guard = 0; guard < 12; guard += 1) {
         const current = await state(codeA, player);
         if (current.body.status !== 'question' || current.body.yourAnswer) continue;
         const card = current.body.question;
+        const usedNow = new Set(current.body.usedBets || []);
+        let stepBet = 1;
+        while (usedNow.has(stepBet) && stepBet < view.body.bet.max) stepBet += 1;
         if (byId.get(card.id).kind === 'typed') {
-            await answer(codeA, { playerId: player.playerId, token: player.token, bet: 1, text: 'مش عارف' });
+            await answer(codeA, { playerId: player.playerId, token: player.token, bet: stepBet, text: 'مش عارف' });
         } else {
-            await answer(codeA, { playerId: player.playerId, token: player.token, bet: 1, optionIndex: correctIndex(card) });
+            await answer(codeA, { playerId: player.playerId, token: player.token, bet: stepBet, optionIndex: correctIndex(card) });
         }
     }
 }
@@ -237,6 +240,24 @@ const afterHostLeft = (await state(hostCode, hostGuest)).body;
 check('صاحب الغرفة اللي خرج بيسلّم الغرفة', afterHostLeft.hostId === hostGuest.playerId, afterHostLeft.hostId);
 check('الباقيين بيعرفوا إن صاحب الغرفة خرج', afterHostLeft.notice?.type === 'host', JSON.stringify(afterHostLeft.notice));
 check('الجولة مكملة بعد خروج صاحب الغرفة', afterHostLeft.status === 'question', afterHostLeft.status);
+
+console.log('\n11. الرهان مش بيتكرر في نفس الجولة');
+const betRoom = await create({ name: 'سامي', size: choiceIds.length, ids: choiceIds });
+const betCode = betRoom.body.code;
+const betHost = { playerId: betRoom.body.playerId, token: betRoom.body.token };
+const betStart = await start(betCode, betHost);
+await answer(betCode, { ...betHost, bet: 1, optionIndex: correctIndex(betStart.body.question) });
+await next(betCode, betHost);
+const reused = await answer(betCode, { ...betHost, bet: 1, optionIndex: 0 });
+check('نفس الرقم بيرفض في سؤال تاني', reused.status === 409, `${reused.status}`);
+const betState = (await state(betCode, betHost)).body;
+check('الرقم المستخدم بيرجع في الحالة', (betState.usedBets || []).includes(1), JSON.stringify(betState.usedBets));
+const secondView = (await state(betCode, betHost)).body;
+const freshBet = 2;
+const fresh = secondView.question.typed
+    ? await answer(betCode, { ...betHost, bet: freshBet, text: 'مش عارف' })
+    : await answer(betCode, { ...betHost, bet: freshBet, optionIndex: 0 });
+check('رقم تاني بيمشي عادي', fresh.status === 200, `${fresh.status}`);
 
 server.close();
 console.log(`\n${passes} تمام، ${failures} غلط`);

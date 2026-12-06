@@ -545,10 +545,16 @@ function renderRoom() {
             `;
         }
 
-        const betChosen = ui.bet !== null;
-        const betShown = ui.bet ?? state.defaultBet;
-        const betPresets = [...new Set([1, Math.round(state.bet.max * 0.25), Math.round(state.bet.max * 0.5), state.bet.max])]
-            .filter((value) => value >= state.bet.min && value <= state.bet.max);
+        const usedBets = new Set(state.usedBets || []);
+        const affordable = Math.max(you?.score ?? 0, 1);
+        let betBoxes = [];
+        for (let value = state.bet.min; value <= state.bet.max; value += 1) {
+            if (usedBets.has(value) || value > affordable) continue;
+            betBoxes.push(value);
+        }
+        if (betBoxes.length === 0) betBoxes = [state.bet.min];
+        const betChosen = ui.bet !== null && betBoxes.includes(ui.bet);
+        const betShown = betChosen ? ui.bet : betBoxes[0];
         const options = state.question.typed
             ? `<input id="typed" type="text" inputmode="text" autocomplete="off" value="${escapeHtml(ui.text)}" placeholder="اكتب إجابتك هنا" ${betChosen ? '' : 'disabled'}>`
             : `<div class="options" id="options">
@@ -571,13 +577,13 @@ function renderRoom() {
         <h1 class="question">${escapeHtml(state.question.q)}</h1>
         <div class="card">
             <div class="row">
-                <span class="label" id="bet-label">${betChosen ? 'رهانك' : 'حرّك الرهان الأول'}</span>
+                <span class="label" id="bet-label">${betChosen ? 'رهانك' : 'اختار رهانك'}</span>
                 <span class="bet-value"><b id="bet-value">${betShown}</b> <span class="hint">من ${state.bet.max}</span></span>
             </div>
-            <input type="range" id="bet-range" min="${state.bet.min}" max="${state.bet.max}" step="1" value="${betShown}" aria-label="الرهان">
-            <div class="presets" id="presets">
-                ${betPresets.map((value) => `<button class="chip" data-preset="${value}" data-on="${ui.bet === value}">${value}</button>`).join('')}
+            <div class="bet-grid" id="bet-grid">
+                ${betBoxes.map((value) => `<button class="bet-box" data-bet="${value}" data-on="${betChosen && ui.bet === value}">${value}</button>`).join('')}
             </div>
+            <p class="note">الرقم اللي تلعبه بيخرج من الخانات، وكل رقم بيتلعب مرة واحدة في الجولة.</p>
         </div>
         ${options}
         <div class="btn-row" style="margin-top:14px">
@@ -813,12 +819,8 @@ function bind() {
         await createRoom(config);
     });
 
-    const betRange = document.getElementById('bet-range');
-    if (betRange) {
-        betRange.addEventListener('input', () => applyBet(Number(betRange.value)));
-    }
-    for (const preset of app.querySelectorAll('[data-preset]')) {
-        preset.addEventListener('click', () => applyBet(Number(preset.dataset.preset)));
+    for (const box of app.querySelectorAll('[data-bet]')) {
+        box.addEventListener('click', () => applyBet(Number(box.dataset.bet)));
     }
 
     for (const option of app.querySelectorAll('[data-option]')) {
@@ -952,15 +954,13 @@ function applyBet(value) {
     ui.bet = value;
     const display = document.getElementById('bet-value');
     if (display) display.textContent = String(value);
-    const range = document.getElementById('bet-range');
-    if (range && Number(range.value) !== value) range.value = String(value);
     const label = document.getElementById('bet-label');
     if (label) label.textContent = 'رهانك';
     for (const option of app.querySelectorAll('[data-option]')) option.disabled = false;
     const typed = document.getElementById('typed');
     if (typed) typed.disabled = false;
-    for (const preset of app.querySelectorAll('[data-preset]')) {
-        preset.dataset.on = String(Number(preset.dataset.preset) === value);
+    for (const box of app.querySelectorAll('[data-bet]')) {
+        box.dataset.on = String(Number(box.dataset.bet) === value);
     }
     updateAnswerButton();
 }
