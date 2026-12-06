@@ -2,10 +2,10 @@ FROM node:22-slim
 
 WORKDIR /app
 ENV NODE_ENV=production
-ENV PORT=7860
+ENV PORT=10000
 
 COPY server.mjs rules.mjs questions.json ./
 COPY public ./public
 
-EXPOSE 7860
+EXPOSE 10000
 CMD ["node", "server.mjs"]

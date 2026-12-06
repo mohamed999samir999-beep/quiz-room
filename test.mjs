@@ -89,11 +89,11 @@ check('50 سؤال = 20 سهل + 20 متوسط + 10 صعب', comp50.got.easy ===
 check('50 سؤال فيهم 10 إجابة مكتوبة', comp50.got.typed === 10, `${comp50.got.typed}`);
 const mix100 = await create({ name: 'اختبار', size: 100, category: 'all', level: 'mix' });
 const comp100 = mix100.body.state.composition;
-check('جولة 100 على بنك 111 بتاخد 100 سؤال', comp100.got.total === 100, `${comp100.got.total}`);
-check('جولة 100 بتقول إن السهل مش كفاية', comp100.notes.length > 0, JSON.stringify(comp100.notes));
+check('جولة 100 بتاخد 100 سؤال', comp100.got.total === 100, `${comp100.got.total}`);
+check('جولة 100 بتتكوّن كاملة من غير نقص', comp100.got.easy === 40 && comp100.got.medium === 40 && comp100.got.hard === 20, JSON.stringify(comp100.got));
 const thin = await create({ name: 'اختبار', size: 20, category: 'كرة قدم عالمية', level: 'mix' });
 const thinComp = thin.body.state.composition;
-check('قسم صغير بيتكمل وبقول ليه', thinComp.got.total === 10 && thinComp.notes.length > 0, JSON.stringify(thinComp));
+check('قسم صغير بيتكمل وبقول ليه', thinComp.got.total < 20 && thinComp.got.total > 0 && thinComp.notes.some(n => n.includes('القسم ده فيه')), JSON.stringify(thinComp));
 const oneLevel = await create({ name: 'اختبار', size: 20, category: 'all', level: 'hard' });
 check('لما يختار صعب بس الجولة كلها صعبة', oneLevel.body.state.composition.got.hard === 20 && oneLevel.body.state.composition.got.easy === 0, JSON.stringify(oneLevel.body.state.composition.got));
 
