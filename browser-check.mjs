@@ -80,7 +80,7 @@ async function clickByText(selector, needle) {
 await page.screenshot({ path: `${OUT}/app-1-start.png` });
 const startText = await text();
 check('شاشة البداية ظاهرة', startText.includes('لعبة معلومات عامة'));
-check('البنك بقى 135 سؤال', startText.includes('135 سؤال'), startText.slice(0, 200));
+check('البنك بقى 139 سؤال', startText.includes('139 سؤال'), startText.slice(0, 200));
 check('طول الجولة 20 و30 و50 و100', ['20 سؤال', '30 سؤال', '50 سؤال', '100 سؤال'].every((label) => startText.includes(label)), startText.slice(0, 300));
 check('الشرح بيقول 40/40/20 وإجابة مكتوبة', startText.includes('40%') && startText.includes('إجابة مكتوبة'));
 
