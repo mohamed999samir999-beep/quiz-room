@@ -555,6 +555,23 @@ export function createServer() {
                 return;
             }
 
+            // How many rooms are open right now, so a deploy can wait for an empty
+            // house instead of wiping someone's round. No codes, no player data.
+            if (parts[0] === 'api' && parts[1] === 'rooms-live' && req.method === 'GET') {
+                const now = Date.now();
+                let live = 0;
+                let players = 0;
+                let lastActivity = 0;
+                for (const room of rooms.values()) {
+                    if (now - room.updatedAt > ROOM_TTL_MS) continue;
+                    live += 1;
+                    players += room.players.size;
+                    if (room.updatedAt > lastActivity) lastActivity = room.updatedAt;
+                }
+                send(res, 200, { live, players, lastActivity: lastActivity || null, checkedAt: now });
+                return;
+            }
+
             if (parts[0] === 'api' && parts[1] === 'meta' && req.method === 'GET') {
                 const categories = new Map();
                 for (const question of questions) {
