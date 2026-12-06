@@ -54,7 +54,9 @@ check('الوقت خلص والكشف ظهر لوحده', after.body.status === 
 check('اللي مجاوبش متحسبلهش إجابة', after.body.reveal?.rows.find((row) => row.name === 'نور')?.timedOut === true, JSON.stringify(after.body.reveal?.rows));
 check('اللي مجاوبش ماخدش خصم', after.body.reveal?.rows.find((row) => row.name === 'نور')?.delta === 0);
 check('اللي مجاوبش رصيده زي ما هو', after.body.reveal?.rows.find((row) => row.name === 'نور')?.score === 20);
-check('اللي جاوب اتحسبله رهانه', Math.abs(after.body.reveal?.rows.find((row) => row.name === 'محمد')?.delta) === 5);
+const hostRow = after.body.reveal?.rows.find((row) => row.name === 'محمد');
+check('اللي جاوب صح اتحسبله رهانه', hostRow?.right ? hostRow?.delta === 5 : hostRow?.delta === 0, JSON.stringify(hostRow));
+check('رصيد اللي جاوب غلط زي ما هو', hostRow?.right ? hostRow?.score === 25 : hostRow?.score === 20, `${hostRow?.score}`);
 check('الشاشتين شايفين نفس الكشف', JSON.stringify(after.body.reveal) === JSON.stringify(hostAfter.body.reveal));
 
 const late = await api('POST', `/api/rooms/${code}/answer`, { ...answer, playerId: guest.body.playerId, token: guest.body.token });

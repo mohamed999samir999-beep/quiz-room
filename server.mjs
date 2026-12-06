@@ -417,7 +417,7 @@ function revealNow(room) {
     const rows = [...room.players.values()].map((p) => {
         const answer = p.answers.get(room.index);
         const right = Boolean(answer?.right);
-        const delta = answer ? (right ? answer.bet : -answer.bet) : 0;
+        const delta = answer && right ? answer.bet : 0;
         p.score = settle(p.score, answer?.bet ?? 0, right);
         return {
             id: p.id,

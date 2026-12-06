@@ -628,7 +628,7 @@ function renderRoom() {
                         <div class="player-name">${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}</div>
                         <div class="player-meta">${row.timedOut ? 'خلص الوقت · مفيش نقاط' : `${escapeHtml(row.choiceText)} · رهان ${row.bet}`}</div>
                     </div>
-                    <span class="${row.delta >= 0 ? 'delta-pos' : 'delta-neg'}">${row.delta >= 0 ? '+' : ''}${row.delta}</span>
+                    <span class="${row.delta >= 0 ? 'delta-pos' : 'delta-neg'}">${row.delta > 0 ? '+' + row.delta : row.delta}</span>
                     <span class="total">${row.score}</span>
                 </div>
             `).join('')}

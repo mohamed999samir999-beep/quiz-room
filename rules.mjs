@@ -31,7 +31,7 @@ export function defaultBet(roundSize) {
 }
 
 export function settle(score, bet, right) {
-    return right ? score + bet : score - bet;
+    return right ? score + bet : score;
 }
 
 export function normalizeAnswer(value) {

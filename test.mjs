@@ -52,7 +52,9 @@ const answer = (code, body) => api('POST', `/api/rooms/${code}/answer`, body);
 const next = (code, body) => api('POST', `/api/rooms/${code}/next`, body);
 const state = (code, player) => api('GET', `/api/rooms/${code}/state?playerId=${player.playerId}&token=${player.token}`);
 
-const choiceIds = ['ef-ard', 'ef-kitkat', 'ef-bedayawnehaya', 'ef-risala'];
+const preferredChoiceIds = ['ef-ard', 'ef-kitkat', 'ef-bedayawnehaya', 'ef-risala', 'ef-tawk', 'ef-sawwa2', 'ef-aar-cast', 'ef-mowaten', 'ef-yacoubian'];
+const choiceIds = preferredChoiceIds.filter((id) => byId.get(id) && byId.get(id).kind !== 'typed').slice(0, 4);
+if (choiceIds.length < 4) throw new Error('محتاجين 4 أسئلة اختيارات على الأقل للاختبار');
 
 function correctIndex(cardView) {
     const question = byId.get(cardView.id);
@@ -156,8 +158,8 @@ const row1 = reveal.rows.find((r) => r.name === 'محمد');
 const row2 = reveal.rows.find((r) => r.name === 'سارة');
 const row3 = reveal.rows.find((r) => r.name === 'كريم');
 check('رهانات كل اللاعبين ظاهرة', row1.bet === betBig && row2.bet === betSmall && row3.bet === betMid, `${row1.bet}/${row2.bet}/${row3.bet}`);
-check('النقط اتوزعت صح', row1.delta === betBig && row2.delta === -betSmall && row3.delta === betMid, `${row1.delta}/${row2.delta}/${row3.delta}`);
-check('الرصيد اتحدث صح', row1.score === 20 + betBig && row2.score === 20 - betSmall && row3.score === 20 + betMid, `${row1.score}/${row2.score}/${row3.score}`);
+check('النقط اتوزعت صح', row1.delta === betBig && row2.delta === 0 && row3.delta === betMid, `${row1.delta}/${row2.delta}/${row3.delta}`);
+check('الرصيد اتحدث صح والغلط مش بيخصم', row1.score === 20 + betBig && row2.score === 20 && row3.score === 20 + betMid, `${row1.score}/${row2.score}/${row3.score}`);
 const p2Reveal = await state(codeA, p2.body);
 check('كل اللاعبين شايفين نفس الكشف', p2Reveal.body.reveal?.rows.length === 3 && p2Reveal.body.status === 'reveal');
 check('إجابة الغلط باينة في الكشف', p2Reveal.body.reveal.rows.find((r) => r.name === 'سارة').right === false);
@@ -206,7 +208,7 @@ const emptyTyped = await answer(typedWrongRoom.body.code, { playerId: typedWrong
 check('الإجابة المكتوبة الفاضية بتترفض', emptyTyped.status === 400, `${emptyTyped.status}`);
 const typedWrong = await answer(typedWrongRoom.body.code, { playerId: typedWrongRoom.body.playerId, token: typedWrongRoom.body.token, bet: 1, text: 'الجيزة' });
 check('إجابة مكتوبة غلط بتتحسب غلط', typedWrong.body.reveal?.rows[0].right === false, JSON.stringify(typedWrong.body.reveal?.rows));
-check('الإجابة الغلط بتخصم الرهان', typedWrong.body.reveal?.rows[0].score === 19, `${typedWrong.body.reveal?.rows[0].score}`);
+check('الإجابة الغلط مش بتنقص الرصيد', typedWrong.body.reveal?.rows[0].score === 20, `${typedWrong.body.reveal?.rows[0].score}`);
 
 console.log('\n9. الأمان والحالة');
 check('استعلام بحالة غلط بيرفض', (await api('GET', `/api/rooms/${codeA}/state?playerId=${roomA.body.playerId}&token=bad`)).status === 403);
