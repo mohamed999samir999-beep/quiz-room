@@ -55,11 +55,31 @@ const words = (cat, index) => {
 };
 const hostAnswers = {};
 const guestAnswers = {};
+// Work out what the room should score, so the test holds whatever letter is drawn:
+// a category where the letter has only one word cannot produce two different answers.
+const expected = { host: 0, guest: 0 };
+const addCell = (who, points) => { expected[who] += points; };
 cats.forEach((cat, index) => {
-    if (index === 0) { hostAnswers[cat] = words(cat, 0); guestAnswers[cat] = words(cat, 0); }   // duplicate
-    else if (index === 1) { hostAnswers[cat] = words(cat, 0); guestAnswers[cat] = `${letter}ززز`; } // guest: fake word, right letter
-    else if (index === 2) { hostAnswers[cat] = words(cat, 0); }                                  // guest empty
-    else { hostAnswers[cat] = words(cat, 0); guestAnswers[cat] = words(cat, 1); }                // both real, different
+    if (index === 0) {
+        hostAnswers[cat] = words(cat, 0);
+        guestAnswers[cat] = words(cat, 0);
+        addCell('host', 5); addCell('guest', 5);                       // duplicate
+    } else if (index === 1) {
+        hostAnswers[cat] = words(cat, 0);
+        guestAnswers[cat] = `${letter}ززز`;
+        addCell('host', 10);                                           // guest: fake word, right letter
+    } else if (index === 2) {
+        hostAnswers[cat] = words(cat, 0);
+        addCell('host', 10);                                           // guest empty
+    } else {
+        const hostWord = words(cat, 0);
+        const guestWord = words(cat, 1);
+        hostAnswers[cat] = hostWord;
+        guestAnswers[cat] = guestWord;
+        const same = hostWord === guestWord;
+        addCell('host', same ? 5 : 10);
+        addCell('guest', same ? 5 : 10);
+    }
 });
 
 await api('POST', `/api/rooms/${code}/bus-answers`, { ...hAuth, answers: hostAnswers });
@@ -82,9 +102,9 @@ check('اللي مش بنفس الحرف صفر', guestRow.cells[cats[1]].points
 check('كلمة غلط بتبدأ بالحرف بتتحسب غلط', guestRow.cells[cats[1]].valid === false, JSON.stringify(guestRow.cells[cats[1]]));
 check('الكلمة الحقيقية بتتحسب صح', hostRow.cells[cats[1]].valid === true, JSON.stringify(hostRow.cells[cats[1]]));
 check('الخانة الفاضية صفر', guestRow.cells[cats[2]].points === 0);
-check('محمد خد 55 نقطة', hostRow.delta === 55, `${hostRow.delta}`);
-check('نور خدت 35 نقطة', guestRow.delta === 35, `${guestRow.delta}`);
-check('الرصيد اتحدث', hostRow.score === 55 && guestRow.score === 35, `${hostRow.score}/${guestRow.score}`);
+check(`محمد خد ${expected.host} نقطة`, hostRow.delta === expected.host, `${hostRow.delta}`);
+check(`نور خدت ${expected.guest} نقطة`, guestRow.delta === expected.guest, `${guestRow.delta}`);
+check('الرصيد اتحدث', hostRow.score === expected.host && guestRow.score === expected.guest, `${hostRow.score}/${guestRow.score}`);
 
 const guestView = await api('GET', `/api/rooms/${code}/state?playerId=${gAuth.playerId}&token=${gAuth.token}`);
 check('الشاشتين شايفين نفس الكشف', JSON.stringify(guestView.body.reveal) === JSON.stringify(stopped.body.reveal));
@@ -101,7 +121,7 @@ await new Promise((resolve) => setTimeout(resolve, waitMs));
 const timedOut = await api('GET', `/api/rooms/${code}/state?playerId=${hAuth.playerId}&token=${hAuth.token}`);
 check('الوقت خلص والكشف ظهر لوحده', timedOut.body.status === 'reveal', timedOut.body.status);
 check('من غير ستوب محدش خد نقط', timedOut.body.reveal.rows.every((row) => row.delta === 0), JSON.stringify(timedOut.body.reveal.rows.map((r) => r.delta)));
-check('الرصيد زي ما هو بعد الوقت', timedOut.body.reveal.rows.find((r) => r.name === 'محمد').score === 55);
+check('الرصيد زي ما هو بعد الوقت', timedOut.body.reveal.rows.find((r) => r.name === 'محمد').score === expected.host);
 
 for (let i = 0; i < 8; i += 1) {
     const now = await api('GET', `/api/rooms/${code}/state?playerId=${hAuth.playerId}&token=${hAuth.token}`);
