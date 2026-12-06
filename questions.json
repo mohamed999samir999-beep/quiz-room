@@ -9462,20 +9462,6 @@
   "why": "سورة الحشر هي السورة رقم 59 في المصحف. (المصحف: ترتيب سورة الحشر)"
  },
  {
-  "id": "din-madani-63",
-  "category": "دين",
-  "difficulty": "hard",
-  "q": "أنهي سورة من دول سورة مدنية؟",
-  "options": [
-   "المنافقون",
-   "المزمل",
-   "يس",
-   "الملك"
-  ],
-  "answer": 0,
-  "why": "سورة المنافقون من السور المدنية، والباقي في الاختيارات سور مكية. (المصحف: تصنيف سورة المنافقون)"
- },
- {
   "id": "din-verse-2-255",
   "category": "دين",
   "difficulty": "medium",
@@ -153632,5 +153618,3197 @@
   ],
   "answer": 1,
   "why": "(المصدر: Wikidata — المكتشف/المخترع P61، وتاريخ الاكتشاف P575، ونوع الحاجة P31)"
+ },
+ {
+  "id": "rl-74756805",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الحديد» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "60",
+   "27",
+   "72",
+   "57"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-32093454",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الطور» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "62",
+   "57",
+   "52",
+   "72"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-33103114",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «العنكبوت» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "29",
+   "27",
+   "19",
+   "44"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-54062985",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «ق» كام؟",
+  "options": [
+   "40",
+   "55",
+   "45",
+   "42"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-37736077",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النازعات» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "76",
+   "89",
+   "78",
+   "79"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-92206034",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «مريم» كام؟",
+  "options": [
+   "98",
+   "113",
+   "93",
+   "83"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74940412",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «البينة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "88",
+   "98",
+   "100",
+   "113"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-87466407",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «السجدة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "34",
+   "31",
+   "32",
+   "12"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-40005008",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الفيل» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "100",
+   "102",
+   "108",
+   "105"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-96492617",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الحجر» كام؟",
+  "options": [
+   "94",
+   "100",
+   "99",
+   "101"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-5254945",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «التغابن» كام؟",
+  "options": [
+   "17",
+   "33",
+   "16",
+   "18"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-30749126",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الكوثر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "108",
+   "93",
+   "98",
+   "107"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-62334058",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «القمر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "54",
+   "56",
+   "49",
+   "74"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-34240961",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الضحى» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "90",
+   "93",
+   "103",
+   "83"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-5878652",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الفجر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "94",
+   "89",
+   "74",
+   "90"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-80679592",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «غافر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "40",
+   "39",
+   "55",
+   "37"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-85509114",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «التغابن» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "61",
+   "54",
+   "64",
+   "62"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-48803662",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «العنكبوت» كام؟",
+  "options": [
+   "69",
+   "89",
+   "49",
+   "79"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-60878341",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الزخرف» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "43",
+   "28",
+   "42",
+   "48"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-22736878",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «القيامة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "60",
+   "95",
+   "75",
+   "85"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-27261673",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الواقعة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "53",
+   "26",
+   "56",
+   "66"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-31048877",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الرعد» كام؟",
+  "options": [
+   "43",
+   "33",
+   "23",
+   "42"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-12156120",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المائدة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "3",
+   "7",
+   "6",
+   "5"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-41623898",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الناس» كام؟",
+  "options": [
+   "4",
+   "6",
+   "11",
+   "9"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-95523175",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الممتحنة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "80",
+   "62",
+   "75",
+   "60"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-70985754",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «ال عمران» كام؟",
+  "options": [
+   "205",
+   "195",
+   "200",
+   "199"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-88237751",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الكوثر» كام؟",
+  "options": [
+   "8",
+   "13",
+   "23",
+   "3"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-29904642",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الطارق» كام؟",
+  "options": [
+   "16",
+   "17",
+   "22",
+   "20"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-75417403",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأعلى» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "72",
+   "84",
+   "89",
+   "87"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-34874774",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النازعات» كام؟",
+  "options": [
+   "61",
+   "46",
+   "66",
+   "44"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-47872611",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «نوح» كام؟",
+  "options": [
+   "23",
+   "8",
+   "27",
+   "28"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-24655306",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «سبإ» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "34",
+   "31",
+   "29",
+   "35"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-8695152",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «هود» كام؟",
+  "options": [
+   "143",
+   "123",
+   "108",
+   "113"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-91405060",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الفرقان» كام؟",
+  "options": [
+   "72",
+   "77",
+   "57",
+   "74"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-78689609",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأنعام» كام؟",
+  "options": [
+   "163",
+   "164",
+   "167",
+   "165"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-78571952",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الإخلاص» كام؟",
+  "options": [
+   "4",
+   "19",
+   "5",
+   "1"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-64741892",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «القصص» كام؟",
+  "options": [
+   "78",
+   "91",
+   "88",
+   "68"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-19908248",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «السجدة» كام؟",
+  "options": [
+   "32",
+   "27",
+   "30",
+   "31"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74750962",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الحجر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "25",
+   "15",
+   "12",
+   "13"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-76087858",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المزمل» كام؟",
+  "options": [
+   "22",
+   "40",
+   "20",
+   "5"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-11326479",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الكافرون» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "110",
+   "79",
+   "108",
+   "109"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-16677577",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المدثر» كام؟",
+  "options": [
+   "76",
+   "56",
+   "46",
+   "55"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-24348719",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «عبس» كام؟",
+  "options": [
+   "42",
+   "43",
+   "47",
+   "39"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-75576172",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المطففين» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "113",
+   "82",
+   "85",
+   "83"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-99802173",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الذاريات» كام؟",
+  "options": [
+   "45",
+   "61",
+   "60",
+   "50"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-27507678",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «العصر» كام؟",
+  "options": [
+   "13",
+   "3",
+   "5",
+   "23"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-7784048",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الكافرون» كام؟",
+  "options": [
+   "6",
+   "11",
+   "21",
+   "1"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-40483481",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الحديد» كام؟",
+  "options": [
+   "27",
+   "29",
+   "49",
+   "30"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-61230363",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الشمس» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "94",
+   "91",
+   "101",
+   "92"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-15400892",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الناس» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "84",
+   "94",
+   "109",
+   "114"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-96950544",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «طه» كام؟",
+  "options": [
+   "135",
+   "140",
+   "120",
+   "155"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-58494894",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الحج» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "22",
+   "25",
+   "23",
+   "12"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-48877851",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المرسلات» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "87",
+   "77",
+   "74",
+   "80"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-8167471",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الفجر» كام؟",
+  "options": [
+   "27",
+   "30",
+   "20",
+   "33"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-56884152",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النور» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "44",
+   "9",
+   "21",
+   "24"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-27355753",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «التحريم» كام؟",
+  "options": [
+   "12",
+   "32",
+   "9",
+   "22"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-31469050",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الإنسان» كام؟",
+  "options": [
+   "51",
+   "29",
+   "36",
+   "31"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-25238147",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الانفطار» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "82",
+   "81",
+   "87",
+   "77"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-13289394",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الفلق» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "103",
+   "110",
+   "93",
+   "113"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-39848556",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «القدر» كام؟",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "8"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-90893416",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الجمعة» كام؟",
+  "options": [
+   "11",
+   "16",
+   "26",
+   "9"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-89180015",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «يوسف» كام؟",
+  "options": [
+   "111",
+   "116",
+   "91",
+   "108"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-7521044",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الشعراء» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "25",
+   "11",
+   "41",
+   "26"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-35387716",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «التكوير» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "82",
+   "61",
+   "81",
+   "76"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-17153771",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «فصلت» كام؟",
+  "options": [
+   "55",
+   "53",
+   "54",
+   "64"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-49209492",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «مريم» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "16",
+   "19",
+   "39",
+   "14"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-22703633",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «إبراهيم» كام؟",
+  "options": [
+   "52",
+   "32",
+   "37",
+   "72"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-22110828",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الحجرات» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "51",
+   "54",
+   "39",
+   "49"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-32489187",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأنبياء» كام؟",
+  "options": [
+   "112",
+   "107",
+   "114",
+   "111"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-73003343",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الفرقان» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "35",
+   "28",
+   "24",
+   "25"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-78333993",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الجن» كام؟",
+  "options": [
+   "26",
+   "38",
+   "28",
+   "13"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-2952139",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «العاديات» كام؟",
+  "options": [
+   "9",
+   "11",
+   "13",
+   "1"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-68168880",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النمل» كام؟",
+  "options": [
+   "78",
+   "88",
+   "93",
+   "90"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-47673744",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الكهف» كام؟",
+  "options": [
+   "125",
+   "100",
+   "110",
+   "95"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-24665435",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «التين» كام؟",
+  "options": [
+   "11",
+   "8",
+   "23",
+   "28"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-29103096",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الحشر» كام؟",
+  "options": [
+   "44",
+   "19",
+   "22",
+   "24"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-34371793",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «البلد» كام؟",
+  "options": [
+   "15",
+   "35",
+   "20",
+   "10"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-65289660",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «ق» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "45",
+   "49",
+   "50",
+   "51"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74893275",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الشورى» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "37",
+   "62",
+   "12",
+   "42"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-65814168",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الصافات» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "40",
+   "17",
+   "27",
+   "37"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79449103",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النجم» كام؟",
+  "options": [
+   "62",
+   "67",
+   "47",
+   "59"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-86215579",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «ص» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "48",
+   "39",
+   "43",
+   "38"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-12523295",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الكهف» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "20",
+   "8",
+   "15",
+   "18"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-29757516",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المسد» كام؟",
+  "options": [
+   "3",
+   "10",
+   "5",
+   "25"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-93403473",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الروم» كام؟",
+  "options": [
+   "45",
+   "60",
+   "55",
+   "80"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79330189",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الضحى» كام؟",
+  "options": [
+   "14",
+   "26",
+   "11",
+   "16"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-86013582",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النور» كام؟",
+  "options": [
+   "69",
+   "65",
+   "74",
+   "64"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-76419846",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الفاتحة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "1",
+   "3",
+   "31",
+   "16"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-16922906",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الفتح» كام؟",
+  "options": [
+   "29",
+   "28",
+   "34",
+   "32"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-89443310",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الفتح» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "53",
+   "48",
+   "43",
+   "38"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-34581315",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «البقرة» كام؟",
+  "options": [
+   "266",
+   "287",
+   "276",
+   "286"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-75163918",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الماعون» كام؟",
+  "options": [
+   "22",
+   "2",
+   "10",
+   "7"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-9566147",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «يس» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "51",
+   "36",
+   "16",
+   "56"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-24515492",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الإنسان» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "75",
+   "76",
+   "66",
+   "61"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-99530644",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الزمر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "9",
+   "40",
+   "24",
+   "39"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-45843581",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الغاشية» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "78",
+   "85",
+   "98",
+   "88"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-40528692",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «العلق» كام؟",
+  "options": [
+   "16",
+   "17",
+   "4",
+   "19"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-20988269",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المنافقون» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "73",
+   "33",
+   "61",
+   "63"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-45749387",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الحج» كام؟",
+  "options": [
+   "88",
+   "78",
+   "73",
+   "63"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-53839406",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الدخان» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "44",
+   "39",
+   "45",
+   "24"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-65017414",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «طه» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "17",
+   "20",
+   "23",
+   "40"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-4875561",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الشرح» كام؟",
+  "options": [
+   "18",
+   "8",
+   "23",
+   "3"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-80994654",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «البلد» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "90",
+   "100",
+   "88",
+   "93"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-27523010",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «القلم» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "58",
+   "67",
+   "71",
+   "68"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-39639588",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الرحمن» كام؟",
+  "options": [
+   "98",
+   "81",
+   "78",
+   "93"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-61445673",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «التوبة» كام؟",
+  "options": [
+   "130",
+   "129",
+   "144",
+   "132"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-43390530",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «البروج» كام؟",
+  "options": [
+   "25",
+   "32",
+   "22",
+   "24"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-89778836",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المرسلات» كام؟",
+  "options": [
+   "70",
+   "50",
+   "30",
+   "65"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-39409593",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الشورى» كام؟",
+  "options": [
+   "68",
+   "51",
+   "55",
+   "53"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-25288206",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الفاتحة» كام؟",
+  "options": [
+   "6",
+   "4",
+   "22",
+   "7"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-21144776",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «فاطر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "35",
+   "33",
+   "15",
+   "5"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-38500833",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الطلاق» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "60",
+   "65",
+   "85",
+   "75"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74414372",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأنفال» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "9"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-73828410",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المؤمنون» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "20",
+   "38",
+   "23",
+   "43"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-21417818",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «سبإ» كام؟",
+  "options": [
+   "51",
+   "54",
+   "59",
+   "69"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-66741574",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «محمد» كام؟",
+  "options": [
+   "38",
+   "23",
+   "33",
+   "41"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-20396244",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «هود» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "1",
+   "14",
+   "8",
+   "11"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74071813",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الملك» كام؟",
+  "options": [
+   "31",
+   "15",
+   "30",
+   "28"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-75756076",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «القمر» كام؟",
+  "options": [
+   "55",
+   "50",
+   "58",
+   "54"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-9944449",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «غافر» كام؟",
+  "options": [
+   "85",
+   "95",
+   "84",
+   "100"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79978368",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الليل» كام؟",
+  "options": [
+   "19",
+   "22",
+   "16",
+   "21"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-71684788",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الفلق» كام؟",
+  "options": [
+   "5",
+   "7",
+   "10",
+   "3"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-67921474",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النبإ» كام؟",
+  "options": [
+   "40",
+   "60",
+   "20",
+   "42"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-88544676",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الحجرات» كام؟",
+  "options": [
+   "13",
+   "18",
+   "8",
+   "15"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-93385457",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الرعد» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "16",
+   "23",
+   "13",
+   "12"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-38657999",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأحزاب» كام؟",
+  "options": [
+   "72",
+   "58",
+   "75",
+   "73"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-34173763",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النصر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "111",
+   "109",
+   "110",
+   "95"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-50525276",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأعراف» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "10",
+   "17",
+   "9",
+   "7"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-31181410",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النساء» كام؟",
+  "options": [
+   "174",
+   "191",
+   "176",
+   "173"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-66033232",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الإسراء» كام؟",
+  "options": [
+   "131",
+   "111",
+   "91",
+   "116"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79612978",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الانشقاق» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "83",
+   "89",
+   "84",
+   "114"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-75160481",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المجادلة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "58",
+   "61",
+   "73",
+   "43"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-77781201",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «القلم» كام؟",
+  "options": [
+   "55",
+   "42",
+   "52",
+   "49"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-47582090",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «فصلت» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "43",
+   "41",
+   "51",
+   "39"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-56800838",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأنعام» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "26",
+   "21",
+   "7",
+   "6"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-91002709",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الشمس» كام؟",
+  "options": [
+   "14",
+   "15",
+   "35",
+   "13"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-54491248",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المعارج» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "70",
+   "71",
+   "55",
+   "100"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-37002698",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الذاريات» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "48",
+   "51",
+   "21",
+   "81"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-8026121",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «يس» كام؟",
+  "options": [
+   "80",
+   "93",
+   "63",
+   "83"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-14064742",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «البقرة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "2",
+   "22",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-42827516",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الواقعة» كام؟",
+  "options": [
+   "96",
+   "97",
+   "93",
+   "106"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-53373197",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المعارج» كام؟",
+  "options": [
+   "45",
+   "44",
+   "42",
+   "34"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74359434",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الجاثية» كام؟",
+  "options": [
+   "32",
+   "42",
+   "47",
+   "37"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-46395205",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «محمد» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "47",
+   "42",
+   "27",
+   "77"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-76734041",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الرحمن» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "55",
+   "53",
+   "52",
+   "45"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-38292042",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النجم» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "48",
+   "43",
+   "83",
+   "53"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-22134511",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «لقمان» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "31",
+   "29",
+   "34",
+   "26"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-94878571",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الطور» كام؟",
+  "options": [
+   "64",
+   "46",
+   "47",
+   "49"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-7010229",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الطارق» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "86",
+   "87",
+   "96",
+   "56"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-70316206",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «البروج» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "80",
+   "88",
+   "83",
+   "85"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-23088432",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأحقاف» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "66",
+   "44",
+   "43",
+   "46"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-39810900",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الملك» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "67",
+   "47",
+   "82",
+   "87"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-47518516",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «التوبة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "8",
+   "4",
+   "7",
+   "9"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79779145",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «لقمان» كام؟",
+  "options": [
+   "34",
+   "14",
+   "44",
+   "36"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-76974073",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الحاقة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "71",
+   "64",
+   "66",
+   "69"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-10204062",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المؤمنون» كام؟",
+  "options": [
+   "103",
+   "121",
+   "118",
+   "98"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-23183274",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الهمزة» كام؟",
+  "options": [
+   "29",
+   "9",
+   "8",
+   "14"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-69790766",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «القارعة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "98",
+   "106",
+   "96",
+   "101"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-11952863",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأنفال» كام؟",
+  "options": [
+   "70",
+   "77",
+   "73",
+   "75"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-13541230",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المجادلة» كام؟",
+  "options": [
+   "32",
+   "22",
+   "25",
+   "7"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-33563949",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النمل» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "27",
+   "22",
+   "29",
+   "17"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-57556037",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الزخرف» كام؟",
+  "options": [
+   "79",
+   "92",
+   "89",
+   "84"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-94740348",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الجمعة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "62",
+   "52",
+   "59",
+   "64"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-71865082",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «التكاثر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "104",
+   "92",
+   "102",
+   "105"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-753328",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الإسراء» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "17",
+   "22",
+   "47",
+   "2"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-2737140",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المطففين» كام؟",
+  "options": [
+   "39",
+   "38",
+   "36",
+   "31"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-73866673",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «ص» كام؟",
+  "options": [
+   "91",
+   "88",
+   "87",
+   "83"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-65661557",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الزمر» كام؟",
+  "options": [
+   "73",
+   "65",
+   "60",
+   "75"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-92320309",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الصف» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "71",
+   "61",
+   "58",
+   "76"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-43261367",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «التكاثر» كام؟",
+  "options": [
+   "10",
+   "3",
+   "13",
+   "8"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79111445",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «القيامة» كام؟",
+  "options": [
+   "40",
+   "30",
+   "60",
+   "35"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-79371684",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الشعراء» كام؟",
+  "options": [
+   "227",
+   "212",
+   "237",
+   "217"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-14193340",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الإخلاص» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "113",
+   "97",
+   "111",
+   "112"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-87609012",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الشرح» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "94",
+   "104",
+   "64",
+   "92"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-16351195",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «القدر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "112",
+   "92",
+   "87",
+   "97"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-64004858",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأعراف» كام؟",
+  "options": [
+   "206",
+   "205",
+   "203",
+   "201"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-80776087",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «عبس» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "65",
+   "90",
+   "80",
+   "85"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-68345413",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الزلزلة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "102",
+   "101",
+   "99",
+   "89"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-25526435",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الحشر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "54",
+   "69",
+   "59",
+   "79"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-16837230",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الجاثية» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "42",
+   "45",
+   "43",
+   "40"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-24980975",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «العاديات» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "100",
+   "99",
+   "70",
+   "85"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-65651865",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الجن» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "72",
+   "74",
+   "75",
+   "69"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-62906839",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «إبراهيم» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "14",
+   "11",
+   "29",
+   "24"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-58578061",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «يونس» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "10",
+   "7",
+   "25",
+   "40"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-72776854",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الدخان» كام؟",
+  "options": [
+   "59",
+   "54",
+   "56",
+   "57"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-74733441",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الانشقاق» كام؟",
+  "options": [
+   "26",
+   "20",
+   "22",
+   "25"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-5597544",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المسد» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "108",
+   "111",
+   "109",
+   "113"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-77637605",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النحل» كام؟",
+  "options": [
+   "125",
+   "148",
+   "128",
+   "113"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-25161357",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النبإ» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "78",
+   "68",
+   "93",
+   "81"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-77631727",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المائدة» كام؟",
+  "options": [
+   "119",
+   "125",
+   "130",
+   "120"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-15018229",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «المنافقون» كام؟",
+  "options": [
+   "16",
+   "11",
+   "26",
+   "13"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-83571092",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «البينة» كام؟",
+  "options": [
+   "8",
+   "7",
+   "18",
+   "23"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-67628254",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الفيل» كام؟",
+  "options": [
+   "8",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-40388827",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «ال عمران» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "8",
+   "2",
+   "3",
+   "18"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-16825632",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النساء» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "14"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-51297860",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «النصر» كام؟",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-55992619",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «القصص» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "28",
+   "38",
+   "13",
+   "48"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-75785467",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «فاطر» كام؟",
+  "options": [
+   "48",
+   "45",
+   "55",
+   "44"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-40808186",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «التكوير» كام؟",
+  "options": [
+   "39",
+   "19",
+   "29",
+   "26"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-88674973",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «التين» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "95",
+   "65",
+   "92",
+   "97"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-10215556",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «قريش» كام؟",
+  "options": [
+   "7",
+   "4",
+   "1",
+   "14"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-47242681",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «يوسف» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "14",
+   "17",
+   "12",
+   "22"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-60154364",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المدثر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "89",
+   "94",
+   "77",
+   "74"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-6891075",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الممتحنة» كام؟",
+  "options": [
+   "15",
+   "10",
+   "16",
+   "13"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-60667286",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الهمزة» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "104",
+   "103",
+   "107",
+   "84"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-70938630",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «القارعة» كام؟",
+  "options": [
+   "14",
+   "8",
+   "11",
+   "26"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-55691270",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الصافات» كام؟",
+  "options": [
+   "179",
+   "182",
+   "183",
+   "184"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-19143419",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأحزاب» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "18",
+   "23",
+   "43",
+   "33"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-19394596",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الليل» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "77",
+   "82",
+   "92",
+   "72"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-77892274",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «يونس» كام؟",
+  "options": [
+   "109",
+   "94",
+   "124",
+   "106"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-46584357",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «النحل» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "31",
+   "16",
+   "15",
+   "36"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-61317830",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الغاشية» كام؟",
+  "options": [
+   "25",
+   "21",
+   "26",
+   "24"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-64711830",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأحقاف» كام؟",
+  "options": [
+   "33",
+   "35",
+   "37",
+   "45"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-45491031",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الطلاق» كام؟",
+  "options": [
+   "2",
+   "12",
+   "15",
+   "9"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-15414038",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الصف» كام؟",
+  "options": [
+   "12",
+   "4",
+   "14",
+   "11"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-99905433",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الأعلى» كام؟",
+  "options": [
+   "16",
+   "21",
+   "4",
+   "19"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-34945307",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الروم» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "40",
+   "35",
+   "30",
+   "31"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-42253392",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «التحريم» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "46",
+   "64",
+   "67",
+   "66"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-50479078",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «العلق» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "93",
+   "101",
+   "96",
+   "98"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-12978053",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الانفطار» كام؟",
+  "options": [
+   "34",
+   "19",
+   "29",
+   "21"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-71829497",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الأنبياء» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "36",
+   "31",
+   "16",
+   "21"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-70702497",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «نوح» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "73",
+   "70",
+   "71",
+   "101"
+  ],
+  "answer": 2,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-37234127",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «الماعون» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "107",
+   "77",
+   "102",
+   "106"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-39300332",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الحاقة» كام؟",
+  "options": [
+   "52",
+   "57",
+   "37",
+   "47"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-36542130",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «قريش» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "105",
+   "108",
+   "103",
+   "106"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-25997378",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «المزمل» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "73",
+   "78",
+   "74",
+   "70"
+  ],
+  "answer": 0,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-90433549",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "سورة «العصر» رقمها كام في ترتيب المصحف؟",
+  "options": [
+   "73",
+   "103",
+   "101",
+   "108"
+  ],
+  "answer": 1,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
+ },
+ {
+  "id": "rl-92747950",
+  "category": "دين",
+  "difficulty": "medium",
+  "q": "عدد آيات سورة «الزلزلة» كام؟",
+  "options": [
+   "6",
+   "5",
+   "9",
+   "8"
+  ],
+  "answer": 3,
+  "why": "(المصدر: بيانات سور القرآن الكريم من alquran.cloud — https://api.alquran.cloud/v1/surah)"
  }
 ]
