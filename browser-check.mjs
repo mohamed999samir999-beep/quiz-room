@@ -104,16 +104,20 @@ for (let guard = 0; guard < 60; guard += 1) {
     const betChip = await frame.$('.quiz-bet-chip:not(:disabled)');
     if (betChip) await safeClick(betChip);
 
+    let answered = false;
     const typedInput = await frame.$('.quiz-typed input');
     if (typedInput) {
         await typedInput.click();
         await typedInput.type('مش عارف', { delay: 2 });
-        await clickByText('button', 'تأكد من الإجابة');
+        answered = await clickByText('button', 'تأكد من الإجابة');
     } else {
         const option = await frame.$('.quiz-option:not(:disabled)');
-        if (option) await safeClick(option);
+        if (option) {
+            await safeClick(option);
+            answered = true;
+        }
     }
-    questionsPlayed += 1;
+    if (answered) questionsPlayed += 1;
     await sleep(200);
 
     if (guard === 0) await page.screenshot({ path: `${OUT}/app-3-reveal.png` });
@@ -148,7 +152,9 @@ if (ranking) {
 
 // a thin category must say on screen what it could not supply
 await clickByText('button', 'غيّر الإعدادات');
-await sleep(500);
+await frame.waitForFunction(() => document.body.innerText.includes('إعدادات الجولة'), { timeout: 10000 });
+await sleep(400);
+await frame.waitForFunction(() => document.body.innerText.includes('كرة قدم عالمية'), { timeout: 10000 });
 const pickedCategory = await clickByText('button', 'كرة قدم عالمية');
 check('اختار قسم كورة قدم عالمية', pickedCategory);
 await clickByText('button', '20 سؤال');
