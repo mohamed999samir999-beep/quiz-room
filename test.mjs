@@ -93,12 +93,16 @@ const mix100 = await create({ name: 'اختبار', size: 100, category: 'all', 
 const comp100 = mix100.body.state.composition;
 check('جولة 100 بتاخد 100 سؤال', comp100.got.total === 100, `${comp100.got.total}`);
 check('جولة 100 بتتكوّن كاملة من غير نقص', comp100.got.easy === 40 && comp100.got.medium === 40 && comp100.got.hard === 20, JSON.stringify(comp100.got));
-const thinCategory = Object.entries(bank.reduce((acc, q) => { acc[q.category] = (acc[q.category] || 0) + 1; return acc; }, {}))
-    .filter(([, count]) => count < 30)
-    .sort((a, b) => a[1] - b[1])[0][0];
+const catCounts = Object.entries(bank.reduce((acc, q) => { acc[q.category] = (acc[q.category] || 0) + 1; return acc; }, {}))
+    .sort((a, b) => a[1] - b[1]);
+const thinCategory = catCounts[0][0];
 const thin = await create({ name: 'اختبار', size: 30, category: thinCategory, level: 'mix' });
 const thinComp = thin.body.state.composition;
-check('قسم صغير بيتكمل وبقول ليه', thinComp.got.total < 30 && thinComp.got.total > 0 && thinComp.notes.some(n => n.includes('القسم ده فيه')), JSON.stringify(thinComp));
+if (catCounts[0][1] < 30) {
+    check('قسم صغير بيتكمل وبقول ليه', thinComp.got.total < 30 && thinComp.got.total > 0 && thinComp.notes.some(n => n.includes('القسم ده فيه')), JSON.stringify(thinComp));
+} else {
+    check('مفيش قسم أقل من 30 سؤال، فالقسم الأصغر بيكمل 30', thinComp.got.total === 30, JSON.stringify(thinComp.got));
+}
 const oneLevel = await create({ name: 'اختبار', size: 20, category: 'all', level: 'hard' });
 check('لما يختار صعب بس الجولة كلها صعبة', oneLevel.body.state.composition.got.hard === 20 && oneLevel.body.state.composition.got.easy === 0, JSON.stringify(oneLevel.body.state.composition.got));
 
