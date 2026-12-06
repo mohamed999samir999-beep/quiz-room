@@ -148,7 +148,9 @@ function composeDeck(poolQuestions, size) {
         const typedTaken = draw(bag[level].typed, typedWant);
         const choiceTaken = draw(bag[level].choice, want - typedTaken.length);
         const short = want - typedTaken.length - choiceTaken.length;
-        const moreTyped = short > 0 ? draw(bag[level].typed, short) : [];
+        const typedSoFar = picked.filter((q) => q.kind === 'typed').length;
+        const typedRoom = Math.max(0, typedTarget - typedSoFar);
+        const moreTyped = short > 0 ? draw(bag[level].typed, Math.min(short, typedRoom)) : [];
         picked.push(...typedTaken, ...choiceTaken, ...moreTyped);
         const available = availability[level].typed + availability[level].choice;
         if (available < want) {
@@ -178,10 +180,8 @@ function composeDeck(poolQuestions, size) {
 
     if (picked.length < wanted) {
         const leftovers = [
-            ...bag.easy.typed, ...bag.easy.choice,
-            ...bag.medium.typed, ...bag.medium.choice,
-            ...bag.hard.typed, ...bag.hard.choice,
-            ...spare.typed, ...spare.choice,
+            ...bag.easy.choice, ...bag.medium.choice, ...bag.hard.choice, ...spare.choice,
+            ...bag.easy.typed, ...bag.medium.typed, ...bag.hard.typed, ...spare.typed,
         ];
         picked.push(...leftovers.slice(0, wanted - picked.length));
     }

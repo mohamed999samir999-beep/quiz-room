@@ -91,9 +91,9 @@ const mix100 = await create({ name: 'اختبار', size: 100, category: 'all', 
 const comp100 = mix100.body.state.composition;
 check('جولة 100 بتاخد 100 سؤال', comp100.got.total === 100, `${comp100.got.total}`);
 check('جولة 100 بتتكوّن كاملة من غير نقص', comp100.got.easy === 40 && comp100.got.medium === 40 && comp100.got.hard === 20, JSON.stringify(comp100.got));
-const thin = await create({ name: 'اختبار', size: 20, category: 'كرة قدم عالمية', level: 'mix' });
+const thin = await create({ name: 'اختبار', size: 30, category: 'أفلام عالمية', level: 'mix' });
 const thinComp = thin.body.state.composition;
-check('قسم صغير بيتكمل وبقول ليه', thinComp.got.total < 20 && thinComp.got.total > 0 && thinComp.notes.some(n => n.includes('القسم ده فيه')), JSON.stringify(thinComp));
+check('قسم صغير بيتكمل وبقول ليه', thinComp.got.total < 30 && thinComp.got.total > 0 && thinComp.notes.some(n => n.includes('القسم ده فيه')), JSON.stringify(thinComp));
 const oneLevel = await create({ name: 'اختبار', size: 20, category: 'all', level: 'hard' });
 check('لما يختار صعب بس الجولة كلها صعبة', oneLevel.body.state.composition.got.hard === 20 && oneLevel.body.state.composition.got.easy === 0, JSON.stringify(oneLevel.body.state.composition.got));
 
