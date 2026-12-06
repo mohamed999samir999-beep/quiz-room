@@ -128,6 +128,34 @@ function typedQuota(quota, typedTarget) {
 // fifth of the questions written-answer. When the chosen filter cannot supply
 // that, the round fills as close as it can and says so instead of quietly
 // skewing the difficulty.
+function questionKey(question) {
+    return String(question && question.q ? question.q : '').replace(/\s+/g, ' ').trim();
+}
+
+/** No question may appear twice in one round, whatever the bank holds. */
+function uniqueByQuestion(list, wanted, pool) {
+    const seen = new Set();
+    const out = [];
+    const push = (question) => {
+        const key = questionKey(question);
+        if (!key || seen.has(key)) return false;
+        seen.add(key);
+        out.push(question);
+        return true;
+    };
+    for (const question of list) {
+        if (out.length >= wanted) break;
+        push(question);
+    }
+    if (out.length < wanted) {
+        for (const question of shuffle(pool)) {
+            if (out.length >= wanted) break;
+            push(question);
+        }
+    }
+    return out;
+}
+
 function composeDeck(poolQuestions, size) {
     const wanted = Math.min(size, poolQuestions.length);
     const quota = {
@@ -200,7 +228,7 @@ function composeDeck(poolQuestions, size) {
         picked.push(...leftovers.slice(0, wanted - picked.length));
     }
 
-    const chosen = picked.slice(0, wanted);
+    const chosen = uniqueByQuestion(picked, wanted, poolQuestions);
     const cards = chosen.map((question) => toCard(question));
     const final = summariseCards(cards);
     const typedAvailable = availability.easy.typed + availability.medium.typed + availability.hard.typed + availability.other.typed;
@@ -221,12 +249,12 @@ function composeDeck(poolQuestions, size) {
 function buildDeck(config) {
     const size = Math.min(config.size, 100);
     if (Array.isArray(config.ids) && config.ids.length > 0) {
-        const deck = shuffle(pool(config)).slice(0, size).map((question) => toCard(question));
+        const deck = uniqueByQuestion(shuffle(pool(config)), size, pool(config)).map((question) => toCard(question));
         return { deck, composition: { asked: { size: deck.length }, got: summariseCards(deck), notes: [] } };
     }
     if (config.level && config.level !== 'mix') {
         const list = pool(config);
-        const deck = shuffle(list).slice(0, size).map((question) => toCard(question));
+        const deck = uniqueByQuestion(shuffle(list), size, list).map((question) => toCard(question));
         const notes = list.length < size ? [`القسم ده فيه ${list.length} سؤال ${LEVEL_NAME[config.level]} بس.`] : [];
         return { deck, composition: { asked: { size: Math.min(size, list.length) }, got: summariseCards(deck), notes } };
     }
@@ -543,6 +571,8 @@ async function serveStatic(res, pathname) {
         throw new HttpError(404, 'not found');
     }
 }
+
+export { composeDeck };
 
 export function createServer() {
     return http.createServer(async (req, res) => {
