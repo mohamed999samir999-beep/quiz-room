@@ -310,7 +310,7 @@ input[type="range"]::-moz-range-thumb {
 .waiting .big { font-size: 40px; margin-bottom: 8px; }
 
 .code-big {
-    font-size: 40px;
+    font-size: 48px;
     font-weight: 800;
     letter-spacing: 10px;
     direction: ltr;
@@ -419,7 +419,7 @@ input[type="range"]::-moz-range-thumb {
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
 @media (max-width: 360px) {
-    .code-big { font-size: 32px; letter-spacing: 6px; }
+    .code-big { font-size: 38px; letter-spacing: 7px; }
     .question { font-size: 19px; }
 }
 
@@ -509,4 +509,17 @@ input[type="range"]::-moz-range-thumb {
     background: var(--teal);
     border-color: var(--teal);
     color: #fff;
+}
+
+/* ---------- لينك الدعوة ---------- */
+.link-line {
+    direction: ltr;
+    text-align: center;
+    font-size: 13px;
+    word-break: break-all;
+    color: var(--teal);
+    background: rgba(14, 124, 107, 0.07);
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin: 10px 0 0;
 }

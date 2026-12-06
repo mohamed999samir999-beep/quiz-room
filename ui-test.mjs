@@ -91,13 +91,13 @@ await host.waitForSelector('.question', { timeout: 10000 });
 await guest.waitForSelector('.question', { timeout: 10000 });
 await shot(host, 'room-6-question');
 
-const betBounds = await host.$eval('#bet-range', (node) => ({ min: node.min, max: node.max }));
-check('الرهان من 1 لطول الجولة في الواجهة', betBounds.min === '1' && betBounds.max === '4', JSON.stringify(betBounds));
+const betBoxes = await host.$$eval('[data-bet]', (nodes) => nodes.map((node) => Number(node.dataset.bet)));
+check('الرهان شبكة مربعات من 1 لطول الجولة', betBoxes.length === 4 && betBoxes[0] === 1 && betBoxes[3] === 4, JSON.stringify(betBoxes));
 
 async function answer(page, optionIndex = 0) {
     await page.waitForSelector('#answer-go', { timeout: 8000 });
-    const presets = await page.$$('[data-preset]');
-    if (presets.length) await presets[Math.min(1, presets.length - 1)].click();
+    const boxes = await page.$$('[data-bet]');
+    if (boxes.length) await boxes[0].click();
     const typed = await page.$('#typed');
     if (typed) {
         await typed.click();

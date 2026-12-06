@@ -121,9 +121,18 @@ function renderHome() {
         <label class="label" for="name">اسمك</label>
         <input id="name" type="text" inputmode="text" autocomplete="given-name" maxlength="24" value="${escapeHtml(form.name)}" placeholder="اكتب اسمك">
     </div>
-    <div class="btn-row">
-        <button class="primary" data-go="create">اعمل غرفة جديدة</button>
-        <button class="ghost wide" data-go="join">عندي كود غرفة</button>
+    <div class="card">
+        <span class="label">عندك كود غرفة؟</span>
+        <input id="code" class="code-input" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" maxlength="6" value="${escapeHtml(form.code)}" placeholder="ABC123">
+        <div class="btn-row" style="margin-top:12px">
+            <button class="primary" id="join-go" ${form.code ? '' : 'disabled'}>دخل الغرفة بالكود</button>
+        </div>
+        <p class="hint">اكتب الكود اللي صاحب الغرفة بعتهولك، وهتلعب من موبايلك.</p>
+    </div>
+    <div class="card center">
+        <span class="label">مش عندك كود؟</span>
+        <p class="hint">اعمل غرفة جديدة وابعت الكود أو اللينك لأصحابك، وكل واحد يلعب من موبايله.</p>
+        <button class="ghost wide" data-go="create">اعمل غرفة جديدة</button>
     </div>
     ${installBlock()}
     <p class="foot">كل واحد بيجاوب من موبايله. محدش بيشوف إجابة حد غير لما الكل يجاوب.</p>
@@ -317,9 +326,11 @@ function renderBusRoom(you, isHost) {
             <span class="label">كود الغرفة</span>
             <div class="code-big">${escapeHtml(state.code)}</div>
             <p class="hint">ابعت الكود أو اللينك لأصحابك، وهما يدخلوا بيه.</p>
+            <div class="link-line">${escapeHtml(inviteLink())}</div>
             <div class="btn-row" style="margin-top:12px">
                 <button class="wide" id="share-code">ابعت الكود واللينك</button>
                 <button class="ghost wide" id="copy-code">انسخ الكود</button>
+                <button class="ghost wide" id="copy-link">انسخ اللينك</button>
             </div>
         </div>
         <div class="card">
@@ -492,9 +503,11 @@ function renderRoom() {
             <span class="label">كود الغرفة</span>
             <div class="code-big">${escapeHtml(state.code)}</div>
             <p class="hint">ابعت الكود أو اللينك لأصحابك، وهما يدخلوا بيه.</p>
+            <div class="link-line">${escapeHtml(inviteLink())}</div>
             <div class="btn-row" style="margin-top:12px">
                 <button class="wide" id="share-code">ابعت الكود واللينك</button>
                 <button class="ghost wide" id="copy-code">انسخ الكود</button>
+                <button class="ghost wide" id="copy-link">انسخ اللينك</button>
             </div>
         </div>
         <div class="card">
@@ -734,6 +747,8 @@ function bind() {
         codeInput.addEventListener('input', () => {
             form.code = codeInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
             codeInput.value = form.code;
+            const go = document.getElementById('join-go');
+            if (go) go.disabled = !form.code;
         });
     }
 
@@ -787,6 +802,16 @@ function bind() {
             copyCode.textContent = 'اتنسخ ✓';
         } catch {
             copyCode.textContent = state.code;
+        }
+    });
+
+    const copyLink = document.getElementById('copy-link');
+    if (copyLink) copyLink.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(inviteLink());
+            copyLink.textContent = 'اتنسخ ✓';
+        } catch {
+            copyLink.textContent = inviteLink();
         }
     });
 
@@ -994,8 +1019,12 @@ async function leaveNow(confirmFirst) {
     }
 }
 
+function inviteLink() {
+    return `${location.origin}${location.pathname}?code=${state.code}`;
+}
+
 function shareRoom() {
-    const link = `${location.origin}${location.pathname}?code=${state.code}`;
+    const link = inviteLink();
     const text = `يلا نلعب لعبة معلومات عامة\nالكود: ${state.code}\n${link}`;
     if (navigator.share) {
         navigator.share({ text }).catch(() => {});
