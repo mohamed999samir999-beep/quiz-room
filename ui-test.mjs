@@ -1,0 +1,171 @@
+// Drives the real client in a real browser with two players, the way two
+// phones would, and saves a screenshot of every screen.
+//
+// Run: node ui-test.mjs
+
+import puppeteer from 'puppeteer-core';
+import { mkdir } from 'node:fs/promises';
+import { createServer } from './server.mjs';
+
+const server = createServer();
+await new Promise((resolve) => server.listen(0, resolve));
+const BASE = `http://127.0.0.1:${server.address().port}`;
+const OUT = '/downloads/shots';
+await mkdir(OUT, { recursive: true });
+
+let failures = 0;
+let passes = 0;
+function check(name, ok, detail = '') {
+    if (ok) { passes += 1; console.log(`  ok   ${name}`); }
+    else { failures += 1; console.log(`  FAIL ${name}${detail ? ` — ${detail}` : ''}`); }
+}
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// a short room so the whole round can be played out in a test
+const created = await (await fetch(`${BASE}/api/rooms`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ name: 'محمد', size: 4, ids: ['ef-ard', 'gk-cairo', 'ef-kitkat', 'af-ahly-caf'] }),
+})).json();
+const code = created.code;
+check('الغرفة اتعملت بكود', /^[A-Z0-9]{6}$/.test(code), code);
+
+const browser = await puppeteer.launch({
+    executablePath: '/usr/bin/google-chrome',
+    headless: true,
+    args: ['--no-sandbox', '--disable-dev-shm-usage', '--lang=ar'],
+});
+
+async function newPlayer() {
+    const context = await browser.createBrowserContext();
+    const page = await context.newPage();
+    await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+    page.on('pageerror', (error) => console.log('  page error:', error.message));
+    return page;
+}
+
+async function shot(page, name) {
+    await sleep(300);
+    await page.screenshot({ path: `${OUT}/${name}.png` });
+}
+
+const host = await newPlayer();
+await host.goto(BASE, { waitUntil: 'networkidle2' });
+await host.waitForSelector('#name');
+await shot(host, 'room-1-home');
+
+// the create screen, filled in, before pressing the button
+await host.type('#name', 'محمد');
+await host.click('[data-go="create"]');
+await host.waitForSelector('#create-go');
+await shot(host, 'room-2-create');
+
+// join the room the API created, as the host phone
+await host.evaluate((session) => {
+    localStorage.setItem('quizRoomSession', JSON.stringify(session));
+}, { code: created.code, playerId: created.playerId, token: created.token, name: 'محمد' });
+await host.goto(BASE, { waitUntil: 'networkidle2' });
+await host.waitForSelector('.code-big', { timeout: 10000 });
+const shownCode = await host.$eval('.code-big', (node) => node.textContent.trim());
+check('صاحب الغرفة شايف نفس الكود', shownCode === code, shownCode);
+await shot(host, 'room-3-lobby-host');
+
+const guest = await newPlayer();
+await guest.goto(`${BASE}/?code=${code}`, { waitUntil: 'networkidle2' });
+await guest.waitForSelector('#join-go');
+const prefilled = await guest.$eval('#code', (node) => node.value);
+check('اللينك بيملا الكود لوحده', prefilled === code, prefilled);
+await guest.type('#name', 'سارة');
+await shot(guest, 'room-4-join');
+await guest.click('#join-go');
+await guest.waitForSelector('.player', { timeout: 10000 });
+
+await host.waitForFunction(() => document.querySelectorAll('.player').length === 2, { timeout: 10000 });
+await shot(host, 'room-5-lobby-two');
+
+const lobbyText = await host.evaluate(() => document.body.innerText);
+check('اللوبي بيقول تكوين الجولة', /إجابة مكتوبة/.test(lobbyText) && /الجولة 4 سؤال/.test(lobbyText));
+
+await host.click('#start-go');
+await host.waitForSelector('.question', { timeout: 10000 });
+await guest.waitForSelector('.question', { timeout: 10000 });
+await shot(host, 'room-6-question');
+
+const betBounds = await host.$eval('#bet-range', (node) => ({ min: node.min, max: node.max }));
+check('الرهان من 1 لطول الجولة في الواجهة', betBounds.min === '1' && betBounds.max === '4', JSON.stringify(betBounds));
+
+async function answer(page, optionIndex = 0) {
+    await page.waitForSelector('#answer-go', { timeout: 8000 });
+    const presets = await page.$$('[data-preset]');
+    if (presets.length) await presets[Math.min(1, presets.length - 1)].click();
+    const typed = await page.$('#typed');
+    if (typed) {
+        await typed.click();
+        await typed.type('مش عارف', { delay: 3 });
+    } else {
+        const options = await page.$$('[data-option]');
+        await options[Math.min(optionIndex, options.length - 1)].click();
+    }
+    await page.waitForFunction(() => {
+        const button = document.getElementById('answer-go');
+        return button && !button.disabled;
+    }, { timeout: 8000 });
+    await page.click('#answer-go');
+    await sleep(400);
+}
+
+async function readyToAnswer(page, timeout = 6000) {
+    try {
+        await page.waitForSelector('#answer-go', { timeout });
+        return true;
+    } catch {
+        return false;
+    }
+}
+
+// host answers first, then the guest: nothing about either answer shows until both are in
+await answer(host, 0);
+await host.waitForSelector('.waiting', { timeout: 10000 });
+await shot(host, 'room-7-waiting');
+
+const guestTextBefore = await guest.evaluate(() => document.body.innerText);
+check('الشاشة التانية لسه من غير كشف', (await guest.$('.score-row')) === null);
+check('الشاشة التانية شايفة إن الأول جاوب بس مش رهانه', /جاوب/.test(guestTextBefore) && !/رهانات وإجابات الكل/.test(guestTextBefore));
+await shot(guest, 'room-8-guest-still-answering');
+
+await answer(guest, 1);
+await guest.waitForSelector('.score-row', { timeout: 10000 });
+await host.waitForSelector('#next-go', { timeout: 10000 });
+await shot(host, 'room-9-reveal-host');
+await shot(guest, 'room-10-reveal-guest');
+
+const revealText = await host.evaluate(() => document.body.innerText);
+check('الكشف بيوري رهانات وإجابات الكل', /رهانات وإجابات الكل/.test(revealText));
+
+// play the rest of the round to the standings
+for (let guard = 0; guard < 40; guard += 1) {
+    if (await host.$('.standings')) break;
+    if (await host.$('#next-go')) {
+        await host.click('#next-go');
+        await sleep(800);
+        continue;
+    }
+    if (await readyToAnswer(host)) await answer(host, guard % 4);
+    if (await readyToAnswer(guest, 5000)) await answer(guest, (guard + 1) % 4);
+    await sleep(500);
+}
+await host.waitForSelector('.standings', { timeout: 15000 });
+await shot(host, 'room-11-standings');
+await shot(guest, 'room-12-standings-guest');
+
+const standingsText = await host.evaluate(() => document.body.innerText);
+check('الترتيب ظاهر في الآخر', /الترتيب/.test(standingsText));
+const prizes = await host.evaluate(() => [...document.querySelectorAll('.standings img.prize')].map((img) => img.getAttribute('src')));
+check('الكأس للأول', prizes.includes('/prize-cup.png'), JSON.stringify(prizes));
+check('البطيخة والحمار لآخر واحد', prizes.includes('/prize-watermelon.png') && prizes.includes('/prize-donkey.png'), JSON.stringify(prizes));
+check('الكلام مرح مش بيسخر', /الجولة الجاية ليك/.test(standingsText));
+
+await browser.close();
+server.close();
+console.log(`\n${passes} تمام، ${failures} غلط — الصور في ${OUT}`);
+process.exit(failures === 0 ? 0 : 1);

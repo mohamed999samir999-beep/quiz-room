@@ -1,0 +1,547 @@
+// Room server for لعبة معلومات عامة.
+//
+// A room is created with a fresh short code. Players join by code, the host
+// starts the round, and every player answers on their own phone. Nobody sees
+// another player's bet or answer until the last player in the room has
+// answered; then the room reveals every bet, every answer and the points
+// together, and the host moves on.
+//
+// State is in memory: a room lives for ROOM_TTL_MS after its last activity.
+
+import http from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { randomUUID, randomBytes } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { betRange, validBet, defaultBet, settle, matchesTyped, shuffle, toCard, ROUND_SIZES } from './rules.mjs';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const PUBLIC_DIR = path.join(HERE, 'public');
+const QUESTIONS_FILE = path.join(HERE, 'questions.json');
+
+const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const CODE_LENGTH = 6;
+const ROOM_TTL_MS = 2 * 60 * 60 * 1000;
+
+const questions = JSON.parse(await readFile(QUESTIONS_FILE, 'utf8'));
+
+/** @type {Map<string, Room>} */
+const rooms = new Map();
+
+function newCode() {
+    for (let attempt = 0; attempt < 1000; attempt += 1) {
+        const bytes = randomBytes(CODE_LENGTH);
+        let code = '';
+        for (let i = 0; i < CODE_LENGTH; i += 1) code += CODE_ALPHABET[bytes[i] % CODE_ALPHABET.length];
+        if (!rooms.has(code)) return code;
+    }
+    throw new Error('could not allocate a room code');
+}
+
+function newToken() {
+    return randomBytes(16).toString('hex');
+}
+
+function sweep() {
+    const now = Date.now();
+    for (const [code, room] of rooms) {
+        if (now - room.updatedAt > ROOM_TTL_MS) rooms.delete(code);
+    }
+}
+
+function pool(config) {
+    if (Array.isArray(config.ids) && config.ids.length > 0) {
+        const byId = new Map(questions.map((q) => [q.id, q]));
+        return config.ids.map((id) => byId.get(id)).filter(Boolean);
+    }
+    return questions.filter(
+        (q) => (config.category === 'all' || q.category === config.category) && (config.level === 'mix' || q.difficulty === config.level),
+    );
+}
+
+const MIX_SHARE = { easy: 0.4, medium: 0.4, hard: 0.2 };
+const TYPED_SHARE = 0.2;
+const LEVEL_NAME = { easy: 'سهل', medium: 'متوسط', hard: 'صعب' };
+
+function countGrid(list) {
+    const grid = {
+        easy: { typed: 0, choice: 0 },
+        medium: { typed: 0, choice: 0 },
+        hard: { typed: 0, choice: 0 },
+        other: { typed: 0, choice: 0 },
+    };
+    for (const question of list) {
+        const level = grid[question.difficulty] ? question.difficulty : 'other';
+        grid[level][question.kind === 'typed' ? 'typed' : 'choice'] += 1;
+    }
+    return grid;
+}
+
+function summariseCards(cards) {
+    const got = { easy: 0, medium: 0, hard: 0, typed: 0, total: cards.length };
+    for (const card of cards) {
+        if (got[card.difficulty] !== undefined) got[card.difficulty] += 1;
+        if (card.typed) got.typed += 1;
+    }
+    return got;
+}
+
+// Split the written-answer share across the three levels so the totals add up
+// to the round's typed target (largest remainder, so no level drifts).
+function typedQuota(quota, typedTarget) {
+    const raw = ['easy', 'medium', 'hard'].map((level) => ({ level, value: quota[level] * TYPED_SHARE }));
+    const result = { easy: 0, medium: 0, hard: 0 };
+    let assigned = 0;
+    for (const entry of raw) {
+        result[entry.level] = Math.floor(entry.value);
+        assigned += result[entry.level];
+    }
+    const order = [...raw].sort((a, b) => (b.value - Math.floor(b.value)) - (a.value - Math.floor(a.value)));
+    let index = 0;
+    while (assigned < typedTarget && order.length > 0) {
+        const entry = order[index % order.length];
+        if (quota[entry.level] > result[entry.level]) {
+            result[entry.level] += 1;
+            assigned += 1;
+        }
+        index += 1;
+        if (index > 50) break;
+    }
+    return result;
+}
+
+// A mixed round is built to 40% easy, 40% medium, 20% hard, with roughly a
+// fifth of the questions written-answer. When the chosen filter cannot supply
+// that, the round fills as close as it can and says so instead of quietly
+// skewing the difficulty.
+function composeDeck(poolQuestions, size) {
+    const wanted = Math.min(size, poolQuestions.length);
+    const quota = {
+        easy: Math.round(wanted * MIX_SHARE.easy),
+        medium: Math.round(wanted * MIX_SHARE.medium),
+    };
+    quota.hard = Math.max(0, wanted - quota.easy - quota.medium);
+
+    const availability = countGrid(poolQuestions);
+    const notes = [];
+
+    const bag = { easy: { typed: [], choice: [] }, medium: { typed: [], choice: [] }, hard: { typed: [], choice: [] } };
+    const spare = { typed: [], choice: [] };
+    for (const question of shuffle(poolQuestions)) {
+        const kind = question.kind === 'typed' ? 'typed' : 'choice';
+        if (bag[question.difficulty]) bag[question.difficulty][kind].push(question);
+        else spare[kind].push(question);
+    }
+
+    const picked = [];
+    const draw = (list, count) => list.splice(0, Math.max(0, count));
+    const typedTarget = Math.round(wanted * TYPED_SHARE);
+    const typedByLevel = typedQuota(quota, typedTarget);
+
+    for (const level of ['easy', 'medium', 'hard']) {
+        const want = quota[level];
+        if (want <= 0) continue;
+        const typedWant = Math.min(typedByLevel[level], bag[level].typed.length);
+        const typedTaken = draw(bag[level].typed, typedWant);
+        const choiceTaken = draw(bag[level].choice, want - typedTaken.length);
+        const short = want - typedTaken.length - choiceTaken.length;
+        const moreTyped = short > 0 ? draw(bag[level].typed, short) : [];
+        picked.push(...typedTaken, ...choiceTaken, ...moreTyped);
+        const available = availability[level].typed + availability[level].choice;
+        if (available < want) {
+            notes.push(`القسم ده فيه ${available} سؤال ${LEVEL_NAME[level]} بس، والباقي اتكمل من مستويات تانية.`);
+        }
+    }
+
+    // typed top-up: bring the written-answer share up to a fifth when the pool allows
+    let typedCount = picked.filter((q) => q.kind === 'typed').length;
+    for (const level of ['easy', 'medium', 'hard']) {
+        while (typedCount < typedTarget && bag[level].typed.length > 0) {
+            let swapAt = -1;
+            for (let i = picked.length - 1; i >= 0; i -= 1) {
+                if (picked[i].kind !== 'typed' && picked[i].difficulty === level) { swapAt = i; break; }
+            }
+            if (swapAt < 0) {
+                for (let i = picked.length - 1; i >= 0; i -= 1) {
+                    if (picked[i].kind !== 'typed') { swapAt = i; break; }
+                }
+            }
+            if (swapAt < 0) break;
+            picked.splice(swapAt, 1);
+            picked.push(bag[level].typed.shift());
+            typedCount += 1;
+        }
+    }
+
+    if (picked.length < wanted) {
+        const leftovers = [
+            ...bag.easy.typed, ...bag.easy.choice,
+            ...bag.medium.typed, ...bag.medium.choice,
+            ...bag.hard.typed, ...bag.hard.choice,
+            ...spare.typed, ...spare.choice,
+        ];
+        picked.push(...leftovers.slice(0, wanted - picked.length));
+    }
+
+    const chosen = picked.slice(0, wanted);
+    const cards = chosen.map((question) => toCard(question));
+    const final = summariseCards(cards);
+    const typedAvailable = availability.easy.typed + availability.medium.typed + availability.hard.typed + availability.other.typed;
+    if (typedAvailable < typedTarget) {
+        notes.push(`الأسئلة المكتوبة في القسم ده ${typedAvailable} سؤال بس من ${wanted}.`);
+    }
+
+    return {
+        deck: cards,
+        composition: {
+            asked: { size: wanted, easy: quota.easy, medium: quota.medium, hard: quota.hard, typed: typedTarget },
+            got: final,
+            notes,
+        },
+    };
+}
+
+function buildDeck(config) {
+    const size = Math.min(config.size, 100);
+    if (Array.isArray(config.ids) && config.ids.length > 0) {
+        const deck = shuffle(pool(config)).slice(0, size).map((question) => toCard(question));
+        return { deck, composition: { asked: { size: deck.length }, got: summariseCards(deck), notes: [] } };
+    }
+    if (config.level && config.level !== 'mix') {
+        const list = pool(config);
+        const deck = shuffle(list).slice(0, size).map((question) => toCard(question));
+        const notes = list.length < size ? [`القسم ده فيه ${list.length} سؤال ${LEVEL_NAME[config.level]} بس.`] : [];
+        return { deck, composition: { asked: { size: Math.min(size, list.length) }, got: summariseCards(deck), notes } };
+    }
+    return composeDeck(pool(config), size);
+}
+
+function publicPlayers(room) {
+    return [...room.players.values()].map((p) => ({
+        id: p.id,
+        name: p.name,
+        score: p.score,
+        answered: p.answers.has(room.index),
+        host: p.id === room.hostId,
+    }));
+}
+
+function questionView(room) {
+    const card = room.deck[room.index];
+    if (!card) return null;
+    return {
+        id: card.id,
+        category: card.category,
+        difficulty: card.difficulty,
+        q: card.q,
+        typed: card.typed,
+        options: card.options.map((o) => o.text),
+    };
+}
+
+function standings(room) {
+    return [...room.players.values()]
+        .map((p) => ({ id: p.id, name: p.name, score: p.score }))
+        .sort((a, b) => b.score - a.score);
+}
+
+function stateFor(room, player) {
+    const revealed = room.status === 'reveal' || room.status === 'finished';
+    const own = player.answers.get(room.index);
+    return {
+        code: room.code,
+        status: room.status,
+        youId: player.id,
+        hostId: room.hostId,
+        index: room.index,
+        total: room.deck.length,
+        composition: room.composition,
+        bet: betRange(room.deck.length),
+        defaultBet: defaultBet(room.deck.length),
+        question: room.status === 'lobby' ? null : questionView(room),
+        players: publicPlayers(room),
+        yourAnswer: own
+            ? { bet: own.bet, choiceText: own.choiceText, right: revealed ? own.right : null }
+            : null,
+        reveal: revealed ? room.reveal : null,
+        standings: room.status === 'finished' ? standings(room) : null,
+    };
+}
+
+function revealNow(room) {
+    const card = room.deck[room.index];
+    const rows = [...room.players.values()].map((p) => {
+        const answer = p.answers.get(room.index);
+        const right = Boolean(answer?.right);
+        const delta = answer ? (right ? answer.bet : -answer.bet) : 0;
+        p.score = settle(p.score, answer?.bet ?? 0, right);
+        return {
+            id: p.id,
+            name: p.name,
+            bet: answer?.bet ?? 0,
+            choiceText: answer?.choiceText ?? 'مفيش إجابة',
+            right,
+            delta,
+            score: p.score,
+        };
+    });
+    room.reveal = {
+        index: room.index,
+        correctText: card.answerText,
+        why: card.why,
+        rows: rows.sort((a, b) => b.delta - a.delta),
+    };
+    room.status = 'reveal';
+    room.updatedAt = Date.now();
+}
+
+function everyoneAnswered(room) {
+    if (room.players.size === 0) return false;
+    for (const player of room.players.values()) {
+        if (!player.answers.has(room.index)) return false;
+    }
+    return true;
+}
+
+class HttpError extends Error {
+    constructor(status, message) {
+        super(message);
+        this.status = status;
+    }
+}
+
+function requireRoom(code) {
+    sweep();
+    const room = rooms.get(String(code || '').toUpperCase());
+    if (!room) throw new HttpError(404, 'مفيش غرفة بالكود ده');
+    return room;
+}
+
+function requirePlayer(room, body) {
+    const player = room.players.get(String(body.playerId || ''));
+    if (!player) throw new HttpError(403, 'اللاعب مش في الغرفة دي');
+    if (body.token !== player.token) throw new HttpError(403, 'توكن اللاعب غلط');
+    return player;
+}
+
+function requireHost(room, player) {
+    if (player.id !== room.hostId) throw new HttpError(403, 'ده مش صاحب الغرفة');
+}
+
+async function readJson(req) {
+    const chunks = [];
+    let size = 0;
+    for await (const chunk of req) {
+        size += chunk.length;
+        if (size > 64 * 1024) throw new HttpError(413, 'الطلب كبير');
+        chunks.push(chunk);
+    }
+    if (chunks.length === 0) return {};
+    try {
+        return JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    } catch {
+        throw new HttpError(400, 'JSON غير صالح');
+    }
+}
+
+function send(res, status, payload) {
+    const body = JSON.stringify(payload);
+    res.writeHead(status, {
+        'content-type': 'application/json; charset=utf-8',
+        'cache-control': 'no-store',
+        'access-control-allow-origin': '*',
+        'access-control-allow-headers': 'content-type',
+        'access-control-allow-methods': 'GET,POST,OPTIONS',
+    });
+    res.end(body);
+}
+
+async function serveStatic(res, pathname) {
+    const file = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
+    if (file.includes('..')) throw new HttpError(404, 'not found');
+    const target = path.join(PUBLIC_DIR, file);
+    try {
+        const data = await readFile(target);
+        const types = {
+            '.js': 'text/javascript; charset=utf-8',
+            '.css': 'text/css; charset=utf-8',
+            '.webmanifest': 'application/manifest+json; charset=utf-8',
+            '.svg': 'image/svg+xml',
+            '.png': 'image/png',
+            '.jpg': 'image/jpeg',
+            '.ico': 'image/x-icon',
+        };
+        const type = types[path.extname(file)] ?? 'text/html; charset=utf-8';
+        res.writeHead(200, { 'content-type': type, 'cache-control': 'no-store' });
+        res.end(data);
+    } catch {
+        throw new HttpError(404, 'not found');
+    }
+}
+
+export function createServer() {
+    return http.createServer(async (req, res) => {
+        try {
+            const url = new URL(req.url, 'http://localhost');
+            const parts = url.pathname.split('/').filter(Boolean);
+
+            if (req.method === 'OPTIONS') {
+                send(res, 204, {});
+                return;
+            }
+
+            if (parts[0] === 'api' && parts[1] === 'meta' && req.method === 'GET') {
+                const categories = new Map();
+                for (const question of questions) {
+                    const entry = categories.get(question.category) ?? { count: 0, grid: countGrid([]) };
+                    entry.count += 1;
+                    const level = entry.grid[question.difficulty] ? question.difficulty : 'other';
+                    entry.grid[level][question.kind === 'typed' ? 'typed' : 'choice'] += 1;
+                    categories.set(question.category, entry);
+                }
+                send(res, 200, {
+                    total: questions.length,
+                    grid: countGrid(questions),
+                    categories: [...categories].map(([name, entry]) => ({ name, count: entry.count, grid: entry.grid })),
+                    levels: ['mix', 'easy', 'medium', 'hard'],
+                    roundSizes: ROUND_SIZES,
+                    startScore: 20,
+                });
+                return;
+            }
+
+            if (parts[0] === 'api' && parts[1] === 'rooms' && parts.length === 2 && req.method === 'POST') {
+                const body = await readJson(req);
+                const name = String(body.name || '').trim().slice(0, 24) || 'اللاعب 1';
+                const config = {
+                    category: body.category || 'all',
+                    level: body.level || 'mix',
+                    size: Number(body.size) || 20,
+                    ids: Array.isArray(body.ids) ? body.ids : undefined,
+                };
+                const { deck, composition } = buildDeck(config);
+                if (deck.length === 0) throw new HttpError(400, 'مفيش أسئلة بالاختيار ده');
+                const code = newCode();
+                const host = { id: randomUUID(), name, token: newToken(), score: 20, answers: new Map() };
+                const room = {
+                    code,
+                    createdAt: Date.now(),
+                    updatedAt: Date.now(),
+                    hostId: host.id,
+                    status: 'lobby',
+                    config,
+                    deck,
+                    composition,
+                    index: 0,
+                    players: new Map([[host.id, host]]),
+                    reveal: null,
+                };
+                rooms.set(code, room);
+                send(res, 201, { code, playerId: host.id, token: host.token, state: stateFor(room, host) });
+                return;
+            }
+
+            if (parts[0] === 'api' && parts[1] === 'rooms' && parts[3]) {
+                const room = requireRoom(parts[2]);
+                const action = parts[3];
+
+                if (action === 'state' && req.method === 'GET') {
+                    const playerId = url.searchParams.get('playerId');
+                    const token = url.searchParams.get('token');
+                    const player = requirePlayer(room, { playerId, token });
+                    send(res, 200, stateFor(room, player));
+                    return;
+                }
+
+                if (action === 'join' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    if (room.status !== 'lobby') throw new HttpError(409, 'اللعبة بدأت بالفعل');
+                    const name = String(body.name || '').trim().slice(0, 24) || `لاعب ${room.players.size + 1}`;
+                    const player = { id: randomUUID(), name, token: newToken(), score: 20, answers: new Map() };
+                    room.players.set(player.id, player);
+                    room.updatedAt = Date.now();
+                    send(res, 200, { code: room.code, playerId: player.id, token: player.token, state: stateFor(room, player) });
+                    return;
+                }
+
+                if (action === 'start' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    const player = requirePlayer(room, body);
+                    requireHost(room, player);
+                    if (room.status !== 'lobby') throw new HttpError(409, 'اللعبة بدأت بالفعل');
+                    room.status = 'question';
+                    room.index = 0;
+                    room.reveal = null;
+                    room.updatedAt = Date.now();
+                    send(res, 200, stateFor(room, player));
+                    return;
+                }
+
+                if (action === 'answer' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    const player = requirePlayer(room, body);
+                    if (room.status !== 'question') throw new HttpError(409, 'مش وقت الإجابة دلوقتي');
+                    if (player.answers.has(room.index)) throw new HttpError(409, 'انت جاوبت السؤال ده بالفعل');
+                    const card = room.deck[room.index];
+                    const bet = Number(body.bet);
+                    if (!validBet(room.deck.length, bet)) {
+                        throw new HttpError(400, `الرهان لازم يكون من 1 لـ ${room.deck.length}`);
+                    }
+
+                    let right = false;
+                    let choiceText = '';
+                    if (card.typed) {
+                        const text = String(body.text || '').trim();
+                        if (!text) throw new HttpError(400, 'اكتب إجابتك الأول');
+                        right = matchesTyped(text, card.accepts);
+                        choiceText = text;
+                    } else {
+                        const optionIndex = Number(body.optionIndex);
+                        const option = card.options[optionIndex];
+                        if (!option) throw new HttpError(400, 'اختار إجابة من الاختيارات');
+                        right = option.correct;
+                        choiceText = option.text;
+                    }
+                    player.answers.set(room.index, { bet, right, choiceText, at: Date.now() });
+                    room.updatedAt = Date.now();
+                    if (everyoneAnswered(room)) revealNow(room);
+                    send(res, 200, stateFor(room, player));
+                    return;
+                }
+
+                if (action === 'next' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    const player = requirePlayer(room, body);
+                    requireHost(room, player);
+                    if (room.status !== 'reveal') throw new HttpError(409, 'لسه مفيش كشف للإجابات');
+                    if (room.index + 1 >= room.deck.length) {
+                        room.status = 'finished';
+                        room.updatedAt = Date.now();
+                        send(res, 200, stateFor(room, player));
+                        return;
+                    }
+                    room.index += 1;
+                    room.status = 'question';
+                    room.reveal = null;
+                    room.updatedAt = Date.now();
+                    send(res, 200, stateFor(room, player));
+                    return;
+                }
+            }
+
+            if (parts[0] === 'api') throw new HttpError(404, 'مفيش المسار ده');
+            await serveStatic(res, url.pathname);
+        } catch (error) {
+            const status = error instanceof HttpError ? error.status : 500;
+            send(res, status, { error: error.message || 'خطأ غير متوقع' });
+        }
+    });
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+    const port = Number(process.env.PORT) || 8787;
+    const server = createServer();
+    server.listen(port, () => {
+        console.log(`quiz room server on http://localhost:${port} (${questions.length} questions)`);
+    });
+}

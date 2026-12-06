@@ -1,0 +1,33 @@
+{
+    "name": "لعبة معلومات عامة",
+    "short_name": "معلومات عامة",
+    "description": "لعبة معلومات عامة بالغرف: كل واحد يجاوب من موبايله، ومحدش يشوف إجابة حد غير لما الكل يجاوب.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f6f4ef",
+    "theme_color": "#0e7c6b",
+    "dir": "rtl",
+    "lang": "ar",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

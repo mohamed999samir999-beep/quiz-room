@@ -1,0 +1,802 @@
+// Client for the room version of لعبة معلومات عامة.
+// Every player answers on their own phone. Nothing about another player's bet
+// or answer is shown until the last player in the room has answered.
+
+const app = document.getElementById('app');
+const STORE_KEY = 'quizRoomSession';
+
+const LEVELS = [
+    { id: 'mix', name: 'خليط' },
+    { id: 'easy', name: 'سهل' },
+    { id: 'medium', name: 'متوسط' },
+    { id: 'hard', name: 'صعب' },
+];
+
+let meta = null;
+let session = loadSession();
+let state = null;
+let screen = 'home';
+let form = { name: session?.name || '', code: '', category: 'all', level: 'mix', size: 20 };
+let ui = { bet: null, option: null, text: '' };
+let key = '';
+let error = '';
+let busy = false;
+let pollTimer = null;
+let pollBusy = false;
+
+function loadSession() {
+    try {
+        const raw = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
+        return raw && raw.code && raw.playerId && raw.token ? raw : null;
+    } catch {
+        return null;
+    }
+}
+
+function saveSession(value) {
+    session = value;
+    if (value) localStorage.setItem(STORE_KEY, JSON.stringify(value));
+    else localStorage.removeItem(STORE_KEY);
+}
+
+async function call(method, path, body) {
+    const response = await fetch(path, {
+        method,
+        headers: body ? { 'content-type': 'application/json' } : undefined,
+        body: body ? JSON.stringify(body) : undefined,
+    });
+    let data = null;
+    try {
+        data = await response.json();
+    } catch {
+        data = null;
+    }
+    if (!response.ok) throw new Error((data && data.error) || 'حصلت مشكلة، جرب تاني');
+    return data;
+}
+
+let installPrompt = null;
+
+function isStandalone() {
+    return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+}
+
+function installBlock() {
+    if (isStandalone()) return '';
+    if (installPrompt) {
+        return `<button class="ghost wide" id="install-go" style="margin-top:10px">ثبّت اللعبة على الموبايل</button>`;
+    }
+    return `<p class="note center">تحبها على الشاشة الرئيسية؟ من كروم: القائمة ← تثبيت التطبيق. من سفاري: زرار المشاركة ← إضافة إلى الشاشة الرئيسية.</p>`;
+}
+
+function escapeHtml(value) {
+    return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function categoryGrid() {
+    if (!meta) return null;
+    if (form.category === 'all') return meta.grid || null;
+    const found = (meta.categories || []).find((category) => category.name === form.category);
+    return found ? found.grid : null;
+}
+
+function poolCount() {
+    if (!meta) return 0;
+    const grid = categoryGrid();
+    if (!grid) return meta.total || 0;
+    let total = 0;
+    for (const level of ['easy', 'medium', 'hard', 'other']) {
+        const row = grid[level];
+        if (!row) continue;
+        if (form.level !== 'mix' && level !== form.level) continue;
+        total += (row.typed || 0) + (row.choice || 0);
+    }
+    return total;
+}
+
+function compositionLine(composition) {
+    if (!composition || !composition.got || !composition.got.total) return '';
+    const got = composition.got;
+    const asked = composition.asked || {};
+    if (asked.easy === undefined) {
+        return `الجولة ${got.total} سؤال، منها ${got.typed || 0} إجابة مكتوبة.`;
+    }
+    return `الجولة ${got.total} سؤال: ${got.easy || 0} سهل، ${got.medium || 0} متوسط، ${got.hard || 0} صعب، ومنها ${got.typed || 0} إجابة مكتوبة.`;
+}
+
+// ---------- screens ----------
+
+function renderHome() {
+    return `
+    <div class="brand">
+        <div class="brand-mark">؟</div>
+        <div class="brand-name">لعبة معلومات عامة</div>
+    </div>
+    ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+    <div class="card">
+        <label class="label" for="name">اسمك</label>
+        <input id="name" type="text" inputmode="text" autocomplete="given-name" maxlength="24" value="${escapeHtml(form.name)}" placeholder="اكتب اسمك">
+    </div>
+    <div class="btn-row">
+        <button class="primary" data-go="create">اعمل غرفة جديدة</button>
+        <button class="ghost wide" data-go="join">عندي كود غرفة</button>
+    </div>
+    ${installBlock()}
+    <p class="foot">كل واحد بيجاوب من موبايله. محدش بيشوف إجابة حد غير لما الكل يجاوب.</p>
+    `;
+}
+
+function renderCreate() {
+    const available = poolCount();
+    const effective = Math.min(form.size, available || form.size);
+    const short = available > 0 && available < form.size;
+    return `
+    <div class="brand">
+        <div class="brand-mark">؟</div>
+        <div class="brand-name">غرفة جديدة</div>
+    </div>
+    ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+    <div class="card">
+        <label class="label" for="name">اسمك</label>
+        <input id="name" type="text" autocomplete="given-name" maxlength="24" value="${escapeHtml(form.name)}" placeholder="اكتب اسمك">
+    </div>
+    <div class="card">
+        <span class="label">المواضيع</span>
+        <div class="chips" id="categories">
+            <button class="chip" data-cat="all" data-on="${form.category === 'all'}">الكل</button>
+            ${(meta?.categories || []).map((category) => `
+                <button class="chip" data-cat="${escapeHtml(category.name)}" data-on="${form.category === category.name}">${escapeHtml(category.name)}</button>
+            `).join('')}
+        </div>
+    </div>
+    <div class="card">
+        <span class="label">الصعوبة</span>
+        <div class="chips" id="levels">
+            ${LEVELS.map((level) => `
+                <button class="chip" data-level="${level.id}" data-on="${form.level === level.id}">${level.name}</button>
+            `).join('')}
+        </div>
+    </div>
+    <div class="card">
+        <span class="label">طول الجولة</span>
+        <div class="chips" id="sizes">
+            ${[20, 30, 50, 100].map((size) => `
+                <button class="chip" data-size="${size}" data-on="${form.size === size}">${size} سؤال</button>
+            `).join('')}
+        </div>
+        <p class="note">الجولة بتتقسم ${form.level === 'mix' ? '40% سهل و40% متوسط و20% صعب، وخُمس الأسئلة إجابة مكتوبة' : 'كلها على الصعوبة اللي اخترتها'}.</p>
+        <p class="note">${short ? `البنك فيه ${available} سؤال بالاختيار ده دلوقتي، فالجولة هتكون ${effective} سؤال والباقي بيتكمل بأقرب حاجة متاحة.` : `الجولة ${effective} سؤال.`}</p>
+    </div>
+    <div class="btn-row">
+        <button class="primary" id="create-go" ${busy ? 'disabled' : ''}>اعمل الغرفة واستلم الكود</button>
+        <button class="ghost wide" data-go="home">رجوع</button>
+    </div>
+    `;
+}
+
+function renderJoin() {
+    return `
+    <div class="brand">
+        <div class="brand-mark">؟</div>
+        <div class="brand-name">دخول بكود</div>
+    </div>
+    ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+    <div class="card">
+        <label class="label" for="code">كود الغرفة</label>
+        <input id="code" class="code-input" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" maxlength="6" value="${escapeHtml(form.code)}" placeholder="ABC123">
+    </div>
+    <div class="card">
+        <label class="label" for="name">اسمك</label>
+        <input id="name" type="text" autocomplete="given-name" maxlength="24" value="${escapeHtml(form.name)}" placeholder="اكتب اسمك">
+    </div>
+    <div class="btn-row">
+        <button class="primary" id="join-go" ${busy ? 'disabled' : ''}>دخل الغرفة</button>
+        <button class="ghost wide" data-go="home">رجوع</button>
+    </div>
+    `;
+}
+
+function playersList(players, youId, withAnswers) {
+    return `
+    <div class="players" data-live="players">
+        ${players.map((player) => `
+            <div class="player">
+                <span class="player-name">${escapeHtml(player.name)}${player.id === youId ? ' (انت)' : ''}${player.host ? ' <span class="pill">صاحب الغرفة</span>' : ''}</span>
+                <span class="player-meta">${withAnswers
+                    ? (player.answered ? '<span class="tick">جاوب ✓</span>' : 'لسه بيجاوب…')
+                    : escapeHtml(String(player.score))}</span>
+            </div>
+        `).join('')}
+    </div>`;
+}
+
+function renderRoom() {
+    if (!state) return `<div class="card center">بنوصل للغرفة…</div>`;
+    const you = state.players.find((player) => player.id === state.youId);
+    const isHost = state.youId === state.hostId;
+
+    if (state.status === 'lobby') {
+        return `
+        <div class="topbar">
+            <span>${escapeHtml(you?.name || '')}</span>
+            <span class="pill">اللوبي</span>
+        </div>
+        ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+        <div class="card center">
+            <span class="label">كود الغرفة</span>
+            <div class="code-big">${escapeHtml(state.code)}</div>
+            <p class="hint">ابعت الكود أو اللينك لأصحابك، وهما يدخلوا بيه.</p>
+            <div class="btn-row" style="margin-top:12px">
+                <button class="wide" id="share-code">ابعت الكود واللينك</button>
+                <button class="ghost wide" id="copy-code">انسخ الكود</button>
+            </div>
+        </div>
+        <div class="card">
+            <span class="label">تكوين الجولة</span>
+            <p class="hint">${escapeHtml(compositionLine(state.composition))}</p>
+            ${(state.composition?.notes || []).map((note) => `<p class="note">${escapeHtml(note)}</p>`).join('')}
+        </div>
+        <div class="card">
+            <span class="label">اللاعبين (${state.players.length})</span>
+            ${playersList(state.players, state.youId, false)}
+        </div>
+        <div class="btn-row">
+            ${isHost
+                ? `<button class="primary" id="start-go">ابدأ اللعبة (${state.total} سؤال)</button>`
+                : `<div class="card center hint">مستنيين صاحب الغرفة يبدأ…</div>`}
+            <button class="ghost wide" id="leave">خروج من الغرفة</button>
+        </div>
+        `;
+    }
+
+    if (state.status === 'question') {
+        const answered = state.players.filter((player) => player.answered).length;
+        if (state.yourAnswer) {
+            return `
+            <div class="topbar">
+                <span>سؤال ${state.index + 1} من ${state.total}</span>
+                <span class="pill">${escapeHtml(state.question.category)}</span>
+            </div>
+            <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+            <div class="card waiting">
+                <div class="big">✓</div>
+                <h2>جاوبت</h2>
+                <p class="hint">رهانك: <b>${state.yourAnswer.bet}</b> نقطة</p>
+                <p class="note" data-live="answered">${answered} من ${state.players.length} جاوبوا. مفيش حد شايف إجابة حد لحد ما آخر واحد يجاوب.</p>
+            </div>
+            <div class="card">
+                <span class="label">اللاعبين</span>
+                ${playersList(state.players, state.youId, true)}
+            </div>
+            `;
+        }
+
+        const betChosen = ui.bet !== null;
+        const betShown = ui.bet ?? state.defaultBet;
+        const betPresets = [...new Set([1, Math.round(state.bet.max * 0.25), Math.round(state.bet.max * 0.5), state.bet.max])]
+            .filter((value) => value >= state.bet.min && value <= state.bet.max);
+        const options = state.question.typed
+            ? `<input id="typed" type="text" inputmode="text" autocomplete="off" value="${escapeHtml(ui.text)}" placeholder="اكتب إجابتك هنا" ${betChosen ? '' : 'disabled'}>`
+            : `<div class="options" id="options">
+                ${state.question.options.map((option, index) => `
+                    <button class="option" data-option="${index}" data-on="${ui.option === index}" ${betChosen ? '' : 'disabled'}>
+                        <span class="option-key">${index + 1}</span>
+                        <span>${escapeHtml(option)}</span>
+                    </button>
+                `).join('')}
+            </div>`;
+
+        return `
+        <div class="topbar">
+            <span>سؤال ${state.index + 1} من ${state.total}</span>
+            <span class="pill">${escapeHtml(state.question.category)}</span>
+        </div>
+        <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+        ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+        <h1 class="question">${escapeHtml(state.question.q)}</h1>
+        <div class="card">
+            <div class="row">
+                <span class="label" id="bet-label">${betChosen ? 'رهانك' : 'حرّك الرهان الأول'}</span>
+                <span class="bet-value"><b id="bet-value">${betShown}</b> <span class="hint">من ${state.bet.max}</span></span>
+            </div>
+            <input type="range" id="bet-range" min="${state.bet.min}" max="${state.bet.max}" step="1" value="${betShown}" aria-label="الرهان">
+            <div class="presets" id="presets">
+                ${betPresets.map((value) => `<button class="chip" data-preset="${value}" data-on="${ui.bet === value}">${value}</button>`).join('')}
+            </div>
+        </div>
+        ${options}
+        <div class="btn-row" style="margin-top:14px">
+            <button class="primary" id="answer-go" ${betChosen && (state.question.typed ? ui.text.trim().length > 0 : ui.option !== null) && !busy ? '' : 'disabled'}>جاوب</button>
+        </div>
+        <p class="note center" data-live="answered">${answered} من ${state.players.length} جاوبوا</p>
+        `;
+    }
+
+    if (state.status === 'reveal') {
+        const reveal = state.reveal;
+        const mine = reveal.rows.find((row) => row.id === state.youId);
+        const correctAnswer = state.question.typed ? reveal.correctText : reveal.correctText;
+        return `
+        <div class="topbar">
+            <span>سؤال ${state.index + 1} من ${state.total}</span>
+            <span class="pill">الإجابات ظهرت</span>
+        </div>
+        <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+        <div class="card">
+            <div class="reveal-head">
+                <span class="mark ${mine?.right ? 'ok' : 'bad'}">${mine?.right ? '✓' : '×'}</span>
+                <h2>${mine?.right ? 'إجابة صح' : 'الإجابة غلط'}</h2>
+            </div>
+            <div class="answer-card">
+                <span class="label">الإجابة الصح</span>
+                <b>${escapeHtml(correctAnswer)}</b>
+                ${reveal.why ? `<p class="why">${escapeHtml(reveal.why)}</p>` : ''}
+            </div>
+            <p class="hint">${escapeHtml(state.question.q)}</p>
+        </div>
+        <div class="card">
+            <span class="label">رهانات وإجابات الكل</span>
+            ${reveal.rows.map((row) => `
+                <div class="score-row">
+                    <div>
+                        <div class="player-name">${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}</div>
+                        <div class="player-meta">${escapeHtml(row.choiceText)} · رهان ${row.bet}</div>
+                    </div>
+                    <span class="${row.delta >= 0 ? 'delta-pos' : 'delta-neg'}">${row.delta >= 0 ? '+' : ''}${row.delta}</span>
+                    <span class="total">${row.score}</span>
+                </div>
+            `).join('')}
+        </div>
+        <div class="btn-row">
+            ${isHost
+                ? `<button class="primary" id="next-go">${state.index + 1 >= state.total ? 'شوف الترتيب' : 'السؤال اللي بعده'}</button>`
+                : `<div class="card center hint">مستنيين صاحب الغرفة ينقل للسؤال اللي بعده…</div>`}
+        </div>
+        `;
+    }
+
+    if (state.status === 'finished') {
+        return `
+        <div class="topbar">
+            <span>خلصت الجولة</span>
+            <span class="pill">${state.total} سؤال</span>
+        </div>
+        <div class="card standings">
+            <span class="label">الترتيب</span>
+            ${(state.standings || []).map((row, index, all) => {
+                const first = index === 0 && all.length > 1;
+                const last = index === all.length - 1 && all.length > 1;
+                return `
+                <div class="score-row${first ? ' winner' : ''}${last ? ' loser' : ''}">
+                    <div>
+                        <div class="player-name">
+                            ${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}
+                            ${first ? '<img class="prize" src="/prize-cup.png" alt="كأس">' : ''}
+                            ${last ? '<img class="prize" src="/prize-watermelon.png" alt="بطيخة"><img class="prize" src="/prize-donkey.png" alt="حمار بيعيّط">' : ''}
+                        </div>
+                        ${first ? '<div class="player-meta">الكأس معاك، بطل الليلة</div>' : ''}
+                        ${last ? '<div class="player-meta">خد بطيخة وحمار بيعيّط… الجولة الجاية ليك</div>' : ''}
+                    </div>
+                    <span class="rank">${index + 1}</span>
+                    <span class="total">${row.score}</span>
+                </div>`;
+            }).join('')}
+        </div>
+        <div class="btn-row">
+            ${isHost ? `<button class="primary" id="again">غرفة جديدة بنفس الاختيارات</button>` : ''}
+            <button class="ghost wide" id="leave">الرئيسية</button>
+        </div>
+        `;
+    }
+
+    return `<div class="card center">…</div>`;
+}
+
+// ---------- render + events ----------
+
+function render() {
+    if (screen === 'home') app.innerHTML = renderHome();
+    else if (screen === 'create') app.innerHTML = renderCreate();
+    else if (screen === 'join') app.innerHTML = renderJoin();
+    else app.innerHTML = renderRoom();
+    bind();
+}
+
+function currentKey() {
+    if (screen !== 'room' || !state) return `${screen}|${error}`;
+    return [
+        screen,
+        state.status,
+        state.index,
+        state.players.length,
+        Boolean(state.yourAnswer),
+        error,
+    ].join('|');
+}
+
+function refreshBits() {
+    if (!state) return;
+    const answered = state.players.filter((player) => player.answered).length;
+    for (const node of app.querySelectorAll('[data-live="answered"]')) {
+        if (state.status === 'question' && state.yourAnswer) {
+            node.textContent = `${answered} من ${state.players.length} جاوبوا. مفيش حد شايف إجابة حد لحد ما آخر واحد يجاوب.`;
+        } else {
+            node.textContent = `${answered} من ${state.players.length} جاوبوا`;
+        }
+    }
+    const playersBox = app.querySelector('[data-live="players"]');
+    if (playersBox && (state.status === 'lobby' || state.status === 'question')) {
+        playersBox.outerHTML = playersList(state.players, state.youId, state.status === 'question');
+    }
+}
+
+function bind() {
+    const nameInput = document.getElementById('name');
+    if (nameInput) {
+        nameInput.addEventListener('input', () => { form.name = nameInput.value; });
+    }
+
+    for (const button of app.querySelectorAll('[data-go]')) {
+        button.addEventListener('click', () => {
+            error = '';
+            screen = button.dataset.go;
+            render();
+        });
+    }
+
+    const codeInput = document.getElementById('code');
+    if (codeInput) {
+        codeInput.addEventListener('input', () => {
+            form.code = codeInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+            codeInput.value = form.code;
+        });
+    }
+
+    for (const chip of app.querySelectorAll('[data-cat]')) {
+        chip.addEventListener('click', () => { form.category = chip.dataset.cat; render(); });
+    }
+    for (const chip of app.querySelectorAll('[data-level]')) {
+        chip.addEventListener('click', () => { form.level = chip.dataset.level; render(); });
+    }
+    for (const chip of app.querySelectorAll('[data-size]')) {
+        chip.addEventListener('click', () => { form.size = Number(chip.dataset.size); render(); });
+    }
+
+    const installGo = document.getElementById('install-go');
+    if (installGo) {
+        installGo.addEventListener('click', async () => {
+            if (!installPrompt) return;
+            installPrompt.prompt();
+            try {
+                await installPrompt.userChoice;
+            } catch {
+                // the browser can refuse without telling us why; nothing to do
+            }
+            installPrompt = null;
+            render();
+        });
+    }
+
+    const createGo = document.getElementById('create-go');
+    if (createGo) createGo.addEventListener('click', createRoom);
+
+    const joinGo = document.getElementById('join-go');
+    if (joinGo) joinGo.addEventListener('click', joinRoom);
+
+    const shareCode = document.getElementById('share-code');
+    if (shareCode) shareCode.addEventListener('click', shareRoom);
+
+    const copyCode = document.getElementById('copy-code');
+    if (copyCode) copyCode.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(state.code);
+            copyCode.textContent = 'اتنسخ ✓';
+        } catch {
+            copyCode.textContent = state.code;
+        }
+    });
+
+    const startGo = document.getElementById('start-go');
+    if (startGo) startGo.addEventListener('click', startGame);
+
+    const nextGo = document.getElementById('next-go');
+    if (nextGo) nextGo.addEventListener('click', nextQuestion);
+
+    const answerGo = document.getElementById('answer-go');
+    if (answerGo) answerGo.addEventListener('click', submitAnswer);
+
+    const leave = document.getElementById('leave');
+    if (leave) leave.addEventListener('click', () => {
+        saveSession(null);
+        state = null;
+        stopPolling();
+        screen = 'home';
+        error = '';
+        render();
+    });
+
+    const again = document.getElementById('again');
+    if (again) again.addEventListener('click', async () => {
+        const config = state ? { category: state.config?.category, level: state.config?.level, size: state.total } : {};
+        await createRoom(config);
+    });
+
+    const betRange = document.getElementById('bet-range');
+    if (betRange) {
+        betRange.addEventListener('input', () => applyBet(Number(betRange.value)));
+    }
+    for (const preset of app.querySelectorAll('[data-preset]')) {
+        preset.addEventListener('click', () => applyBet(Number(preset.dataset.preset)));
+    }
+
+    for (const option of app.querySelectorAll('[data-option]')) {
+        option.addEventListener('click', () => {
+            if (ui.bet === null) return;
+            ui.option = Number(option.dataset.option);
+            for (const other of app.querySelectorAll('[data-option]')) {
+                other.dataset.on = String(Number(other.dataset.option) === ui.option);
+            }
+            updateAnswerButton();
+        });
+    }
+
+    const typed = document.getElementById('typed');
+    if (typed) {
+        typed.addEventListener('input', () => {
+            ui.text = typed.value;
+            updateAnswerButton();
+        });
+    }
+}
+
+// ---------- actions ----------
+
+async function createRoom(overrides = {}) {
+    if (busy) return;
+    busy = true;
+    error = '';
+    render();
+    try {
+        const body = {
+            name: form.name.trim() || 'لاعب 1',
+            category: overrides.category || form.category,
+            level: overrides.level || form.level,
+            size: overrides.size || form.size,
+        };
+        const data = await call('POST', '/api/rooms', body);
+        saveSession({ code: data.code, playerId: data.playerId, token: data.token, name: body.name, config: body });
+        form.name = body.name;
+        state = data.state;
+        screen = 'room';
+        ui = { bet: null, option: null, text: '' };
+        key = '';
+        startPolling();
+        render();
+    } catch (problem) {
+        error = problem.message;
+    } finally {
+        busy = false;
+        render();
+    }
+}
+
+async function joinRoom() {
+    if (busy) return;
+    const code = form.code.trim().toUpperCase();
+    if (code.length !== 6) {
+        error = 'الكود 6 حروف، اكتبه كامل';
+        render();
+        return;
+    }
+    busy = true;
+    error = '';
+    render();
+    try {
+        const body = { name: form.name.trim() || 'لاعب' };
+        const data = await call('POST', `/api/rooms/${code}/join`, body);
+        saveSession({ code: data.code, playerId: data.playerId, token: data.token, name: body.name, config: null });
+        state = data.state;
+        screen = 'room';
+        ui = { bet: null, option: null, text: '' };
+        key = '';
+        startPolling();
+        render();
+    } catch (problem) {
+        error = problem.message;
+    } finally {
+        busy = false;
+        render();
+    }
+}
+
+async function startGame() {
+    try {
+        state = await call('POST', `/api/rooms/${state.code}/start`, auth());
+        ui = { bet: null, option: null, text: '' };
+        render();
+    } catch (problem) {
+        error = problem.message;
+        render();
+    }
+}
+
+async function nextQuestion() {
+    try {
+        state = await call('POST', `/api/rooms/${state.code}/next`, auth());
+        ui = { bet: null, option: null, text: '' };
+        render();
+    } catch (problem) {
+        error = problem.message;
+        render();
+    }
+}
+
+async function submitAnswer() {
+    if (busy || ui.bet === null) return;
+    const typed = state.question.typed;
+    if (!typed && ui.option === null) return;
+    if (typed && !ui.text.trim()) return;
+    busy = true;
+    render();
+    try {
+        const body = { ...auth(), bet: ui.bet };
+        if (typed) body.text = ui.text.trim();
+        else body.optionIndex = ui.option;
+        state = await call('POST', `/api/rooms/${state.code}/answer`, body);
+        if (state.status === 'reveal') vibrate();
+        render();
+    } catch (problem) {
+        error = problem.message;
+    } finally {
+        busy = false;
+        render();
+    }
+}
+
+function applyBet(value) {
+    ui.bet = value;
+    const display = document.getElementById('bet-value');
+    if (display) display.textContent = String(value);
+    const range = document.getElementById('bet-range');
+    if (range && Number(range.value) !== value) range.value = String(value);
+    const label = document.getElementById('bet-label');
+    if (label) label.textContent = 'رهانك';
+    for (const option of app.querySelectorAll('[data-option]')) option.disabled = false;
+    const typed = document.getElementById('typed');
+    if (typed) typed.disabled = false;
+    for (const preset of app.querySelectorAll('[data-preset]')) {
+        preset.dataset.on = String(Number(preset.dataset.preset) === value);
+    }
+    updateAnswerButton();
+}
+
+function updateAnswerButton() {
+    const go = document.getElementById('answer-go');
+    if (!go || !state || !state.question) return;
+    const ready = ui.bet !== null && (state.question.typed ? ui.text.trim().length > 0 : ui.option !== null);
+    go.disabled = !ready || busy;
+}
+
+function auth() {
+    return { playerId: session.playerId, token: session.token };
+}
+
+function shareRoom() {
+    const link = `${location.origin}${location.pathname}?code=${state.code}`;
+    const text = `يلا نلعب لعبة معلومات عامة\nالكود: ${state.code}\n${link}`;
+    if (navigator.share) {
+        navigator.share({ text }).catch(() => {});
+        return;
+    }
+    navigator.clipboard.writeText(text).then(() => {
+        const button = document.getElementById('share-code');
+        if (button) button.textContent = 'اتنسخ ✓';
+    }).catch(() => {});
+}
+
+function vibrate() {
+    if (navigator.vibrate) navigator.vibrate(80);
+}
+
+// ---------- polling ----------
+
+function startPolling() {
+    stopPolling();
+    pollTimer = setInterval(tick, 1400);
+}
+
+function stopPolling() {
+    if (pollTimer) clearInterval(pollTimer);
+    pollTimer = null;
+}
+
+async function tick() {
+    if (!session || pollBusy) return;
+    pollBusy = true;
+    try {
+        const next = await call('GET', `/api/rooms/${session.code}/state?playerId=${encodeURIComponent(session.playerId)}&token=${encodeURIComponent(session.token)}`);
+        const previousStatus = state?.status;
+        const previousIndex = state?.index;
+        state = next;
+        if (screen !== 'room') {
+            screen = 'room';
+            render();
+            return;
+        }
+        if (previousStatus !== state.status) {
+            ui = { bet: null, option: null, text: '' };
+            if (state.status === 'reveal') vibrate();
+        }
+        if (previousIndex !== state.index) ui = { bet: null, option: null, text: '' };
+        const nextKey = currentKey();
+        if (nextKey !== key) render();
+        else refreshBits();
+    } catch (problem) {
+        if (problem.message.includes('مفيش غرفة')) {
+            saveSession(null);
+            state = null;
+            stopPolling();
+            screen = 'home';
+            error = 'الغرفة اتقفلت. اعمل غرفة جديدة.';
+            render();
+        }
+    } finally {
+        pollBusy = false;
+    }
+}
+
+// ---------- boot ----------
+
+async function boot() {
+    try {
+        meta = await call('GET', '/api/meta');
+    } catch {
+        meta = { total: 0, categories: [] };
+    }
+
+    const params = new URLSearchParams(location.search);
+    const code = (params.get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    if (code) {
+        form.code = code;
+        screen = 'join';
+    }
+
+    if (session) {
+        try {
+            state = await call('GET', `/api/rooms/${session.code}/state?playerId=${encodeURIComponent(session.playerId)}&token=${encodeURIComponent(session.token)}`);
+            screen = 'room';
+            startPolling();
+        } catch {
+            saveSession(null);
+            state = null;
+        }
+    }
+
+    key = currentKey();
+    render();
+}
+
+// keep the key in sync after a render triggered by local actions
+const originalRender = render;
+render = function patchedRender() {
+    originalRender();
+    key = currentKey();
+};
+
+window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    installPrompt = event;
+    if (screen === 'home') render();
+});
+
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+    });
+}
+
+boot();
