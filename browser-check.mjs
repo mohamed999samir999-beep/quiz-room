@@ -160,8 +160,8 @@ try {
     await frame.waitForFunction(() => document.body.innerText.includes('إعدادات الجولة'), { timeout: 15000 });
 }
 await sleep(400);
-await frame.waitForFunction(() => document.body.innerText.includes('كرة قدم عالمية'), { timeout: 10000 });
-const pickedCategory = await clickByText('button', 'كرة قدم عالمية');
+await frame.waitForFunction(() => document.body.innerText.includes('طقس'), { timeout: 10000 });
+const pickedCategory = await clickByText('button', 'طقس');
 check('اختار قسم كورة قدم عالمية', pickedCategory);
 await clickByText('button', '20 سؤال');
 await clickByText('button', 'يلا نبدأ');
