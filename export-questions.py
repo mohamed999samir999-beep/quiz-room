@@ -73,6 +73,8 @@ def main():
     items = parse_questions(text)
     ids = [q['id'] for q in items]
     assert len(ids) == len(set(ids)), 'duplicate ids'
+    texts = [q['q'] for q in items]
+    assert len(texts) == len(set(texts)), 'duplicate question text'
     for q in items:
         assert q['category'] and q['difficulty'] and q['q'] and q['why'], q['id']
         assert 0 <= q['answer'] < len(q['options']), q['id']
