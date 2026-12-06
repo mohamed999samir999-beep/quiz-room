@@ -91,6 +91,18 @@ await host.waitForSelector('.question', { timeout: 10000 });
 await guest.waitForSelector('.question', { timeout: 10000 });
 await shot(host, 'room-6-question');
 
+const backOnQuestion = await host.$('#back-go');
+check('زرار الرجوع موجود في شاشة السؤال', Boolean(backOnQuestion));
+await host.click('#back-go');
+await host.waitForSelector('#resume-round', { timeout: 8000 });
+const infoText = await host.evaluate(() => document.body.innerText);
+check('الرجوع بيفتح لوحة الغرفة والكود باين', /كود الغرفة/.test(infoText) && infoText.includes(code));
+await shot(host, 'room-6b-room-info');
+await host.click('#resume-round');
+await host.waitForSelector('.question', { timeout: 8000 });
+const backText = await host.evaluate(() => document.body.innerText);
+check('الرجوع مش بيخرج من الغرفة', /سؤال 1 من 4/.test(backText) && !/اللوبي/.test(backText), backText.slice(0, 80));
+
 const betBoxes = await host.$$eval('[data-bet]', (nodes) => nodes.map((node) => Number(node.dataset.bet)));
 check('الرهان شبكة مربعات من 1 لطول الجولة', betBoxes.length === 4 && betBoxes[0] === 1 && betBoxes[3] === 4, JSON.stringify(betBoxes));
 

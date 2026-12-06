@@ -98,6 +98,8 @@ function poolCount() {
     return total;
 }
 
+let roomInfo = false;
+
 function compositionLine(composition) {
     if (!composition || !composition.got || !composition.got.total) return '';
     const got = composition.got;
@@ -134,6 +136,11 @@ function renderHome() {
         <p class="hint">اعمل غرفة جديدة وابعت الكود أو اللينك لأصحابك، وكل واحد يلعب من موبايله.</p>
         <button class="ghost wide" data-go="create">اعمل غرفة جديدة</button>
     </div>
+    ${session ? `<div class="card center">
+        <span class="label">انت في غرفة ${escapeHtml(session.code)}</span>
+        <p class="hint">الغرفة لسه مفتوحة، تقدر ترجع لها في أي وقت.</p>
+        <button class="ghost wide" id="resume-room">ارجع للغرفة</button>
+    </div>` : ''}
     ${installBlock()}
     <p class="foot">كل واحد بيجاوب من موبايله. محدش بيشوف إجابة حد غير لما الكل يجاوب.</p>
     `;
@@ -666,21 +673,64 @@ function renderRoom() {
 
 // ---------- render + events ----------
 
+function backBar() {
+    return `<div class="backbar"><button class="back-btn" id="back-go" type="button">→ رجوع</button></div>`;
+}
+
+function renderRoomInfo() {
+    const you = state.players.find((player) => player.id === state.youId);
+    const unit = state.mode === 'bus' ? 'حرف' : 'سؤال';
+    const where = state.status === 'lobby'
+        ? 'الغرفة لسه في اللوبي'
+        : `${state.index + 1} من ${state.total} ${unit}`;
+    return `
+    <div class="topbar">
+        <span>${escapeHtml(you?.name || '')}</span>
+        <span class="pill">لوحة الغرفة</span>
+    </div>
+    <div class="card center">
+        <span class="label">كود الغرفة</span>
+        <div class="code-big">${escapeHtml(state.code)}</div>
+        <p class="hint">ابعت الكود أو اللينك لأصحابك، وهما يدخلوا بيه.</p>
+        <div class="link-line">${escapeHtml(inviteLink())}</div>
+        <div class="btn-row" style="margin-top:12px">
+            <button class="wide" id="share-code">ابعت الكود واللينك</button>
+            <button class="ghost wide" id="copy-code">انسخ الكود</button>
+            <button class="ghost wide" id="copy-link">انسخ اللينك</button>
+        </div>
+    </div>
+    <div class="card">
+        <span class="label">اللاعبين (${state.players.length})</span>
+        ${playersList(state.players, state.youId, false)}
+    </div>
+    <div class="btn-row">
+        <button class="primary" id="resume-round">ارجع للجولة · ${escapeHtml(where)}</button>
+        <button class="ghost wide" id="leave">خروج من الغرفة</button>
+    </div>
+    ${noticeBanner()}
+    ${leftNote()}
+    `;
+}
+
 function render() {
-    if (screen === 'home') app.innerHTML = renderHome();
-    else if (screen === 'create') app.innerHTML = renderCreate();
-    else if (screen === 'join') app.innerHTML = renderJoin();
-    else app.innerHTML = renderRoom();
+    let html;
+    if (screen === 'home') html = renderHome();
+    else if (screen === 'create') html = renderCreate();
+    else if (screen === 'join') html = renderJoin();
+    else if (screen === 'room' && roomInfo && state) html = renderRoomInfo();
+    else html = renderRoom();
+    app.innerHTML = backBar() + html;
     bind();
 }
 
 function currentKey() {
-    if (screen !== 'room' || !state) return `${screen}|${error}`;
+    if (screen !== 'room' || !state) return `${screen}|${roomInfo ? 'info' : 'main'}|${error}`;
     if (state.mode === 'bus') {
         return [screen, 'bus', state.status, state.index, error].join('|');
     }
     return [
         screen,
+        roomInfo ? 'info' : 'main',
         state.status,
         state.index,
         state.players.length,
@@ -815,6 +865,19 @@ function bind() {
         }
     });
 
+    const backGo = document.getElementById('back-go');
+    if (backGo) backGo.addEventListener('click', goBack);
+
+    const resumeRound = document.getElementById('resume-round');
+    if (resumeRound) resumeRound.addEventListener('click', () => {
+        roomInfo = false;
+        key = '';
+        render();
+    });
+
+    const resumeRoom = document.getElementById('resume-room');
+    if (resumeRoom) resumeRoom.addEventListener('click', resumeSession);
+
     const startGo = document.getElementById('start-go');
     if (startGo) startGo.addEventListener('click', startGame);
 
@@ -869,6 +932,57 @@ function bind() {
 }
 
 // ---------- actions ----------
+
+function goBack() {
+    error = '';
+    if (screen === 'room') {
+        if (roomInfo) {
+            roomInfo = false;
+            key = '';
+            render();
+            return;
+        }
+        // في نص الجولة أو في اللوبي: مانخليهوش يخرج من الغرفة بالرجوع
+        if (state && state.status !== 'lobby') {
+            roomInfo = true;
+            key = '';
+            render();
+            return;
+        }
+        if (state && state.status === 'lobby') {
+            screen = 'home';
+            render();
+            return;
+        }
+    }
+    if (screen === 'create' || screen === 'join') {
+        screen = 'home';
+        render();
+        return;
+    }
+    if (screen === 'home') {
+        if (history.length > 1) history.back();
+        return;
+    }
+    screen = 'home';
+    render();
+}
+
+async function resumeSession() {
+    if (!session) return;
+    try {
+        state = await call('GET', `/api/rooms/${session.code}/state?playerId=${encodeURIComponent(session.playerId)}&token=${encodeURIComponent(session.token)}`);
+        screen = 'room';
+        roomInfo = false;
+        key = '';
+        startPolling();
+        render();
+    } catch {
+        saveSession(null);
+        error = 'الغرفة دي اتقفلت. اعمل غرفة جديدة.';
+        render();
+    }
+}
 
 async function createRoom(overrides = {}) {
     if (busy) return;
