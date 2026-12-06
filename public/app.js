@@ -251,6 +251,22 @@ function playersList(players, youId, withAnswers, readyLabel = 'جاوب ✓', w
     </div>`;
 }
 
+function leftNote() {
+    const names = state && Array.isArray(state.left) ? state.left : [];
+    if (!names.length) return '';
+    return `<p class="note center">خرج من الجولة: ${names.map((name) => escapeHtml(name)).join('، ')}</p>`;
+}
+
+function noticeBanner() {
+    const notice = state && state.notice;
+    if (!notice || !notice.at) return '';
+    if (Date.now() - notice.at > 12000) return '';
+    const text = notice.type === 'host'
+        ? `${notice.name} خرج، و${notice.newHost} بقى صاحب الغرفة.`
+        : `${notice.name} خرج من الجولة.`;
+    return `<p class="note center notice-line">${escapeHtml(text)}</p>`;
+}
+
 function renderStandings() {
     const unit = state.mode === 'bus' ? 'حرف' : 'سؤال';
     const isHost = state.youId === state.hostId;
@@ -322,6 +338,7 @@ function renderBusRoom(you, isHost) {
                 : `<div class="card center hint">مستنيين صاحب الغرفة يبدأ…</div>`}
             <button class="ghost wide" id="leave">خروج من الغرفة</button>
         </div>
+        ${leftNote()}
         `;
     }
 
@@ -353,6 +370,11 @@ function renderBusRoom(you, isHost) {
         <div class="card">
             <span class="label">اللاعبين</span>
             ${playersList(state.players.map((player) => ({ ...player, answered: player.submitted })), state.youId, true, 'جاهز ✓', 'لسه بيكتب…')}
+        </div>
+        ${noticeBanner()}
+        ${leftNote()}
+        <div class="btn-row" style="margin-top:10px">
+            <button class="ghost wide" id="leave-round">خروج من الجولة</button>
         </div>
         `;
     }
@@ -397,7 +419,10 @@ function renderBusRoom(you, isHost) {
             ${isHost
                 ? `<button class="primary" id="next-go">${state.index + 1 >= state.total ? 'شوف الترتيب' : 'الحرف اللي بعده'}</button>`
                 : `<div class="card center hint">مستنيين صاحب الغرفة ينقل للحرف اللي بعده…</div>`}
+            <button class="ghost wide" id="leave-round">خروج من الجولة</button>
         </div>
+        ${noticeBanner()}
+        ${leftNote()}
         `;
     }
 
@@ -488,6 +513,7 @@ function renderRoom() {
                 : `<div class="card center hint">مستنيين صاحب الغرفة يبدأ…</div>`}
             <button class="ghost wide" id="leave">خروج من الغرفة</button>
         </div>
+        ${leftNote()}
         `;
     }
 
@@ -510,6 +536,11 @@ function renderRoom() {
             <div class="card">
                 <span class="label">اللاعبين</span>
                 ${playersList(state.players, state.youId, true)}
+            </div>
+            ${noticeBanner()}
+            ${leftNote()}
+            <div class="btn-row" style="margin-top:12px">
+                <button class="ghost wide" id="leave-round">خروج من الجولة</button>
             </div>
             `;
         }
@@ -553,6 +584,11 @@ function renderRoom() {
             <button class="primary" id="answer-go" ${betChosen && (state.question.typed ? ui.text.trim().length > 0 : ui.option !== null) && !busy ? '' : 'disabled'}>جاوب</button>
         </div>
         <p class="note center" data-live="answered">${answered} من ${state.players.length} جاوبوا</p>
+        ${noticeBanner()}
+        ${leftNote()}
+        <div class="btn-row" style="margin-top:10px">
+            <button class="ghost wide" id="leave-round">خروج من الجولة</button>
+        </div>
         `;
     }
 
@@ -595,7 +631,10 @@ function renderRoom() {
             ${isHost
                 ? `<button class="primary" id="next-go">${state.index + 1 >= state.total ? 'شوف الترتيب' : 'السؤال اللي بعده'}</button>`
                 : `<div class="card center hint">مستنيين صاحب الغرفة ينقل للسؤال اللي بعده…</div>`}
+            <button class="ghost wide" id="leave-round">خروج من الجولة</button>
         </div>
+        ${noticeBanner()}
+        ${leftNote()}
         `;
     }
 
@@ -763,14 +802,10 @@ function bind() {
     if (busStop) busStop.addEventListener('click', sayStop);
 
     const leave = document.getElementById('leave');
-    if (leave) leave.addEventListener('click', () => {
-        saveSession(null);
-        state = null;
-        stopPolling();
-        screen = 'home';
-        error = '';
-        render();
-    });
+    if (leave) leave.addEventListener('click', () => leaveNow(false));
+
+    const leaveRound = document.getElementById('leave-round');
+    if (leaveRound) leaveRound.addEventListener('click', () => leaveNow(true));
 
     const again = document.getElementById('again');
     if (again) again.addEventListener('click', async () => {
@@ -939,6 +974,24 @@ function updateAnswerButton() {
 
 function auth() {
     return { playerId: session.playerId, token: session.token };
+}
+
+async function leaveNow(confirmFirst) {
+    if (confirmFirst && !window.confirm('متأكد إنك عايز تخرج من الجولة؟ الجولة هتخلص عليك والنتيجة مش هتتحسب لك.')) return;
+    const current = state;
+    const creds = auth();
+    saveSession(null);
+    state = null;
+    stopPolling();
+    screen = 'home';
+    error = '';
+    render();
+    if (!current || !current.code) return;
+    try {
+        await call('POST', `/api/rooms/${current.code}/leave`, creds);
+    } catch {
+        // الغرفة يتيمه تكون قفلت خلاص، مفيش حاجة تتعمل
+    }
 }
 
 function shareRoom() {

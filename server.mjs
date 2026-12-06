@@ -375,6 +375,8 @@ function busStateFor(room, player) {
         yourAnswers: room.status === 'question' ? (player.busAnswers?.[room.index] ?? {}) : null,
         stopBy: room.stopBy,
         reveal: revealed ? room.busReveal : null,
+        left: (room.left || []).map((entry) => entry.name),
+        notice: room.notice || null,
         standings: room.status === 'finished' ? standings(room) : null,
     };
 }
@@ -403,6 +405,8 @@ function stateFor(room, player) {
             ? { bet: own.bet, choiceText: own.choiceText, right: revealed ? own.right : null }
             : null,
         reveal: revealed ? room.reveal : null,
+        left: (room.left || []).map((entry) => entry.name),
+        notice: room.notice || null,
         standings: room.status === 'finished' ? standings(room) : null,
     };
 }
@@ -673,6 +677,43 @@ export function createServer() {
                     if (!room.stopBy) room.stopBy = player.id;
                     revealBus(room);
                     send(res, 200, stateFor(room, player));
+                    return;
+                }
+
+                if (action === 'leave' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    const player = requirePlayer(room, body);
+                    const wasHost = player.id === room.hostId;
+                    room.players.delete(player.id);
+                    room.left = [...(room.left || []), { id: player.id, name: player.name }];
+                    room.updatedAt = Date.now();
+
+                    let newHostName = null;
+                    if (wasHost && room.players.size > 0) {
+                        const next = [...room.players.values()][0];
+                        room.hostId = next.id;
+                        newHostName = next.name;
+                    }
+
+                    if (room.players.size === 0) {
+                        rooms.delete(room.code);
+                        send(res, 200, { left: true, closed: true });
+                        return;
+                    }
+
+                    if (room.status === 'question') {
+                        if (room.config.mode === 'bus') {
+                            const waiting = [...room.players.values()].some((p) => !p.busAnswers?.[room.index]);
+                            if (!waiting) revealBus(room);
+                        } else if (everyoneAnswered(room)) {
+                            revealNow(room);
+                        }
+                    }
+
+                    room.notice = newHostName
+                        ? { type: 'host', name: player.name, newHost: newHostName, at: Date.now() }
+                        : { type: 'left', name: player.name, at: Date.now() };
+                    send(res, 200, { left: true, closed: false });
                     return;
                 }
 

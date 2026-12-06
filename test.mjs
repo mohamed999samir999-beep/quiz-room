@@ -209,6 +209,35 @@ console.log('\n9. الأمان والحالة');
 check('استعلام بحالة غلط بيرفض', (await api('GET', `/api/rooms/${codeA}/state?playerId=${roomA.body.playerId}&token=bad`)).status === 403);
 check('الغرفة مش بتتقري من غير توكن', (await api('GET', `/api/rooms/${codeA}/state`)).status === 403);
 
+console.log('\n10. الخروج في نص الجولة');
+const leaveRoom = await create({ name: 'سامي', size: choiceIds.length, ids: choiceIds });
+const leaveCode = leaveRoom.body.code;
+const leaveHost = { playerId: leaveRoom.body.playerId, token: leaveRoom.body.token };
+const leaveJoined = await join(leaveCode, { name: 'منى' });
+const leaveGuest = { playerId: leaveJoined.body.playerId, token: leaveJoined.body.token };
+const leaveStarted = await start(leaveCode, leaveHost);
+await answer(leaveCode, { ...leaveHost, bet: 1, optionIndex: correctIndex(leaveStarted.body.question) });
+const waiting = (await state(leaveCode, leaveGuest)).body;
+check('التاني لسه مجاوبش والجولة مستنية', waiting.status === 'question', waiting.status);
+const guestLeft = await api('POST', `/api/rooms/${leaveCode}/leave`, leaveGuest);
+check('الخروج بيرجع نجاح', guestLeft.status === 200 && guestLeft.body.left === true, `${guestLeft.status}`);
+const afterLeave = (await state(leaveCode, leaveHost)).body;
+check('اللي خرج اتشال من اللاعبين', afterLeave.players.length === 1 && afterLeave.players[0].name === 'سامي', JSON.stringify(afterLeave.players));
+check('الكشف حصل لوحده بعد الخروج', afterLeave.status === 'reveal', afterLeave.status);
+check('اسم اللي خرج ظاهر للباقيين', (afterLeave.left || []).includes('منى'), JSON.stringify(afterLeave.left));
+
+const hostRoom = await create({ name: 'سامي', size: choiceIds.length, ids: choiceIds });
+const hostCode = hostRoom.body.code;
+const hostHost = { playerId: hostRoom.body.playerId, token: hostRoom.body.token };
+const hostJoined = await join(hostCode, { name: 'منى' });
+const hostGuest = { playerId: hostJoined.body.playerId, token: hostJoined.body.token };
+await start(hostCode, hostHost);
+await api('POST', `/api/rooms/${hostCode}/leave`, hostHost);
+const afterHostLeft = (await state(hostCode, hostGuest)).body;
+check('صاحب الغرفة اللي خرج بيسلّم الغرفة', afterHostLeft.hostId === hostGuest.playerId, afterHostLeft.hostId);
+check('الباقيين بيعرفوا إن صاحب الغرفة خرج', afterHostLeft.notice?.type === 'host', JSON.stringify(afterHostLeft.notice));
+check('الجولة مكملة بعد خروج صاحب الغرفة', afterHostLeft.status === 'question', afterHostLeft.status);
+
 server.close();
 console.log(`\n${passes} تمام، ${failures} غلط`);
 process.exit(failures === 0 ? 0 : 1);
