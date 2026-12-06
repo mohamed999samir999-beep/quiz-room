@@ -673,8 +673,15 @@ function renderRoom() {
 
 // ---------- render + events ----------
 
+function hasBackTarget() {
+    // الرئيسية مفيش وراها حاجة، فمفيش زرار رجوع عليها
+    return screen !== 'home';
+}
+
 function backBar() {
-    return `<div class="backbar"><button class="back-btn" id="back-go" type="button">→ رجوع</button></div>`;
+    return hasBackTarget()
+        ? `<div class="backbar"><button class="back-btn" id="back-go" type="button">→ رجوع</button></div>`
+        : '';
 }
 
 function renderRoomInfo() {

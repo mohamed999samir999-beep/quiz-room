@@ -53,12 +53,19 @@ const host = await newPlayer();
 await host.goto(BASE, { waitUntil: 'networkidle2' });
 await host.waitForSelector('#name');
 await shot(host, 'room-1-home');
+check('مفيش زرار رجوع في الرئيسية', !(await host.$('#back-go')));
 
 // the create screen, filled in, before pressing the button
 await host.type('#name', 'محمد');
 await host.click('[data-go="create"]');
 await host.waitForSelector('#create-go');
 await shot(host, 'room-2-create');
+check('زرار الرجوع موجود في شاشة الغرفة الجديدة', Boolean(await host.$('#back-go')));
+await host.click('#back-go');
+await sleep(300);
+check('الرجوع من شاشة الغرفة الجديدة بيرجع للرئيسية', Boolean(await host.$('#join-go')) && !(await host.$('#create-go')));
+await host.click('[data-go="create"]');
+await host.waitForSelector('#create-go');
 
 // join the room the API created, as the host phone
 await host.evaluate((session) => {
@@ -75,6 +82,12 @@ await guest.goto(`${BASE}/?code=${code}`, { waitUntil: 'networkidle2' });
 await guest.waitForSelector('#join-go');
 const prefilled = await guest.$eval('#code', (node) => node.value);
 check('اللينك بيملا الكود لوحده', prefilled === code, prefilled);
+check('زرار الرجوع موجود في شاشة الدخول بالكود', Boolean(await guest.$('#back-go')));
+await guest.click('#back-go');
+await sleep(300);
+check('الرجوع من شاشة الدخول بيرجع للرئيسية', Boolean(await guest.$('#join-go')));
+await guest.goto(`${BASE}/?code=${code}`, { waitUntil: 'networkidle2' });
+await guest.waitForSelector('#join-go');
 await guest.type('#name', 'سارة');
 await shot(guest, 'room-4-join');
 await guest.click('#join-go');
