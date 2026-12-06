@@ -29,6 +29,10 @@ const questions = JSON.parse(await readFile(QUESTIONS_FILE, 'utf8'));
 const rooms = new Map();
 
 const TIMER_OPTIONS = [15, 20, 25, 30, 35, 45];
+const BUS_CATEGORIES = ['ولد', 'بنت', 'جماد', 'بلد', 'حيوان', 'أكلة'];
+const BUS_LETTERS = ['أ', 'ب', 'ت', 'ث', 'ج', 'ح', 'خ', 'د', 'ر', 'ز', 'س', 'ش', 'ص', 'ط', 'ع', 'ف', 'ق', 'ك', 'ل', 'م', 'ن', 'ه', 'و', 'ي'];
+const BUS_ROUND_CHOICES = [5, 10, 15];
+const BUS_POINTS = { unique: 10, duplicate: 5 };
 const DEFAULT_TIMER = 30;
 
 function newCode() {
@@ -251,7 +255,132 @@ function standings(room) {
         .sort((a, b) => b.score - a.score);
 }
 
+function normalizeArabic(text) {
+    return String(text || '')
+        .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+        .replace(/[أإآٱ]/g, 'ا')
+        .replace(/ى/g, 'ي')
+        .replace(/ة/g, 'ه')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
+function firstLetter(text) {
+    let word = normalizeArabic(text);
+    if (word.startsWith('ال')) word = word.slice(2);
+    return word.charAt(0);
+}
+
+function sameLetter(text, letter) {
+    const target = firstLetter(letter);
+    const first = firstLetter(text);
+    return Boolean(target) && first === target;
+}
+
+function currentLetter(room) {
+    return room.bus?.letters[room.index] ?? '';
+}
+
+function busPlayers(room) {
+    return [...room.players.values()].map((p) => ({
+        id: p.id,
+        name: p.name,
+        score: p.score,
+        submitted: Boolean(p.busAnswers?.[room.index] && Object.keys(p.busAnswers[room.index]).length > 0),
+        host: p.id === room.hostId,
+    }));
+}
+
+function sanitizeBusAnswers(room, body) {
+    const out = {};
+    const source = body && typeof body.answers === 'object' && body.answers ? body.answers : {};
+    for (const category of room.bus.categories) {
+        const value = String(source[category] ?? '').trim().slice(0, 40);
+        if (value) out[category] = value;
+    }
+    return out;
+}
+
+function revealBus(room) {
+    const letter = currentLetter(room);
+    const categories = room.bus.categories;
+    const rows = [...room.players.values()].map((p) => {
+        const answers = p.busAnswers?.[room.index] ?? {};
+        const cells = {};
+        for (const category of categories) {
+            const text = String(answers[category] ?? '').trim();
+            cells[category] = { text, valid: Boolean(text) && sameLetter(text, letter), points: 0, dup: false };
+        }
+        return { id: p.id, name: p.name, cells, delta: 0, score: p.score };
+    });
+
+    for (const category of categories) {
+        const groups = new Map();
+        for (const row of rows) {
+            const cell = row.cells[category];
+            if (!cell.valid) continue;
+            const key = normalizeArabic(cell.text);
+            if (!groups.has(key)) groups.set(key, []);
+            groups.get(key).push(row);
+        }
+        for (const group of groups.values()) {
+            const points = group.length > 1 ? BUS_POINTS.duplicate : BUS_POINTS.unique;
+            for (const row of group) {
+                row.cells[category].points = points;
+                row.cells[category].dup = group.length > 1;
+            }
+        }
+    }
+
+    for (const row of rows) {
+        let delta = 0;
+        for (const category of categories) delta += row.cells[category].points;
+        row.delta = delta;
+        const player = room.players.get(row.id);
+        player.score += delta;
+        row.score = player.score;
+    }
+
+    room.busReveal = {
+        index: room.index,
+        letter,
+        categories,
+        rows: rows.sort((a, b) => b.delta - a.delta),
+        stopBy: room.stopBy,
+        stopName: room.stopBy ? room.players.get(room.stopBy)?.name ?? '' : '',
+        scoring: BUS_POINTS,
+    };
+    room.status = 'reveal';
+    room.updatedAt = Date.now();
+}
+
+function busStateFor(room, player) {
+    const revealed = room.status === 'reveal' || room.status === 'finished';
+    return {
+        mode: 'bus',
+        code: room.code,
+        status: room.status,
+        youId: player.id,
+        hostId: room.hostId,
+        index: room.index,
+        total: room.bus.letters.length,
+        letter: currentLetter(room),
+        categories: room.bus.categories,
+        points: BUS_POINTS,
+        timerSeconds: room.config.timer || DEFAULT_TIMER,
+        timer: room.status === 'question' && room.questionEndsAt
+            ? { seconds: room.config.timer || DEFAULT_TIMER, endsAt: room.questionEndsAt, now: Date.now() }
+            : null,
+        players: busPlayers(room),
+        yourAnswers: room.status === 'question' ? (player.busAnswers?.[room.index] ?? {}) : null,
+        stopBy: room.stopBy,
+        reveal: revealed ? room.busReveal : null,
+        standings: room.status === 'finished' ? standings(room) : null,
+    };
+}
+
 function stateFor(room, player) {
+    if (room.config.mode === 'bus') return busStateFor(room, player);
     const revealed = room.status === 'reveal' || room.status === 'finished';
     const own = player.answers.get(room.index);
     return {
@@ -329,7 +458,8 @@ function applyTimer(room) {
     if (room.status !== 'question') return;
     if (!room.questionEndsAt) return;
     if (Date.now() < room.questionEndsAt) return;
-    revealNow(room);
+    if (room.config.mode === 'bus') revealBus(room);
+    else revealNow(room);
 }
 
 function requireRoom(code) {
@@ -438,17 +568,30 @@ export function createServer() {
             if (parts[0] === 'api' && parts[1] === 'rooms' && parts.length === 2 && req.method === 'POST') {
                 const body = await readJson(req);
                 const name = String(body.name || '').trim().slice(0, 24) || 'اللاعب 1';
+                const mode = body.mode === 'bus' ? 'bus' : 'quiz';
                 const config = {
+                    mode,
                     category: body.category || 'all',
                     level: body.level || 'mix',
                     size: Number(body.size) || 20,
+                    rounds: BUS_ROUND_CHOICES.includes(Number(body.rounds)) ? Number(body.rounds) : 10,
                     timer: TIMER_OPTIONS.includes(Number(body.timer)) ? Number(body.timer) : DEFAULT_TIMER,
                     ids: Array.isArray(body.ids) ? body.ids : undefined,
                 };
-                const { deck, composition } = buildDeck(config);
-                if (deck.length === 0) throw new HttpError(400, 'مفيش أسئلة بالاختيار ده');
+                let deck = [];
+                let composition = null;
+                let bus = null;
+                if (mode === 'bus') {
+                    bus = { letters: shuffle(BUS_LETTERS).slice(0, config.rounds), categories: BUS_CATEGORIES.slice() };
+                    composition = { asked: { size: config.rounds }, got: { total: config.rounds }, notes: [] };
+                } else {
+                    const built = buildDeck(config);
+                    deck = built.deck;
+                    composition = built.composition;
+                    if (deck.length === 0) throw new HttpError(400, 'مفيش أسئلة بالاختيار ده');
+                }
                 const code = newCode();
-                const host = { id: randomUUID(), name, token: newToken(), score: 20, answers: new Map() };
+                const host = { id: randomUUID(), name, token: newToken(), score: mode === 'bus' ? 0 : 20, answers: new Map(), busAnswers: {} };
                 const room = {
                     code,
                     createdAt: Date.now(),
@@ -458,10 +601,13 @@ export function createServer() {
                     config,
                     deck,
                     composition,
+                    bus,
                     index: 0,
                     questionEndsAt: null,
+                    stopBy: null,
                     players: new Map([[host.id, host]]),
                     reveal: null,
+                    busReveal: null,
                 };
                 rooms.set(code, room);
                 send(res, 201, { code, playerId: host.id, token: host.token, state: stateFor(room, host) });
@@ -484,7 +630,7 @@ export function createServer() {
                     const body = await readJson(req);
                     if (room.status !== 'lobby') throw new HttpError(409, 'اللعبة بدأت بالفعل');
                     const name = String(body.name || '').trim().slice(0, 24) || `لاعب ${room.players.size + 1}`;
-                    const player = { id: randomUUID(), name, token: newToken(), score: 20, answers: new Map() };
+                    const player = { id: randomUUID(), name, token: newToken(), score: room.config.mode === 'bus' ? 0 : 20, answers: new Map(), busAnswers: {} };
                     room.players.set(player.id, player);
                     room.updatedAt = Date.now();
                     send(res, 200, { code: room.code, playerId: player.id, token: player.token, state: stateFor(room, player) });
@@ -499,8 +645,33 @@ export function createServer() {
                     room.status = 'question';
                     room.index = 0;
                     room.reveal = null;
+                    room.busReveal = null;
+                    room.stopBy = null;
                     startQuestionClock(room);
                     room.updatedAt = Date.now();
+                    send(res, 200, stateFor(room, player));
+                    return;
+                }
+
+                if (action === 'bus-answers' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    const player = requirePlayer(room, body);
+                    if (room.config.mode !== 'bus') throw new HttpError(409, 'الغرفة دي مش أتوبيس كومبليت');
+                    if (room.status !== 'question') throw new HttpError(409, 'مش وقت الإجابة دلوقتي');
+                    player.busAnswers[room.index] = sanitizeBusAnswers(room, body);
+                    room.updatedAt = Date.now();
+                    send(res, 200, stateFor(room, player));
+                    return;
+                }
+
+                if (action === 'stop' && req.method === 'POST') {
+                    const body = await readJson(req);
+                    const player = requirePlayer(room, body);
+                    if (room.config.mode !== 'bus') throw new HttpError(409, 'الغرفة دي مش أتوبيس كومبليت');
+                    if (room.status !== 'question') throw new HttpError(409, 'الجولة دي خلصت بالفعل');
+                    player.busAnswers[room.index] = sanitizeBusAnswers(room, body);
+                    if (!room.stopBy) room.stopBy = player.id;
+                    revealBus(room);
                     send(res, 200, stateFor(room, player));
                     return;
                 }
@@ -508,6 +679,7 @@ export function createServer() {
                 if (action === 'answer' && req.method === 'POST') {
                     const body = await readJson(req);
                     const player = requirePlayer(room, body);
+                    if (room.config.mode === 'bus') throw new HttpError(409, 'الغرفة دي أتوبيس كومبليت');
                     if (room.status !== 'question') throw new HttpError(409, 'مش وقت الإجابة دلوقتي');
                     if (player.answers.has(room.index)) throw new HttpError(409, 'انت جاوبت السؤال ده بالفعل');
                     const card = room.deck[room.index];
@@ -542,7 +714,8 @@ export function createServer() {
                     const player = requirePlayer(room, body);
                     requireHost(room, player);
                     if (room.status !== 'reveal') throw new HttpError(409, 'لسه مفيش كشف للإجابات');
-                    if (room.index + 1 >= room.deck.length) {
+                    const total = room.config.mode === 'bus' ? room.bus.letters.length : room.deck.length;
+                    if (room.index + 1 >= total) {
                         room.status = 'finished';
                         room.updatedAt = Date.now();
                         send(res, 200, stateFor(room, player));
@@ -551,6 +724,7 @@ export function createServer() {
                     room.index += 1;
                     room.status = 'question';
                     room.reveal = null;
+                    room.stopBy = null;
                     startQuestionClock(room);
                     room.updatedAt = Date.now();
                     send(res, 200, stateFor(room, player));

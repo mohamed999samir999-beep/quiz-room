@@ -16,7 +16,7 @@ let meta = null;
 let session = loadSession();
 let state = null;
 let screen = 'home';
-let form = { name: session?.name || '', code: '', category: 'all', level: 'mix', size: 20, timer: 30 };
+let form = { name: session?.name || '', code: '', category: 'all', level: 'mix', size: 20, timer: 30, mode: 'quiz', rounds: 10 };
 let ui = { bet: null, option: null, text: '' };
 let key = '';
 let error = '';
@@ -130,20 +130,8 @@ function renderHome() {
     `;
 }
 
-function renderCreate() {
-    const available = poolCount();
-    const effective = Math.min(form.size, available || form.size);
-    const short = available > 0 && available < form.size;
+function quizConfigCards(available, effective, short) {
     return `
-    <div class="brand">
-        <div class="brand-mark">؟</div>
-        <div class="brand-name">غرفة جديدة</div>
-    </div>
-    ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
-    <div class="card">
-        <label class="label" for="name">اسمك</label>
-        <input id="name" type="text" autocomplete="given-name" maxlength="24" value="${escapeHtml(form.name)}" placeholder="اكتب اسمك">
-    </div>
     <div class="card">
         <span class="label">المواضيع</span>
         <div class="chips" id="categories">
@@ -171,6 +159,46 @@ function renderCreate() {
         <p class="note">الجولة بتتقسم ${form.level === 'mix' ? '40% سهل و40% متوسط و20% صعب، وخُمس الأسئلة إجابة مكتوبة' : 'كلها على الصعوبة اللي اخترتها'}.</p>
         <p class="note">${short ? `البنك فيه ${available} سؤال بالاختيار ده دلوقتي، فالجولة هتكون ${effective} سؤال والباقي بيتكمل بأقرب حاجة متاحة.` : `الجولة ${effective} سؤال.`}</p>
     </div>
+    `;
+}
+
+function busConfigCards() {
+    return `
+    <div class="card">
+        <span class="label">الخانات</span>
+        <p class="hint">ولد · بنت · جماد · بلد · حيوان · أكلة</p>
+        <p class="note">كل حرف بيظهر مرة، واللي يخلص الأول يقول ستوب.</p>
+    </div>
+    <div class="card">
+        <span class="label">عدد الحروف</span>
+        <div class="chips" id="rounds">
+            ${[5, 10, 15].map((rounds) => `<button class="chip" data-rounds="${rounds}" data-on="${form.rounds === rounds}">${rounds} حروف</button>`).join('')}
+        </div>
+    </div>`;
+}
+
+function renderCreate() {
+    const available = poolCount();
+    const effective = Math.min(form.size, available || form.size);
+    const short = available > 0 && available < form.size;
+    return `
+    <div class="brand">
+        <div class="brand-mark">؟</div>
+        <div class="brand-name">غرفة جديدة</div>
+    </div>
+    ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+    <div class="card">
+        <label class="label" for="name">اسمك</label>
+        <input id="name" type="text" autocomplete="given-name" maxlength="24" value="${escapeHtml(form.name)}" placeholder="اكتب اسمك">
+    </div>
+    <div class="card">
+        <span class="label">نوع اللعبة</span>
+        <div class="chips" id="modes">
+            <button class="chip" data-mode="quiz" data-on="${form.mode === 'quiz'}">معلومات عامة</button>
+            <button class="chip" data-mode="bus" data-on="${form.mode === 'bus'}">أتوبيس كومبليت</button>
+        </div>
+    </div>
+    ${form.mode === 'bus' ? busConfigCards() : quizConfigCards(available, effective, short)}
     <div class="card">
         <span class="label">وقت السؤال</span>
         <div class="chips" id="timers">
@@ -209,24 +237,224 @@ function renderJoin() {
     `;
 }
 
-function playersList(players, youId, withAnswers) {
+function playersList(players, youId, withAnswers, readyLabel = 'جاوب ✓', waitingLabel = 'لسه بيجاوب…') {
     return `
     <div class="players" data-live="players">
         ${players.map((player) => `
             <div class="player">
                 <span class="player-name">${escapeHtml(player.name)}${player.id === youId ? ' (انت)' : ''}${player.host ? ' <span class="pill">صاحب الغرفة</span>' : ''}</span>
                 <span class="player-meta">${withAnswers
-                    ? (player.answered ? '<span class="tick">جاوب ✓</span>' : 'لسه بيجاوب…')
+                    ? (player.answered ? `<span class="tick">${readyLabel}</span>` : waitingLabel)
                     : escapeHtml(String(player.score))}</span>
             </div>
         `).join('')}
     </div>`;
 }
 
+function renderStandings() {
+    const unit = state.mode === 'bus' ? 'حرف' : 'سؤال';
+    const isHost = state.youId === state.hostId;
+    return `
+        <div class="topbar">
+            <span>خلصت الجولة</span>
+            <span class="pill">${state.total} ${unit}</span>
+        </div>
+        <div class="card standings">
+            <span class="label">الترتيب</span>
+            ${(state.standings || []).map((row, index, all) => {
+                const first = index === 0 && all.length > 1;
+                const last = index === all.length - 1 && all.length > 1;
+                return `
+                <div class="score-row${first ? ' winner' : ''}${last ? ' loser' : ''}">
+                    <div>
+                        <div class="player-name">
+                            ${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}
+                            ${first ? '<img class="prize" src="/prize-cup.png" alt="كأس">' : ''}
+                            ${last ? '<img class="prize" src="/prize-watermelon.png" alt="بطيخة"><img class="prize" src="/prize-donkey.png" alt="حمار بيعيّط">' : ''}
+                        </div>
+                        ${first ? '<div class="player-meta">الكأس معاك، بطل الليلة</div>' : ''}
+                        ${last ? '<div class="player-meta">خد بطيخة وحمار بيعيّط… الجولة الجاية ليك</div>' : ''}
+                    </div>
+                    <span class="rank">${index + 1}</span>
+                    <span class="total">${row.score}</span>
+                </div>`;
+            }).join('')}
+        </div>
+        <div class="btn-row">
+            ${isHost ? `<button class="primary" id="again">غرفة جديدة بنفس الاختيارات</button>` : ''}
+            <button class="ghost wide" id="leave">الرئيسية</button>
+        </div>
+        `;
+}
+
+
+function renderBusRoom(you, isHost) {
+    const pointsLine = `كل خانة صح ومش مكررة ${state.points?.unique ?? 10} نقط، ولو حد تاني كتب نفس الإجابة ${state.points?.duplicate ?? 5} نقط لكل واحد، والفاضي أو اللي مش بنفس الحرف صفر.`;
+    if (state.status === 'lobby') {
+        return `
+        <div class="topbar">
+            <span>${escapeHtml(you?.name || '')}</span>
+            <span class="pill">أتوبيس كومبليت</span>
+        </div>
+        ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+        <div class="card center">
+            <span class="label">كود الغرفة</span>
+            <div class="code-big">${escapeHtml(state.code)}</div>
+            <p class="hint">ابعت الكود أو اللينك لأصحابك، وهما يدخلوا بيه.</p>
+            <div class="btn-row" style="margin-top:12px">
+                <button class="wide" id="share-code">ابعت الكود واللينك</button>
+                <button class="ghost wide" id="copy-code">انسخ الكود</button>
+            </div>
+        </div>
+        <div class="card">
+            <span class="label">تكوين الجولة</span>
+            <p class="hint">${state.total} حروف · الخانات: ${state.categories.map((category) => escapeHtml(category)).join(' · ')}</p>
+            <p class="note">وقت كل حرف ${state.timerSeconds || 30} ثانية.</p>
+            <p class="note">${pointsLine}</p>
+        </div>
+        <div class="card">
+            <span class="label">اللاعبين (${state.players.length})</span>
+            ${playersList(state.players.map((player) => ({ ...player, answered: player.submitted })), state.youId, true, 'جاهز ✓', 'لسه بيكتب…')}
+        </div>
+        <div class="btn-row">
+            ${isHost
+                ? `<button class="primary" id="start-go">ابدأ أول حرف (${state.total} حروف)</button>`
+                : `<div class="card center hint">مستنيين صاحب الغرفة يبدأ…</div>`}
+            <button class="ghost wide" id="leave">خروج من الغرفة</button>
+        </div>
+        `;
+    }
+
+    if (state.status === 'question') {
+        busDraftFor(state);
+        return `
+        <div class="topbar">
+            <span>حرف ${state.index + 1} من ${state.total}</span>
+            <span class="pill">${escapeHtml(state.letter)}</span>
+        </div>
+        <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+        <p class="note center" data-live="clock"></p>
+        ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
+        <div class="card center">
+            <span class="label">الحرف</span>
+            <div class="letter-big">${escapeHtml(state.letter)}</div>
+        </div>
+        <div class="card">
+            ${state.categories.map((category) => `
+                <label class="bus-row">
+                    <span class="bus-cat">${escapeHtml(category)}</span>
+                    <input class="bus-input" data-bus-cat="${escapeHtml(category)}" type="text" autocomplete="off" maxlength="40" value="${escapeHtml(busDraft.answers[category] || '')}" placeholder="حاجة بتبدأ بـ ${escapeHtml(state.letter)}">
+                </label>
+            `).join('')}
+        </div>
+        <div class="btn-row">
+            <button class="primary" id="bus-stop">ستوب!</button>
+        </div>
+        <div class="card">
+            <span class="label">اللاعبين</span>
+            ${playersList(state.players.map((player) => ({ ...player, answered: player.submitted })), state.youId, true, 'جاهز ✓', 'لسه بيكتب…')}
+        </div>
+        `;
+    }
+
+    if (state.status === 'reveal') {
+        const reveal = state.reveal;
+        const mine = reveal.rows.find((row) => row.id === state.youId);
+        return `
+        <div class="topbar">
+            <span>حرف ${state.index + 1} من ${state.total}</span>
+            <span class="pill">حرف ${escapeHtml(reveal.letter)}</span>
+        </div>
+        <div class="bar"><i style="width:${Math.round(((state.index + 1) / state.total) * 100)}%"></i></div>
+        <div class="card center">
+            <span class="label">${reveal.stopBy ? `${escapeHtml(reveal.stopName)} قال ستوب الأول` : 'خلص الوقت'}</span>
+            <div class="letter-big">${escapeHtml(reveal.letter)}</div>
+            <p class="hint">انت خدت ${mine ? mine.delta : 0} نقطة في الحرف ده.</p>
+        </div>
+        ${reveal.rows.map((row) => `
+            <div class="card">
+                <div class="score-row">
+                    <div>
+                        <div class="player-name">${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}</div>
+                        <div class="player-meta">${row.delta > 0 ? `+${row.delta}` : row.delta} نقطة</div>
+                    </div>
+                    <span class="total">${row.score}</span>
+                </div>
+                ${reveal.categories.map((category) => {
+                    const cell = row.cells[category] || { text: '', points: 0, dup: false };
+                    const tag = cell.points
+                        ? `${cell.dup ? 'مكررة' : 'صحيحة'} · ${cell.points}`
+                        : (cell.text ? 'مش بنفس الحرف' : 'فاضية');
+                    return `<div class="bus-cell">
+                        <span class="bus-cat">${escapeHtml(category)}</span>
+                        <span class="bus-text">${escapeHtml(cell.text || '—')}</span>
+                        <span class="bus-tag${cell.points ? ' ok' : ''}">${tag}</span>
+                    </div>`;
+                }).join('')}
+            </div>
+        `).join('')}
+        <div class="btn-row">
+            ${isHost
+                ? `<button class="primary" id="next-go">${state.index + 1 >= state.total ? 'شوف الترتيب' : 'الحرف اللي بعده'}</button>`
+                : `<div class="card center hint">مستنيين صاحب الغرفة ينقل للحرف اللي بعده…</div>`}
+        </div>
+        `;
+    }
+
+    if (state.status === 'finished') {
+        return renderStandings();
+    }
+
+    return `<div class="card center">…</div>`;
+}
+
+let busDraft = { index: null, answers: {} };
+let busSaveTimer = null;
+
+function busDraftFor(currentState) {
+    if (!busDraft || busDraft.index !== currentState.index) {
+        busDraft = { index: currentState.index, answers: { ...(currentState.yourAnswers || {}) } };
+    }
+    return busDraft;
+}
+
+function scheduleBusSave() {
+    clearTimeout(busSaveTimer);
+    busSaveTimer = setTimeout(saveBusAnswers, 900);
+}
+
+async function saveBusAnswers() {
+    if (!state || state.mode !== 'bus' || state.status !== 'question' || !session) return;
+    try {
+        await call('POST', `/api/rooms/${state.code}/bus-answers`, { ...auth(), answers: busDraft.answers });
+    } catch {
+        // a failed autosave is not worth interrupting the round for
+    }
+}
+
+async function sayStop() {
+    if (!state || state.mode !== 'bus' || state.status !== 'question' || busy) return;
+    clearTimeout(busSaveTimer);
+    busy = true;
+    try {
+        state = await call('POST', `/api/rooms/${state.code}/stop`, { ...auth(), answers: busDraft.answers });
+        if (state.status === 'reveal') vibrate();
+        key = '';
+        render();
+    } catch (problem) {
+        error = problem.message;
+        render();
+    } finally {
+        busy = false;
+    }
+}
+
 function renderRoom() {
     if (!state) return `<div class="card center">بنوصل للغرفة…</div>`;
     const you = state.players.find((player) => player.id === state.youId);
     const isHost = state.youId === state.hostId;
+
+    if (state.mode === 'bus') return renderBusRoom(you, isHost);
 
     if (state.status === 'lobby') {
         return `
@@ -372,37 +600,7 @@ function renderRoom() {
     }
 
     if (state.status === 'finished') {
-        return `
-        <div class="topbar">
-            <span>خلصت الجولة</span>
-            <span class="pill">${state.total} سؤال</span>
-        </div>
-        <div class="card standings">
-            <span class="label">الترتيب</span>
-            ${(state.standings || []).map((row, index, all) => {
-                const first = index === 0 && all.length > 1;
-                const last = index === all.length - 1 && all.length > 1;
-                return `
-                <div class="score-row${first ? ' winner' : ''}${last ? ' loser' : ''}">
-                    <div>
-                        <div class="player-name">
-                            ${escapeHtml(row.name)}${row.id === state.youId ? ' (انت)' : ''}
-                            ${first ? '<img class="prize" src="/prize-cup.png" alt="كأس">' : ''}
-                            ${last ? '<img class="prize" src="/prize-watermelon.png" alt="بطيخة"><img class="prize" src="/prize-donkey.png" alt="حمار بيعيّط">' : ''}
-                        </div>
-                        ${first ? '<div class="player-meta">الكأس معاك، بطل الليلة</div>' : ''}
-                        ${last ? '<div class="player-meta">خد بطيخة وحمار بيعيّط… الجولة الجاية ليك</div>' : ''}
-                    </div>
-                    <span class="rank">${index + 1}</span>
-                    <span class="total">${row.score}</span>
-                </div>`;
-            }).join('')}
-        </div>
-        <div class="btn-row">
-            ${isHost ? `<button class="primary" id="again">غرفة جديدة بنفس الاختيارات</button>` : ''}
-            <button class="ghost wide" id="leave">الرئيسية</button>
-        </div>
-        `;
+        return renderStandings();
     }
 
     return `<div class="card center">…</div>`;
@@ -420,6 +618,9 @@ function render() {
 
 function currentKey() {
     if (screen !== 'room' || !state) return `${screen}|${error}`;
+    if (state.mode === 'bus') {
+        return [screen, 'bus', state.status, state.index, error].join('|');
+    }
     return [
         screen,
         state.status,
@@ -455,6 +656,12 @@ function refreshBits() {
             node.textContent = `${answered} من ${state.players.length} جاوبوا. مفيش حد شايف إجابة حد لحد ما آخر واحد يجاوب.`;
         } else {
             node.textContent = `${answered} من ${state.players.length} جاوبوا`;
+        }
+    }
+    if (state.mode === 'bus' && state.status === 'question') {
+        const ready = state.players.filter((player) => player.submitted).length;
+        for (const node of app.querySelectorAll('[data-live="answered"]')) {
+            node.textContent = `${ready} من ${state.players.length} جاهزين`;
         }
     }
     const playersBox = app.querySelector('[data-live="players"]');
@@ -496,6 +703,12 @@ function bind() {
     }
     for (const chip of app.querySelectorAll('[data-timer]')) {
         chip.addEventListener('click', () => { form.timer = Number(chip.dataset.timer); render(); });
+    }
+    for (const chip of app.querySelectorAll('[data-mode]')) {
+        chip.addEventListener('click', () => { form.mode = chip.dataset.mode; render(); });
+    }
+    for (const chip of app.querySelectorAll('[data-rounds]')) {
+        chip.addEventListener('click', () => { form.rounds = Number(chip.dataset.rounds); render(); });
     }
 
     const installGo = document.getElementById('install-go');
@@ -540,6 +753,14 @@ function bind() {
 
     const answerGo = document.getElementById('answer-go');
     if (answerGo) answerGo.addEventListener('click', submitAnswer);
+    for (const input of app.querySelectorAll('[data-bus-cat]')) {
+        input.addEventListener('input', () => {
+            busDraft.answers[input.dataset.busCat] = input.value;
+            scheduleBusSave();
+        });
+    }
+    const busStop = document.getElementById('bus-stop');
+    if (busStop) busStop.addEventListener('click', sayStop);
 
     const leave = document.getElementById('leave');
     if (leave) leave.addEventListener('click', () => {
@@ -599,6 +820,8 @@ async function createRoom(overrides = {}) {
             level: overrides.level || form.level,
             size: overrides.size || form.size,
             timer: overrides.timer || form.timer,
+            mode: overrides.mode || form.mode,
+            rounds: overrides.rounds || form.rounds,
         };
         const data = await call('POST', '/api/rooms', body);
         saveSession({ code: data.code, playerId: data.playerId, token: data.token, name: body.name, config: body });
@@ -767,6 +990,7 @@ async function tick() {
             if (state.status === 'reveal') vibrate();
         }
         if (previousIndex !== state.index) ui = { bet: null, option: null, text: '' };
+        if (state.mode === 'bus' && state.status === 'question') busDraftFor(state);
         const nextKey = currentKey();
         if (nextKey !== key) render();
         else refreshBits();
