@@ -124,6 +124,9 @@ function composeDeck(poolQuestions, size) {
 
     const availability = countGrid(poolQuestions);
     const notes = [];
+    if (poolQuestions.length < size) {
+        notes.push(`القسم ده فيه ${poolQuestions.length} سؤال بس، فالجولة بتيجي ${wanted} سؤال.`);
+    }
 
     const bag = { easy: { typed: [], choice: [] }, medium: { typed: [], choice: [] }, hard: { typed: [], choice: [] } };
     const spare = { typed: [], choice: [] };
