@@ -4,7 +4,10 @@
 //
 // Run: node bus-test.mjs
 
+import { readFileSync } from 'node:fs';
 import { createServer } from './server.mjs';
+
+const WORDS = JSON.parse(readFileSync(new URL('./data/bus-words.json', import.meta.url), 'utf8')).categories;
 
 const server = createServer();
 await new Promise((resolve) => server.listen(0, resolve));
@@ -43,14 +46,20 @@ check('الحرف ظهر', typeof letter === 'string' && letter.length === 1, le
 check('التايمر شغال على الحرف', started.body.timer?.seconds === 15 && started.body.timer.endsAt > Date.now());
 
 const cats = started.body.categories;
-const same = (suffix) => `${letter}${suffix}`;
+
+// real words from the dictionary, for the letter this round drew
+const key = letter === 'أ' ? 'ا' : letter;
+const words = (cat, index) => {
+    const list = WORDS[cat]?.[key] ?? [];
+    return list[index % Math.max(1, list.length)] ?? '';
+};
 const hostAnswers = {};
 const guestAnswers = {};
 cats.forEach((cat, index) => {
-    if (index === 0) { hostAnswers[cat] = same('طة'); guestAnswers[cat] = same('طة'); }        // duplicate
-    else if (index === 1) { hostAnswers[cat] = same('اسم'); guestAnswers[cat] = 'ززز'; }        // guest wrong letter
-    else if (index === 2) { hostAnswers[cat] = same('جماد'); }                                   // guest empty
-    else { hostAnswers[cat] = same(`خانة${index}`); guestAnswers[cat] = same(`تاني${index}`); }
+    if (index === 0) { hostAnswers[cat] = words(cat, 0); guestAnswers[cat] = words(cat, 0); }   // duplicate
+    else if (index === 1) { hostAnswers[cat] = words(cat, 0); guestAnswers[cat] = `${letter}ززز`; } // guest: fake word, right letter
+    else if (index === 2) { hostAnswers[cat] = words(cat, 0); }                                  // guest empty
+    else { hostAnswers[cat] = words(cat, 0); guestAnswers[cat] = words(cat, 1); }                // both real, different
 });
 
 await api('POST', `/api/rooms/${code}/bus-answers`, { ...hAuth, answers: hostAnswers });
@@ -70,6 +79,8 @@ check('الخانة الفريدة بـ 10 نقط', hostRow.cells[cats[1]].point
 check('الخانة المكررة بـ 5 نقط للاتنين', hostRow.cells[cats[0]].points === 5 && guestRow.cells[cats[0]].points === 5, `${hostRow.cells[cats[0]].points}/${guestRow.cells[cats[0]].points}`);
 check('المكرر متعلّم', hostRow.cells[cats[0]].dup === true);
 check('اللي مش بنفس الحرف صفر', guestRow.cells[cats[1]].points === 0);
+check('كلمة غلط بتبدأ بالحرف بتتحسب غلط', guestRow.cells[cats[1]].valid === false, JSON.stringify(guestRow.cells[cats[1]]));
+check('الكلمة الحقيقية بتتحسب صح', hostRow.cells[cats[1]].valid === true, JSON.stringify(hostRow.cells[cats[1]]));
 check('الخانة الفاضية صفر', guestRow.cells[cats[2]].points === 0);
 check('محمد خد 55 نقطة', hostRow.delta === 55, `${hostRow.delta}`);
 check('نور خدت 35 نقطة', guestRow.delta === 35, `${guestRow.delta}`);

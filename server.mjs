@@ -14,6 +14,7 @@ import { randomUUID, randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { betRange, validBet, defaultBet, settle, matchesTyped, shuffle, toCard, ROUND_SIZES } from './rules.mjs';
+import { judgeBusAnswer, BUS_LETTERS, busUsableLetters } from './bus-words.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(HERE, 'public');
@@ -30,10 +31,16 @@ const rooms = new Map();
 
 const TIMER_OPTIONS = [15, 20, 25, 30, 35, 45];
 const BUS_CATEGORIES = ['ولد', 'بنت', 'جماد', 'بلد', 'حيوان', 'أكلة'];
-const BUS_LETTERS = ['أ', 'ب', 'ت', 'ث', 'ج', 'ح', 'خ', 'د', 'ر', 'ز', 'س', 'ش', 'ص', 'ط', 'ع', 'ف', 'ق', 'ك', 'ل', 'م', 'ن', 'ه', 'و', 'ي'];
 const BUS_ROUND_CHOICES = [5, 10, 15];
 const BUS_POINTS = { unique: 10, duplicate: 5 };
 const DEFAULT_TIMER = 30;
+
+// Letters where every category has at least two accepted words, so nobody is
+// asked for a letter the dictionary cannot answer.
+function usableBusLetters() {
+    const usable = busUsableLetters(2);
+    return usable.length >= BUS_ROUND_CHOICES[BUS_ROUND_CHOICES.length - 1] ? usable : BUS_LETTERS;
+}
 
 function newCode() {
     for (let attempt = 0; attempt < 1000; attempt += 1) {
@@ -309,7 +316,7 @@ function revealBus(room) {
         const cells = {};
         for (const category of categories) {
             const text = String(answers[category] ?? '').trim();
-            cells[category] = { text, valid: Boolean(text) && sameLetter(text, letter), points: 0, dup: false };
+            cells[category] = { text, valid: Boolean(text) && judgeBusAnswer(category, text, letter), points: 0, dup: false };
         }
         return { id: p.id, name: p.name, cells, delta: 0, score: p.score };
     });
@@ -587,7 +594,7 @@ export function createServer() {
                 let composition = null;
                 let bus = null;
                 if (mode === 'bus') {
-                    bus = { letters: shuffle(BUS_LETTERS).slice(0, config.rounds), categories: BUS_CATEGORIES.slice() };
+                    bus = { letters: shuffle(usableBusLetters()).slice(0, config.rounds), categories: BUS_CATEGORIES.slice() };
                     composition = { asked: { size: config.rounds }, got: { total: config.rounds }, notes: [] };
                 } else {
                     const built = buildDeck(config);

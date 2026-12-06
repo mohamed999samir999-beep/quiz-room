@@ -61,12 +61,40 @@ function isStandalone() {
     return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
 }
 
-function installBlock() {
-    if (isStandalone()) return '';
-    if (installPrompt) {
-        return `<button class="ghost wide" id="install-go" style="margin-top:10px">ثبّت اللعبة على الموبايل</button>`;
+function isIos() {
+    const ua = navigator.userAgent || '';
+    return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+
+function installHintHidden() {
+    try {
+        return localStorage.getItem('installHintHidden') === '1';
+    } catch {
+        return false;
     }
-    return `<p class="note center">تحبها على الشاشة الرئيسية؟ من كروم: القائمة ← تثبيت التطبيق. من سفاري: زرار المشاركة ← إضافة إلى الشاشة الرئيسية.</p>`;
+}
+
+function installBlock() {
+    if (isStandalone() || installHintHidden()) return '';
+    if (installPrompt) {
+        return `<div class="card">
+            <button class="primary wide" id="install-go">ثبّت اللعبة على الموبايل</button>
+            <button class="ghost wide" id="install-dismiss" style="margin-top:8px">مش دلوقتي</button>
+        </div>`;
+    }
+    if (isIos()) {
+        return `<div class="card">
+            <p class="note center">تثبيت على الآيفون: دوس زرار المشاركة (المربع اللي فيه سهم) ← «إضافة إلى الشاشة الرئيسية» ← إضافة.</p>
+            <button class="ghost wide" id="install-dismiss">تمام</button>
+        </div>`;
+    }
+    if (navigator.maxTouchPoints > 0) {
+        return `<div class="card">
+            <p class="note center">تثبيت على الأندرويد: من قايمة كروم (٣ نقط) ← «تثبيت التطبيق».</p>
+            <button class="ghost wide" id="install-dismiss">تمام</button>
+        </div>`;
+    }
+    return '';
 }
 
 function escapeHtml(value) {
@@ -412,6 +440,7 @@ function renderBusRoom(you, isHost) {
             <div class="letter-big">${escapeHtml(reveal.letter)}</div>
             <p class="hint">انت خدت ${mine ? mine.delta : 0} نقطة في الحرف ده.</p>
         </div>
+        <p class="hint">الكلمة بتتحسب صح لو موجودة في قايمة الفئة وتبدأ بحرف الجولة. أي كلمة تانية بتتحسب غلط.</p>
         ${reveal.rows.map((row) => `
             <div class="card">
                 <div class="score-row">
@@ -422,14 +451,14 @@ function renderBusRoom(you, isHost) {
                     <span class="total">${row.score}</span>
                 </div>
                 ${reveal.categories.map((category) => {
-                    const cell = row.cells[category] || { text: '', points: 0, dup: false };
-                    const tag = cell.points
-                        ? `${cell.dup ? 'مكررة' : 'صحيحة'} · ${cell.points}`
-                        : (cell.text ? 'مش بنفس الحرف' : 'فاضية');
+                    const cell = row.cells[category] || { text: '', points: 0, dup: false, valid: false };
+                    const tag = !cell.text
+                        ? 'فاضية'
+                        : (cell.valid ? (cell.dup ? `صح · مكررة · ${cell.points}` : `صح · ${cell.points}`) : 'غلط');
                     return `<div class="bus-cell">
                         <span class="bus-cat">${escapeHtml(category)}</span>
                         <span class="bus-text">${escapeHtml(cell.text || '—')}</span>
-                        <span class="bus-tag${cell.points ? ' ok' : ''}">${tag}</span>
+                        <span class="bus-tag${cell.valid ? ' ok' : ''}${cell.text && !cell.valid ? ' bad' : ''}">${tag}</span>
                     </div>`;
                 }).join('')}
             </div>
@@ -829,6 +858,17 @@ function bind() {
         chip.addEventListener('click', () => { form.rounds = Number(chip.dataset.rounds); render(); });
     }
 
+    const installDismiss = document.getElementById('install-dismiss');
+    if (installDismiss) {
+        installDismiss.addEventListener('click', () => {
+            try {
+                localStorage.setItem('installHintHidden', '1');
+            } catch {
+                /* private mode */
+            }
+            render();
+        });
+    }
     const installGo = document.getElementById('install-go');
     if (installGo) {
         installGo.addEventListener('click', async () => {

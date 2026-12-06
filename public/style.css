@@ -482,6 +482,7 @@ input[type="range"]::-moz-range-thumb {
 }
 
 .bus-tag.ok { color: var(--brand); font-weight: 700; }
+.bus-tag.bad { color: #b3402a; font-weight: 700; }
 
 .bet-grid {
     display: grid;
