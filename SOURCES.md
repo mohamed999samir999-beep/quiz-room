@@ -363,3 +363,16 @@ All read from NHS condition pages (fetched Dec 7, 2026):
 - Falls — check for injury before getting up, phone or personal alarm, shout or bang, change position every 30 minutes.
 - Carbon monoxide poisoning — colourless and odourless, appliances that can produce it, symptoms worse in the room and better outside.
 Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
+
+## flm4 — 8 questions, اسم الفيلم (Dec 7)
+Arabic Wikipedia film articles read via the REST summary API (fetched Dec 7, 2026):
+- شباب امرأة (1956) — Salah Abu Seif, cast, Cannes 1956 competition.
+- الزوجة الثانية (1967) — Salah Abu Seif, Soad Hosny and Shoukry Sarhan.
+- ثرثرة فوق النيل (1971) — Hussein Kamal, Mahfouz novel.
+- المواطن كين (1941) — Orson Welles first film, Oscar.
+- يوميات نائب في الأرياف — Tawfiq al-Hakim novel, directed by Tawfiq Saleh.
+- الحرام (1965) — Yousef Idris story, Henry Barakat, Faten Hamama.
+- قائمة شندلر (1993) — Spielberg, Thomas Keneally novel.
+- فورست غامب (1994) — Zemeckis, Tom Hanks, Winston Groom novel.
+ذهب مع الريح was dropped: already in the bank.
+Each question stores `source: ويكيبيديا العربية` plus its `sourceUrl`.
