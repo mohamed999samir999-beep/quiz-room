@@ -106,6 +106,33 @@ if (catCounts[0][1] < 30) {
 const oneLevel = await create({ name: 'اختبار', size: 20, category: 'all', level: 'hard' });
 check('لما يختار صعب بس الجولة كلها صعبة', oneLevel.body.state.composition.got.hard === 20 && oneLevel.body.state.composition.got.easy === 0, JSON.stringify(oneLevel.body.state.composition.got));
 
+console.log('\n2c. اختيار أكتر من قسم في نفس الجولة');
+const two = await create({ name: 'اختبار', size: 20, categories: ['دين', 'طقس'], level: 'mix' });
+check('غرفة بقسمين بتتعمل', two.status === 201, JSON.stringify(two.body).slice(0, 160));
+check('الغرفة عارفة القسمين', JSON.stringify(two.body.state.categories) === JSON.stringify(['دين', 'طقس']), JSON.stringify(two.body.state.categories));
+check('طول الجولة 20 من القسمين', two.body.state.total === 20, `${two.body.state.total}`);
+const twoSeen = [];
+let twoView = (await start(two.body.code, two.body)).body;
+for (let step = 0; step < 20; step += 1) {
+    const card = twoView.question;
+    const question = byId.get(card.id);
+    twoSeen.push(card.category);
+    if (question.kind === 'typed') {
+        await answer(two.body.code, { playerId: two.body.playerId, token: two.body.token, bet: step + 1, text: question.options[question.answer] });
+    } else {
+        await answer(two.body.code, { playerId: two.body.playerId, token: two.body.token, bet: step + 1, optionIndex: card.options.indexOf(question.options[question.answer]) });
+    }
+    if (step < 19) twoView = (await next(two.body.code, two.body)).body;
+}
+check('كل أسئلة الجولة من القسمين المختارين', twoSeen.every((name) => name === 'دين' || name === 'طقس'), JSON.stringify(twoSeen));
+check('الجولة بتخلط القسمين', new Set(twoSeen).size === 2, JSON.stringify(twoSeen));
+const capped = await create({ name: 'اختبار', size: 20, categories: ['معلومات عامة', 'دين', 'فلك', 'حيوانات', 'جغرافيا'], level: 'mix' });
+check('أكتر من 4 أقسام بيتقص لـ 4', capped.body.state.categories.length === 4, JSON.stringify(capped.body.state.categories));
+const oneSection = await create({ name: 'اختبار', size: 20, categories: ['دين'], level: 'mix' });
+check('قسم واحد زي الأول بالظبط', oneSection.body.state.category === 'دين' && oneSection.body.state.total === 20, JSON.stringify({ category: oneSection.body.state.category, total: oneSection.body.state.total }));
+const legacy = await create({ name: 'اختبار', size: 20, category: 'دين', level: 'mix' });
+check('الطلب القديم بقسم واحد لسه شغال', legacy.status === 201 && legacy.body.state.total === 20, JSON.stringify(legacy.body.state.categories));
+
 console.log('\n3. الدخول بالكود');
 const wrong = await join('ZZZZZZ', { name: 'محدش' });
 check('كود غلط بيترفض', wrong.status === 404);

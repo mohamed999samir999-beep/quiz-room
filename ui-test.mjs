@@ -60,6 +60,29 @@ await host.type('#name', 'محمد');
 await host.click('[data-go="create"]');
 await host.waitForSelector('#create-go');
 await shot(host, 'room-2-create');
+
+// الأقسام: اختيار أكتر من قسم في نفس الوقت
+const catChips = await host.$$('[data-cat]');
+check('في شيب لكل قسم', catChips.length > 4, `${catChips.length}`);
+await catChips[1].click();
+await sleep(150);
+await (await host.$$('[data-cat]'))[2].click();
+await sleep(200);
+const twoNote = await host.$eval('#categories + .note', (node) => node.textContent.trim());
+check('اتنين أقسام اتختاروا', twoNote.includes('2 من 4'), twoNote);
+await shot(host, 'room-2b-two-sections');
+await host.click('[data-cat="all"]');
+await sleep(150);
+for (let index = 1; index <= 5; index += 1) {
+    const chips = await host.$$('[data-cat]');
+    await chips[index].click();
+    await sleep(120);
+}
+const fourNote = await host.$eval('#categories + .note', (node) => node.textContent.trim());
+check('أكتر من 4 أقسام مش مسموح', fourNote.includes('4 من 4'), fourNote);
+await shot(host, 'room-2c-max-four');
+await host.click('[data-cat="all"]');
+await sleep(150);
 check('زرار الرجوع موجود في شاشة الغرفة الجديدة', Boolean(await host.$('#back-go')));
 await host.click('#back-go');
 await sleep(300);

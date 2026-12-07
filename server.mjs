@@ -65,13 +65,22 @@ function sweep() {
     }
 }
 
+const MAX_SECTIONS = 4;
+
+function sectionMatch(config, question) {
+    if (Array.isArray(config.categories) && config.categories.length > 0) {
+        return config.categories.includes(question.category);
+    }
+    return config.category === 'all' || question.category === config.category;
+}
+
 function pool(config) {
     if (Array.isArray(config.ids) && config.ids.length > 0) {
         const byId = new Map(questions.map((q) => [q.id, q]));
         return config.ids.map((id) => byId.get(id)).filter(Boolean);
     }
     return questions.filter(
-        (q) => (config.category === 'all' || q.category === config.category) && (config.level === 'mix' || q.difficulty === config.level),
+        (q) => sectionMatch(config, q) && (config.level === 'mix' || q.difficulty === config.level),
     );
 }
 
@@ -430,6 +439,8 @@ function stateFor(room, player) {
         index: room.index,
         total: room.deck.length,
         composition: room.composition,
+        category: room.config.category,
+        categories: room.config.categories || [],
         bet: betRange(room.deck.length),
         defaultBet: defaultBet(room.deck.length),
         usedBets: [...(player.usedBets || [])],
@@ -630,9 +641,14 @@ export function createServer() {
                 const body = await readJson(req);
                 const name = String(body.name || '').trim().slice(0, 24) || 'اللاعب 1';
                 const mode = body.mode === 'bus' ? 'bus' : 'quiz';
+                const known = new Set(questions.map((q) => q.category));
+                const sections = Array.isArray(body.categories)
+                    ? [...new Set(body.categories.map((name) => String(name)).filter((name) => known.has(name)))].slice(0, MAX_SECTIONS)
+                    : [];
                 const config = {
                     mode,
-                    category: body.category || 'all',
+                    category: sections.length === 0 ? (body.category || 'all') : (sections.length === 1 ? sections[0] : 'mix'),
+                    categories: sections,
                     level: body.level || 'mix',
                     size: Number(body.size) || 20,
                     rounds: BUS_ROUND_CHOICES.includes(Number(body.rounds)) ? Number(body.rounds) : 10,

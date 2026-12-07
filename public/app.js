@@ -16,7 +16,8 @@ let meta = null;
 let session = loadSession();
 let state = null;
 let screen = 'home';
-let form = { name: session?.name || '', code: '', category: 'all', level: 'mix', size: 20, timer: 30, mode: 'quiz', rounds: 10 };
+let form = { name: session?.name || '', code: '', categories: [], level: 'mix', size: 20, timer: 30, mode: 'quiz', rounds: 10 };
+const MAX_SECTIONS = 4;
 let ui = { bet: null, option: null, text: '' };
 let key = '';
 let error = '';
@@ -197,9 +198,24 @@ function escapeHtml(value) {
 
 function categoryGrid() {
     if (!meta) return null;
-    if (form.category === 'all') return meta.grid || null;
-    const found = (meta.categories || []).find((category) => category.name === form.category);
-    return found ? found.grid : null;
+    if (!form.categories.length) return meta.grid || null;
+    const grid = {
+        easy: { typed: 0, choice: 0 },
+        medium: { typed: 0, choice: 0 },
+        hard: { typed: 0, choice: 0 },
+        other: { typed: 0, choice: 0 },
+    };
+    for (const name of form.categories) {
+        const found = (meta.categories || []).find((category) => category.name === name);
+        if (!found || !found.grid) continue;
+        for (const level of ['easy', 'medium', 'hard', 'other']) {
+            const row = found.grid[level];
+            if (!row) continue;
+            grid[level].typed += row.typed || 0;
+            grid[level].choice += row.choice || 0;
+        }
+    }
+    return grid;
 }
 
 function poolCount() {
@@ -270,11 +286,14 @@ function quizConfigCards(available, effective, short) {
     <div class="card">
         <span class="label">المواضيع</span>
         <div class="chips" id="categories">
-            <button class="chip" data-cat="all" data-on="${form.category === 'all'}">الكل</button>
+            <button class="chip" data-cat="all" data-on="${!form.categories.length}">الكل</button>
             ${(meta?.categories || []).map((category) => `
-                <button class="chip" data-cat="${escapeHtml(category.name)}" data-on="${form.category === category.name}">${escapeHtml(category.name)}</button>
+                <button class="chip" data-cat="${escapeHtml(category.name)}" data-on="${form.categories.includes(category.name)}">${escapeHtml(category.name)}</button>
             `).join('')}
         </div>
+        <p class="note">${form.categories.length
+            ? `${form.categories.length} من ${MAX_SECTIONS} أقسام: ${escapeHtml(form.categories.join(' + '))}.`
+            : `اختار لحد ${MAX_SECTIONS} أقسام مع بعض، والجولة بتخلط بينهم.`}</p>
     </div>
     <div class="card">
         <span class="label">الصعوبة</span>
@@ -948,7 +967,13 @@ function bind() {
     }
 
     for (const chip of app.querySelectorAll('[data-cat]')) {
-        chip.addEventListener('click', () => { form.category = chip.dataset.cat; render(); });
+        chip.addEventListener('click', () => {
+            const value = chip.dataset.cat;
+            if (value === 'all') form.categories = [];
+            else if (form.categories.includes(value)) form.categories = form.categories.filter((name) => name !== value);
+            else if (form.categories.length < MAX_SECTIONS) form.categories = [...form.categories, value];
+            render();
+        });
     }
     for (const chip of app.querySelectorAll('[data-level]')) {
         chip.addEventListener('click', () => { form.level = chip.dataset.level; render(); });
@@ -1151,7 +1176,8 @@ async function createRoom(overrides = {}) {
     try {
         const body = {
             name: form.name.trim() || 'لاعب 1',
-            category: overrides.category || form.category,
+            category: (overrides.categories || form.categories).length === 1 ? (overrides.categories || form.categories)[0] : ((overrides.categories || form.categories).length ? 'mix' : 'all'),
+            categories: overrides.categories || form.categories,
             level: overrides.level || form.level,
             size: overrides.size || form.size,
             timer: overrides.timer || form.timer,
