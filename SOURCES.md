@@ -442,3 +442,7 @@ app array from the bank so both surfaces carry the same fields).
 - محمد منير: Egyptian singer and actor (sing-mounir-country).
 - النشيد الوطني المصري: words by محمد يونس القاضي, melody by سيد درويش, derived from a 1907 خطبة by مصطفى كامل (sing-wahab-anthem, sing-anthem-words).
 Left without source: أم كلثوم questions (her article did not load), عبد الحليم birth year, فيروز birth year, محمد منير 1977, مصطفى كامل — the pages read did not state those facts.
+
+## Source backfill batch 3 (فلك — 6)
+- as-jupiter, as-venus-second, as-mercury, ast-mercury-small, ast-neptune-far, as-pluto
+- كلها من ملخصات ويكيبيديا العربية (المشتري، الزهرة، عطارد، نبتون، بلوتو) بعد قراءة الصفحة.
