@@ -385,3 +385,15 @@ All read from NHS condition pages (fetched Dec 7, 2026):
 - Headaches — how long they last, avoid skipping meals and extra sleep, urgent signs.
 - Hay fever — late March to September, lasts weeks or months vs a cold, petroleum jelly around nostrils, avoid cutting grass, shower after being outside.
 Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
+
+## flm5 — 7 questions, اسم الفيلم (Dec 7)
+Arabic Wikipedia film articles read via the REST summary API (fetched Dec 7, 2026):
+- الزوجة 13 (1962) — Abu El Seoud El Ebiary script, Fatin Abdel Wahab, Shadia and Rushdy Abaza.
+- الخطايا (1962) — Hassan El Imam, on the top-100 Egyptian films list.
+- البحث عن نيمو (2003) — Pixar, Andrew Stanton, Oscar for animated feature.
+- أريد حلا (1975) — Salah Zulfikar production, Said Marzouk, rank 21 on the top-100 list.
+- بين الأطلال (1959) — Yousef El Sebaai story, Ezz El Dine Zulfikar, Faten Hamama.
+- سيد الخواتم: رفقة الخاتم (2001) — Peter Jackson, first of the Tolkien trilogy.
+- ابن النيل (1951) — Youssef Chahine, Shoukry Sarhan and Faten Hamama.
+صراع في الوادي was dropped: already in the bank.
+Each question stores `source: ويكيبيديا العربية` plus its `sourceUrl`.
