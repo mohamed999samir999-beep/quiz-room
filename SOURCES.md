@@ -397,3 +397,11 @@ Arabic Wikipedia film articles read via the REST summary API (fetched Dec 7, 202
 - ابن النيل (1951) — Youssef Chahine, Shoukry Sarhan and Faten Hamama.
 صراع في الوادي was dropped: already in the bank.
 Each question stores `source: ويكيبيديا العربية` plus its `sourceUrl`.
+
+## use6 — 20 questions, معلومات مفيدة: everyday health 2 (Dec 7)
+All read from NHS condition pages (fetched Dec 7, 2026):
+- Sore throat — better within a week, salt-water gargle not for children, half a teaspoon of salt, choking risk with hard sweets, avoid smoking.
+- Dizziness — lie down then get up slowly, avoid coffee/cigarettes/alcohol, no driving or ladders, GP signs (tinnitus, double vision, numbness).
+- Toothache — see a dentist after 2 days, GP cannot treat teeth, A&E for swelling around the eye or neck, salt rinse and soft food while waiting, no aspirin under 16.
+- Sprains and strains — PRICE steps, ice up to 20 minutes every 2 to 3 hours, avoid heat/alcohol/massage for two days, better after two weeks and no running for up to eight weeks, sprain vs strain, call 111 when weight-bearing fails.
+Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
