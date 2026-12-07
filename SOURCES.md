@@ -283,3 +283,17 @@
 - 22 سؤال بطل (كل النسخ ما عدا 2022 اللي البنك فيه سؤال عنها)، و23 سؤال وصيف، و22 سؤال دولة استضافة للنهائي (من عمود المكان)، و23 سؤال ملعب النهائي، و8 أسئلة عدد ألقاب.
 - اتشال: أسئلة عدد الألقاب للمنتخبات اللي عندها صفر لقب (سؤال إجابته صفر ملخبط)، وأي سؤال اختياراته فيها «ألمانيا» و«ألمانيا الغربية» مع بعض.
 - ملاحظة: نسخة 2026 (إسبانيا 1–0 على الأرجنتين في ملعب ميتلايف) موجودة في الصفحة كنسخة خلصت، فاتاخدت زي ما هي.
+
+## معلومات مفيدة — batch use1 (50 questions, 7 Dec 2026)
+
+New section: practical everyday knowledge, not trivia. Every question cites the page it was read from.
+
+| Source | URL | Used for |
+| --- | --- | --- |
+| WHO, Food safety fact sheet (4 June 2026) | https://www.who.int/news-room/fact-sheets/detail/food-safety | 19 questions: burden numbers (866M ill, 1.52M deaths, 29% under-5, US$310bn, 200+ diseases, 42 hazards), Campylobacter/Listeria/Norovirus/hepatitis A and E, aflatoxin B1, methylmercury, cadmium, prions, climate |
+| WHO, Drinking-water fact sheet | https://www.who.int/news-room/fact-sheets/detail/drinking-water | 9 questions: 1.7bn faecal-contaminated source, 505k diarrhoeal deaths, 74% safely managed in 2024, 30-minute basic service, 287M limited, 2010 UN right to water, 10% water stress, SDG 6.1 |
+| NHS, Eating a balanced diet (Eatwell) | https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/ | 8 questions: 5 A Day, 6-8 glasses, 5 food groups, higher-fibre starchy foods, unsaturated oils, protein group, dairy alternatives, high fat/salt/sugar |
+| Bank of England, What is inflation | https://www.bankofengland.co.uk/explainers/what-is-inflation | 7 questions: definition, ~700-item basket, CPI, ONS, 2% target, £100 to £102 example, year-on-year comparison |
+| NCSC, Top tips for staying secure online | https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online | 7 questions: 5 essential actions, passkeys, 2SV, password manager, automatic updates, backups, account recovery |
+
+All five pages fetched and read on 7 Dec 2026; all returned HTTP 200.
