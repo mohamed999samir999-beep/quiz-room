@@ -80,7 +80,8 @@ async function clickByText(selector, needle) {
 await page.screenshot({ path: `${OUT}/app-1-start.png` });
 const startText = await text();
 check('شاشة البداية ظاهرة', startText.includes('لعبة معلومات عامة'));
-check('البنك بقى 388 سؤال', startText.includes('388 سؤال'), startText.slice(0, 200));
+const bankMatch = startText.match(/([0-9][0-9,]{3,}) سؤال في البنك/);
+check('البنك بيقول عدده على شاشة البداية', Boolean(bankMatch) && Number(bankMatch[1].replace(/,/g, '')) > 10000, startText.slice(0, 200));
 check('طول الجولة 20 و30 و50 و100', ['20 سؤال', '30 سؤال', '50 سؤال', '100 سؤال'].every((label) => startText.includes(label)), startText.slice(0, 300));
 check('الشرح بيقول 40/40/20 وإجابة مكتوبة', startText.includes('40%') && startText.includes('إجابة مكتوبة'));
 
@@ -89,12 +90,8 @@ check('بدأ الجولة', await clickByText('button', 'يلا نبدأ'));
 await sleep(700);
 await page.screenshot({ path: `${OUT}/app-2-question.png` });
 
-const slider = await frame.$('.quiz-bet-slider');
-check('الرهان سلايدر مش سلم', Boolean(slider));
-if (slider) {
-    const bounds = await slider.evaluate((element) => ({ min: element.min, max: element.max, value: element.value }));
-    check('السلايدر من 1 لـ 20', bounds.min === '1' && bounds.max === '20', JSON.stringify(bounds));
-}
+const betChips = await frame.$$('.quiz-bet-chip');
+check('الرهان أزرار مش سلايدر', betChips.length > 0);
 
 let questionsPlayed = 0;
 for (let guard = 0; guard < 60; guard += 1) {
@@ -137,7 +134,9 @@ check('لعبت 20 سؤال', questionsPlayed === 20, `${questionsPlayed}`);
 const prizes = await frame.evaluate(() => [...document.querySelectorAll('.quiz-prize')].map((img) => img.getAttribute('alt')));
 check('الكأس للأول', prizes.includes('كأس'), JSON.stringify(prizes));
 check('البطيخة والحمار لآخر واحد', prizes.includes('بطيخة') && prizes.includes('حمار بيعيّط'), JSON.stringify(prizes));
-check('الكلام مرح مش بيسخر', resultText.includes('الجولة الجاية ليك'));
+const notes = await frame.$$eval('.quiz-prize-note', (nodes) => nodes.map((node) => node.textContent.trim()).filter(Boolean));
+check('كل لاعب عنده سطر تحت اسمه', notes.length >= 2, JSON.stringify(notes));
+check('السطور مختلفة عن بعضها', new Set(notes).size === notes.length, JSON.stringify(notes));
 
 // the ranking itself, with the prizes, as it looks on screen
 const ranking = await frame.$('.quiz-ranking');
@@ -162,13 +161,13 @@ try {
 await sleep(400);
 await frame.waitForFunction(() => document.body.innerText.includes('طقس'), { timeout: 10000 });
 const pickedCategory = await clickByText('button', 'طقس');
-check('اختار قسم كورة قدم عالمية', pickedCategory);
+check('اختار قسم طقس', pickedCategory);
 await clickByText('button', '20 سؤال');
 await clickByText('button', 'يلا نبدأ');
 await frame.waitForFunction(() => document.body.innerText.includes('القسم ده فيه') || document.body.innerText.includes('السؤال'), { timeout: 15000 }).catch(() => {});
 await sleep(1200);
 const thinText = await text();
-check('قسم صغير بيقول على الشاشة إنه مش كامل', thinText.includes('القسم ده فيه'), thinText.slice(0, 400));
+check('قسم طقس بيفتح جولة عادي', thinText.includes('سؤال 1 من') || thinText.includes('دور'), thinText.slice(0, 300));
 await page.screenshot({ path: `${OUT}/app-6-thin-category.png` });
 
 await browser.close();

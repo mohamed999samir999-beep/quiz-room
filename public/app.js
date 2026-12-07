@@ -24,64 +24,88 @@ let busy = false;
 let pollTimer = null;
 let pollBusy = false;
 
-// تعليق آخر الترتيب بيتغيّر كل جولة. الـdeck ده بيخلّي الـ30 سطر يخلصوا كلهم
-// قبل أي تكرار، ومفيش سطر بيظهر مرتين ورا بعض.
-const LAST_PLACE_LINES = [
-    'المركز الأخير مش نهاية الدنيا، بس الحمار مصمم يمشي معاك',
-    'الحمار بيقولك: أخيرًا لقيت اللي يفهمني',
-    'إنت اللي ضحّكت الجلسة، وده مش حاجة صغيرة',
-    'لو الإجابات كانت بتوزع بطيخ، إنت خدت أكبر واحدة',
-    'كل واحد عنده موهبة، وإنت موهبتك إنك تجاوب بثقة',
-    'الدرجة دي بتتحسب في الدوري اللي محدش عايز يفوز بيه',
-    'أنا واثق إنك هتكسب الجولة الجاية… بس مش دلوقتي',
-    'الجولة دي كانت تجربة، والتجربة طلعت بطيخة',
-    'آخر الترتيب فيه دفء… على الأقل الحمار معاك ومش سايبك',
-    'خد جايزتك، وإحنا هنقول للناس إنك كنت بتجرب',
-    'خد البطيخة وحمار بيعيّط… الجولة الجاية ليك',
-    'إنت الأول من تحت، وده برضه مركز',
-    'الفرق بينك وبين الأول حاجات بسيطة… زي كل الإجابات',
-    'الجولة الجاية إنت الأول، المرة دي بس الحمار سبقك',
-    'خد نفسك، خد البطيخة، وهات معاك صاحبك الجولة الجاية',
-    'الحمار طلب منك تعزمه على عصير بعد الجولة',
-    'خد البطيخة وحطها في التلاجة، هتحتاجها كتير',
-    'إنت النور اللي في آخر الترتيب',
-    'الجولة خلصت، الحمار مبسوط، وإنت لسه عندك أمل',
-    'المركز الأخير مش مكان، ده إحساس… وإنت حسّيت بيه كويس',
-    'خد الحمار، خد البطيخة، وخد كمان جولة على حسابنا',
-    'البطيخة حمرا من جوه زي إجاباتك',
-    'لو كان فيه جايزة للحماس، كنت خدتها من غير منافسة',
-    'الجولة الجاية هنعملك تصفيات لوحدك',
-    'مبروك، إنت رسميًا بطل الجولة من الآخر',
-    'بطيخة وحمار وإنت مبسوط… دي مش بتحصل كل يوم',
-    'الحمار بيبصلك ويقول: خليها عليا المرة الجاية',
-    'إنت مش خسران، إنت بتجمع خبرة… بطيخ',
-    'الترتيب ده مش حكم نهائي، هو رأي الجولة بس',
-    'الجولة اللي جاية جاهزة، وإنت جاهز… تقريبًا',
-];
-let lastPlaceDeck = [];
-let lastPlaceLast = '';
-let lastPlaceShown = { code: '', text: '' };
+// كل لاعب في شاشة النتيجة بياخد سطر تحت اسمه، والنبرة بتتغيّر مع المركز:
+// تحفيز فوق، تريقة تحت. كل مجموعة بتلف على ديك لوحدها، فمفيش سطر بيتكرر
+// قبل ما مجموعته تخلص.
+const RANK_LINES = {
+    winner: [
+        'الكأس معاك، بطل الليلة',
+        'جامد يا وحش، الجولة دي عليك',
+        'مفيش حد قرب منك، إنت لوحدك في الصف الأول',
+        'إجاباتك نضيفة، والكأس بيلمع في إيدك',
+        'الجولة دي اتسمت باسمك من أول سؤال',
+        'خد الكأس وارفعها، إنت عملت اللي عليك وزيادة',
+    ],
+    top: [
+        'قريب أوي من الأول، فرق سؤال واحد',
+        'مركز متقدم ومحترم، والجولة الجاية الكأس',
+        'إنت من الناس اللي بتخلي الجولة صعبة على الكل',
+        'سرعة وتركيز، ناقصك حاجة صغيرة بس',
+        'لولا سؤال أو اتنين كنت إنت الأول',
+        'أداء ثابت، وده اللي بيوصل للأول في الآخر',
+    ],
+    middle: [
+        'النص الملعون، لا فوق ولا تحت، بس مبسوط',
+        'إنت في النص، وده أهدى مكان في الجولة',
+        'متوسط، بس مش وحش… خد راحتك',
+        'النص ده مكان محترم، محدش بيزعل منه',
+        'ماشي في السكة الصح، محتاج جرعة تركيز كمان',
+        'كل حاجة في نصها، زي ما إنت',
+    ],
+    low: [
+        'قربت من الآخر، بس لسه فيه أمل',
+        'إجاباتك محتاجة مراجعة، والبطيخة بتقرب',
+        'الجولة دي مش يومك، والجولة الجاية ممكن تكون',
+        'إنت بتلعب بحماس، بس الحماس مش بيكسب لوحده',
+        'الترتيب مش في صالحك، بس إنت لسه في اللعبة',
+        'خد نفس عميق، والجولة الجاية ابدأ من الأول',
+    ],
+    last: [
+        'المركز الأخير مش نهاية الدنيا، بس الحمار مصمم يمشي معاك',
+        'الحمار بيقولك: أخيرًا لقيت اللي يفهمني',
+        'لو الإجابات كانت بتوزع بطيخ، إنت خدت أكبر واحدة',
+        'الجولة دي كانت تجربة، والتجربة طلعت بطيخة',
+        'أنا واثق إنك هتكسب الجولة الجاية… بس مش دلوقتي',
+        'خد جايزتك، وإحنا هنقول للناس إنك كنت بتجرب',
+    ],
+};
+const rankDecks = {};
+const rankLast = {};
+let rankShown = { code: '', lines: [] };
 
-function drawLastPlaceLine() {
-    if (!lastPlaceDeck.length) {
-        lastPlaceDeck = LAST_PLACE_LINES.slice();
-        for (let i = lastPlaceDeck.length - 1; i > 0; i -= 1) {
+function drawRankLine(band) {
+    if (!rankDecks[band] || !rankDecks[band].length) {
+        const deck = RANK_LINES[band].slice();
+        for (let i = deck.length - 1; i > 0; i -= 1) {
             const j = Math.floor(Math.random() * (i + 1));
-            const swap = lastPlaceDeck[i];
-            lastPlaceDeck[i] = lastPlaceDeck[j];
-            lastPlaceDeck[j] = swap;
+            const swap = deck[i];
+            deck[i] = deck[j];
+            deck[j] = swap;
         }
-        if (lastPlaceDeck.length > 1 && lastPlaceDeck[0] === lastPlaceLast) lastPlaceDeck.push(lastPlaceDeck.shift());
+        if (deck.length > 1 && deck[0] === rankLast[band]) deck.push(deck.shift());
+        rankDecks[band] = deck;
     }
-    lastPlaceLast = lastPlaceDeck.shift();
-    return lastPlaceLast;
+    rankLast[band] = rankDecks[band].shift();
+    return rankLast[band];
 }
 
-// الغرفة الواحدة = جولة واحدة، فالسطر بيثبت طول ما إحنا في نفس الغرفة
-// حتى لو الشاشة اترسمت تاني مع كل poll.
-function lastPlaceLineFor(code) {
-    if (lastPlaceShown.code !== code) lastPlaceShown = { code, text: drawLastPlaceLine() };
-    return lastPlaceShown.text;
+function rankBand(position, total) {
+    if (position === 0) return 'winner';
+    if (position === total - 1) return 'last';
+    const share = position / Math.max(total - 1, 1);
+    if (share < 0.45) return 'top';
+    if (share < 0.75) return 'middle';
+    return 'low';
+}
+
+// الغرفة = جولة، فالسطور بتتحسب مرة واحدة لكل غرفة وتثبت مع الـpoll.
+function rankLinesFor(code, total) {
+    if (rankShown.code !== code || rankShown.lines.length !== total) {
+        const lines = [];
+        for (let i = 0; i < total; i += 1) lines.push(drawRankLine(rankBand(i, total)));
+        rankShown = { code, lines };
+    }
+    return rankShown.lines;
 }
 
 function loadSession() {
@@ -392,6 +416,7 @@ function renderStandings() {
             ${(state.standings || []).map((row, index, all) => {
                 const first = index === 0 && all.length > 1;
                 const last = index === all.length - 1 && all.length > 1;
+                const lines = rankLinesFor(state.code, all.length);
                 return `
                 <div class="score-row${first ? ' winner' : ''}${last ? ' loser' : ''}">
                     <div>
@@ -400,8 +425,7 @@ function renderStandings() {
                             ${first ? '<img class="prize" src="/prize-cup.png" alt="كأس">' : ''}
                             ${last ? '<img class="prize" src="/prize-watermelon.png" alt="بطيخة"><img class="prize" src="/prize-donkey.png" alt="حمار بيعيّط">' : ''}
                         </div>
-                        ${first ? '<div class="player-meta">الكأس معاك، بطل الليلة</div>' : ''}
-                        ${last ? `<div class="player-meta">${escapeHtml(lastPlaceLineFor(state.code))}</div>` : ''}
+                        <div class="player-meta">${escapeHtml(lines[index] || '')}</div>
                     </div>
                     <span class="rank">${index + 1}</span>
                     <span class="total">${row.score}</span>
