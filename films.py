@@ -77,13 +77,14 @@ def rewrite_categories(ts, remove):
 
 def cmd_archive():
     bank = json.loads(ROOM_JSON.read_text(encoding='utf-8'))
-    films = [q for q in bank if q['category'] in FILMS]
+    films = [{'i': i, 'q': q} for i, q in enumerate(bank) if q['category'] in FILMS]
     ARCHIVE_DIR.mkdir(exist_ok=True)
     path = ARCHIVE_DIR / f'films-{date.today().isoformat()}.json'
     path.write_text(json.dumps(films, ensure_ascii=False, indent=1), encoding='utf-8')
+    films_only = [x['q'] for x in films]
     from collections import Counter
     print(f'archived {len(films)} questions to {path}')
-    print(dict(Counter(q['category'] for q in films)))
+    print(dict(Counter(q['category'] for q in films_only)))
 
 
 def cmd_remove(write):
@@ -112,12 +113,16 @@ def cmd_restore(write):
     films = json.loads(src.read_text(encoding='utf-8'))
     bank = json.loads(ROOM_JSON.read_text(encoding='utf-8'))
     have = {q['id'] for q in bank}
-    add = [q for q in films if q['id'] not in have]
+    add = [x['q'] for x in films if x['q']['id'] not in have]
     print(f'restoring {len(add)} questions from {src.name} (bank {len(bank)} -> {len(bank) + len(add)})')
     if not write:
         print('dry run - nothing written (pass --yes)')
         return
-    bank.extend(add)
+    for x in films:
+        q = x['q']
+        if q['id'] in have:
+            continue
+        bank.insert(min(x['i'], len(bank)), q)
     ROOM_JSON.write_text(json.dumps(bank, ensure_ascii=False), encoding='utf-8')
     ts = APP_TS.read_text(encoding='utf-8')
     marker = ts.rindex('];')
