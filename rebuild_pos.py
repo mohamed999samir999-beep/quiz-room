@@ -5,7 +5,7 @@ from that statement, attaches the source, and drops everyone else."""
 import json,hashlib,urllib.parse
 from pathlib import Path
 BANK=Path('/downloads/quiz-room/questions.json')
-DEC=Path('/downloads/quiz-room/tmp/pos_decisions4.json')
+DEC=Path('/downloads/quiz-room/tmp/pos_decisions5.json')
 POSITIONS=['حارس مرمى','مدافع','لاعب وسط','جناح','مهاجم']
 def url(title): return 'https://ar.wikipedia.org/wiki/'+urllib.parse.quote(title.replace(' ','_'))
 def main():
