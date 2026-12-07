@@ -65,7 +65,7 @@ console.log('\n1. إنشاء غرفة وكود جديد');
 const roomA = await create({ name: 'محمد', size: choiceIds.length, ids: choiceIds });
 check('الغرفة اتعملت', roomA.status === 201, JSON.stringify(roomA.body));
 const codeA = roomA.body.code;
-check('الكود 6 حروف من غير 0 و1 وO وI', /^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{6}$/.test(codeA), codeA);
+check('الكود 6 أرقام بس', /^[0-9]{6}$/.test(codeA), codeA);
 const roomB = await create({ name: 'حد تاني', size: 5, ids: choiceIds });
 check('كل غرفة بتاخد كود مختلف', roomB.body.code !== codeA, `${codeA} / ${roomB.body.code}`);
 check('الغرفة بتبدأ في اللوبي', roomA.body.state.status === 'lobby');

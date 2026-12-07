@@ -20,7 +20,9 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(HERE, 'public');
 const QUESTIONS_FILE = path.join(HERE, 'questions.json');
 
-const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+// Codes are digits only: Mohamed asked for numbers with no letters, so the
+// code he reads out on the phone is just six digits. 6 digits = 1,000,000 codes.
+const CODE_ALPHABET = '0123456789';
 const CODE_LENGTH = 6;
 const ROOM_TTL_MS = 2 * 60 * 60 * 1000;
 

@@ -244,7 +244,7 @@ function renderHome() {
     </div>
     <div class="card">
         <span class="label">عندك كود غرفة؟</span>
-        <input id="code" class="code-input" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" maxlength="6" value="${escapeHtml(form.code)}" placeholder="ABC123">
+        <input id="code" class="code-input" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" autocapitalize="off" maxlength="6" value="${escapeHtml(form.code)}" placeholder="123456">
         <div class="btn-row" style="margin-top:12px">
             <button class="primary" id="join-go" ${form.code ? '' : 'disabled'}>دخل الغرفة بالكود</button>
         </div>
@@ -359,7 +359,7 @@ function renderJoin() {
     ${error ? `<div class="err">${escapeHtml(error)}</div>` : ''}
     <div class="card">
         <label class="label" for="code">كود الغرفة</label>
-        <input id="code" class="code-input" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" maxlength="6" value="${escapeHtml(form.code)}" placeholder="ABC123">
+        <input id="code" class="code-input" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" autocapitalize="off" maxlength="6" value="${escapeHtml(form.code)}" placeholder="123456">
     </div>
     <div class="card">
         <label class="label" for="name">اسمك</label>
@@ -940,7 +940,7 @@ function bind() {
     const codeInput = document.getElementById('code');
     if (codeInput) {
         codeInput.addEventListener('input', () => {
-            form.code = codeInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+            form.code = codeInput.value.replace(/[^0-9]/g, '').slice(0, 6);
             codeInput.value = form.code;
             const go = document.getElementById('join-go');
             if (go) go.disabled = !form.code;
@@ -1377,7 +1377,7 @@ async function boot() {
     }
 
     const params = new URLSearchParams(location.search);
-    const code = (params.get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    const code = (params.get('code') || '').replace(/[^0-9]/g, '').slice(0, 6);
     if (code) {
         form.code = code;
         screen = 'join';

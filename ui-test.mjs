@@ -28,7 +28,7 @@ const created = await (await fetch(`${BASE}/api/rooms`, {
     body: JSON.stringify({ name: 'محمد', size: 4, ids: ['ef-ard', 'gk-cairo', 'ef-kitkat', 'af-ahly-caf'] }),
 })).json();
 const code = created.code;
-check('الغرفة اتعملت بكود', /^[A-Z0-9]{6}$/.test(code), code);
+check('الغرفة اتعملت بكود أرقام', /^[0-9]{6}$/.test(code), code);
 
 const browser = await puppeteer.launch({
     executablePath: '/usr/bin/google-chrome',
