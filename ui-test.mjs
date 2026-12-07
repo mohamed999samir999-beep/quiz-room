@@ -196,10 +196,25 @@ await shot(guest, 'room-12-standings-guest');
 
 const standingsText = await host.evaluate(() => document.body.innerText);
 check('الترتيب ظاهر في الآخر', /الترتيب/.test(standingsText));
-const prizes = await host.evaluate(() => [...document.querySelectorAll('.standings img.prize')].map((img) => img.getAttribute('src')));
-check('الكأس للأول', prizes.includes('/prize-cup.png'), JSON.stringify(prizes));
-check('البطيخة والحمار لآخر واحد', prizes.includes('/prize-watermelon.png') && prizes.includes('/prize-donkey.png'), JSON.stringify(prizes));
-check('الكلام مرح مش بيسخر', /الجولة الجاية ليك/.test(standingsText));
+const standings = await host.evaluate(() => {
+    const rows = [...document.querySelectorAll('.standings .score-row')];
+    return {
+        totals: rows.map((r) => Number(r.querySelector('.total')?.textContent || 0)),
+        metas: rows.map((r) => (r.querySelector('.player-meta')?.textContent || '').trim()),
+        prizes: [...document.querySelectorAll('.standings img.prize')].map((img) => img.getAttribute('src')),
+        winners: rows.filter((r) => r.classList.contains('winner')).length,
+        losers: rows.filter((r) => r.classList.contains('loser')).length,
+    };
+});
+const tied = new Set(standings.totals).size === 1 && standings.totals.length > 1;
+if (tied) {
+    check('التعادل مافيهوش كأس ولا بطيخة ولا حمار', standings.prizes.length === 0 && standings.winners === 0 && standings.losers === 0, JSON.stringify(standings));
+    check('التعادل بيتقال في العنوان', /تعادلوا/.test(standingsText));
+} else {
+    check('الكأس للأول', standings.prizes.includes('/prize-cup.png') && standings.winners === 1, JSON.stringify(standings));
+    check('البطيخة والحمار لآخر واحد', standings.prizes.includes('/prize-watermelon.png') && standings.prizes.includes('/prize-donkey.png') && standings.losers === 1, JSON.stringify(standings));
+}
+check('كل لاعب ليه سطر تحت اسمه', standings.metas.length === standings.totals.length && standings.metas.every((m) => m.length > 0), JSON.stringify(standings.metas));
 
 await browser.close();
 server.close();

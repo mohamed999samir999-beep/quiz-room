@@ -148,3 +148,5 @@
 3. اتأكد من الحالة: `curl 'https://quiz-room-wres.onrender.com/api/meta?v=<ts>'` وصفحة `https://files.instinct.com/2bvfk18o8hzb`.
 
 **زرار Run workflow (7 ديسمبر 2026، 05:55):** الزرار في تاب Actions بيفتح dialog، والكليك العادي على زرار التأكيد جواه مش بيشتغل. اللي بيشتغل: click على الزرار الأول (ref من read-page)، وبعدين `tools cloud_browser execute-js` بيدوّر على `button` نصّه "Run workflow" جوه `[role=dialog], details-dialog, dialog` ويعمل `.click()`. بعدها اتأكد من run جديد بحالة `workflow_dispatch` من `api.github.com/repos/mohamed999samir999-beep/quiz-room/actions/runs`.
+
+**كود الغرفة بقى أرقام بس (7 ديسمبر 2026، 07:16):** `CODE_ALPHABET = '0123456789'` في `server.mjs` والطول زي ما هو 6، فالكود 6 أرقام (1,000,000 احتمال بدل 32^6). خانة الكود في `public/app.js` بقت بتشيل أي حرف وبتسيب الأرقام بس، وplaceholder بقى 123456 وinputmode=numeric. اختبارات `test.mjs` و`ui-test.mjs` اتحدّثت؛ و`ui-test.mjs` كان فيه 3 اختبارات قديمة بتدور على كلام شاشة النتائج القديم، فاتظبطت على السلوك الحالي (تعادل = مافيش كأس ولا بطيخة ولا حمار، وغير كده الكأس للأول).
