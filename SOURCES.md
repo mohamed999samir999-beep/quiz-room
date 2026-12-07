@@ -340,3 +340,17 @@ Easy and medium film questions so the section plays at every difficulty. Same ru
 
 - سهل: الأسد الملك، علاء الدين (1992)، شريك
 - متوسط: حرب النجوم (1977)، هاري بوتر وحجر الفيلسوف، أنا وحبيبي (1953)، الوسادة الخالية (1957)، أيامنا الحلوة (1955)، الآنسة حنفي (1954)
+
+## flm3 — 10 questions, اسم الفيلم (Dec 7)
+All from Arabic Wikipedia film articles, read via the REST summary API
+(`https://ar.wikipedia.org/api/rest_v1/page/summary/<title>`, film pages use `(فلم)`):
+- الحرافيش (1986) — حسام الدين مصطفى, cast.
+- حدوتة مصرية (1982) — second of Shahin's autobiographical films.
+- إسكندرية كمان وكمان (1990) — third of the trilogy, cast.
+- النداهة (1975) — Hussein Kamal, cast, Yousef Idris story.
+- الاختيار — Naguib Mahfouz novel, screenplay and direction Youssef Chahine.
+- عمارة يعقوبيان (2006) — Marwan Hamed, Wahid Hamed script, Alaa Al Aswany novel.
+- المصير (1997) — Chahine, Andalusia setting, cast.
+- تايتانيك (1997) — James Cameron.
+- قصر الشوق (1967) and السكرية (1973) — parts 2 and 3 of the Mahfouz trilogy, Hassan El Imam.
+Each question stores `source: ويكيبيديا العربية` plus its `sourceUrl`.
