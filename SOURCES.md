@@ -376,3 +376,12 @@ Arabic Wikipedia film articles read via the REST summary API (fetched Dec 7, 202
 - فورست غامب (1994) — Zemeckis, Tom Hanks, Winston Groom novel.
 ذهب مع الريح was dropped: already in the bank.
 Each question stores `source: ويكيبيديا العربية` plus its `sourceUrl`.
+
+## use5 — 23 questions, معلومات مفيدة: everyday health (Dec 7)
+All read from NHS condition pages (fetched Dec 7, 2026):
+- Back pain — improves in a few weeks, strain as common cause, no long bed rest, ibuprofen vs paracetamol, 999 red flags, walking/swimming/yoga.
+- Constipation — fewer than 3 poos a week, common causes, sorbitol fruits, feet on a low stool, laxatives work within 3 days.
+- Common cold — better in 1 to 2 weeks, cold vs flu onset, salt-water gargle not for children, rest and fluids.
+- Headaches — how long they last, avoid skipping meals and extra sleep, urgent signs.
+- Hay fever — late March to September, lasts weeks or months vs a cold, petroleum jelly around nostrils, avoid cutting grass, shower after being outside.
+Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
