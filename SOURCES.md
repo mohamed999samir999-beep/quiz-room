@@ -316,3 +316,12 @@ Every question now carries a short `source` label (and `sourceUrl` when the page
 | Electrical Safety First, Plugs and fuses | https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/ | 7 questions: 13-amp plug, what a fuse does, same rating replacement, 700-3000W to 13A, 3A appliances, checking unplugged, BS 1363 |
 
 All four pages fetched and read on 7 Dec 2026; all returned HTTP 200.
+
+## معلومات مفيدة — batch use3 (22 questions, 7 Dec 2026)
+
+| Source | URL | Used for |
+| --- | --- | --- |
+| Bank of England, What are interest rates? (updated 5 November 2026) | https://www.bankofengland.co.uk/explainers/what-are-interest-rates | 11 questions: interest as cost of borrowing and reward for saving, Bank Rate, banks passing it through, risk and term, effect on inflation, the 130k/25-year mortgage example, why to watch rates. The current Bank Rate figure was deliberately not used, it changes. |
+| Bank of England, What is money? | https://www.bankofengland.co.uk/explainers/what-is-money | 11 questions: 96% electronic vs 4% cash, why people bank, the three uses of money, commodity vs fiat money, end of the Gold Standard in 1931, cowrie shells, grain banks in ancient Egypt, goldsmith receipts, the advantage of fiat money |
+
+Both pages fetched and read on 7 Dec 2026; both returned HTTP 200.
