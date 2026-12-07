@@ -297,3 +297,11 @@ New section: practical everyday knowledge, not trivia. Every question cites the 
 | NCSC, Top tips for staying secure online | https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online | 7 questions: 5 essential actions, passkeys, 2SV, password manager, automatic updates, backups, account recovery |
 
 All five pages fetched and read on 7 Dec 2026; all returned HTTP 200.
+
+
+## المصدر على شاشة اللاعب (7 ديسمبر 2026)
+
+Every question now carries a short `source` label (and `sourceUrl` when the page is known), derived from the citation already recorded in its `why`. The player sees «المصدر: <label>» under the answer on both the site and the app. The long citation was removed from the `why` text itself so the reveal reads cleanly on a phone; the URL lives in `sourceUrl` and the full citation stays in this file.
+
+- Labelled: 13,459 questions (11,365 ويكي بيانات، 1,768 ويكيبيديا العربية، plus WHO, NHS, NCSC, بنك إنجلترا and per-batch references).
+- Not yet labelled: 1,603 questions whose `why` never recorded a source (نجوم كورة أجانب 431، كرة قدم عالمية 402، دين 236، كرة قدم مصرية 209، جغرافيا 102، والباقي موزع). These are the backfill queue, section by section.
