@@ -405,3 +405,10 @@ All read from NHS condition pages (fetched Dec 7, 2026):
 - Toothache — see a dentist after 2 days, GP cannot treat teeth, A&E for swelling around the eye or neck, salt rinse and soft food while waiting, no aspirin under 16.
 - Sprains and strains — PRICE steps, ice up to 20 minutes every 2 to 3 hours, avoid heat/alcohol/massage for two days, better after two weeks and no running for up to eight weeks, sprain vs strain, call 111 when weight-bearing fails.
 Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
+
+## use7 — 20 questions, معلومات مفيدة: cough, flu, insect bites (Dec 7)
+Read from NHS condition pages (fetched Dec 7, 2026):
+- Cough — clears in 3 to 4 weeks, hot lemon and honey vs cough syrup (not under 1), pelargonium from 12, cough medicines not for under 12, GP after 3 weeks, antibiotics not routine.
+- Flu — rapid onset and sudden high temperature, flu vs cold timing, no aspirin under 16, no paracetamol with flu remedies that contain it, antibiotics do not work on viruses, 999 signs.
+- Insect bites and stings — better in a few days, scrape a stinger sideways rather than tweezers, tick removal with fine-tipped tweezers, ice up to 20 minutes, antihistamines but not antihistamine cream, Lyme from ticks, wash with soap and water, remove jewellery.
+Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
