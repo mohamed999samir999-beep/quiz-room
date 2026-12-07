@@ -325,3 +325,11 @@ All four pages fetched and read on 7 Dec 2026; all returned HTTP 200.
 | Bank of England, What is money? | https://www.bankofengland.co.uk/explainers/what-is-money | 11 questions: 96% electronic vs 4% cash, why people bank, the three uses of money, commodity vs fiat money, end of the Gold Standard in 1931, cowrie shells, grain banks in ancient Egypt, goldsmith receipts, the advantage of fiat money |
 
 Both pages fetched and read on 7 Dec 2026; both returned HTTP 200.
+
+## اسم الفيلم — batch flm1 (24 questions, 7 Dec 2026)
+
+New section: the question describes a film (plot, director, year, cast, what it is based on) and the answer is the film title, pitched hard. Egyptian classics first, then world cinema. Every question cites the Arabic Wikipedia article it was read from, fetched and read on 7 Dec 2026.
+
+Egyptian: باب الحديد 1958، شباب امرأة 1956، بداية ونهاية 1960، إسكندرية ليه 1978، عودة الابن الضال 1976، الكرنك 1975، ثرثرة فوق النيل 1971، الحرام 1965، الزوجة الثانية 1967، الأيدي الناعمة 1963، السقا مات 1977، ميرامار 1969، السمان والخريف، اللص والكلاب 1962، الناصر صلاح الدين 1963، صراع في الوادي 1954، العزيمة 1939، جعلوني مجرماً 1954.
+
+World: المواطن كين 1941، سايكو 1960، ذهب مع الريح 1939، السبعة الرائعون، بن هور 1959، لورنس العرب 1962.

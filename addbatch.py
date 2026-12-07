@@ -25,6 +25,7 @@ CATEGORIES = {
     'معلومات عامة', 'مسلسلات مصرية', 'تاريخ مصر والآثار والفراعنة', 'جغرافيا',
     'حيوانات', 'اختراعات واكتشافات', 'مطربين ونجوم', 'نجوم كورة أجانب', 'دين',
     'معلومات مفيدة',
+    'اسم الفيلم',
 }
 FROZEN = {'طقس', 'أفلام مصرية', 'أفلام عالمية'}
 LEVELS = {'easy', 'medium', 'hard'}
@@ -91,7 +92,7 @@ def main():
             problems.append(f'{where}: identical question already in the bank')
         if topic_key(q) in by_topic:
             problems.append(f'{where}: near-duplicate - same category, answer and topic already asked')
-        for value in [q['q'], *q['options'], q['why']] + list(q.get('accepts', [])):
+        for value in [q['q'], *q['options'], q['why'], q.get('source', ''), q.get('sourceUrl', '')] + list(q.get('accepts', [])):
             if "'" in str(value) or '\\' in str(value):
                 problems.append(f'{where}: apostrophe or backslash in text, the TS file cannot hold it')
                 break
@@ -134,6 +135,10 @@ def main():
             fields.append("        kind: 'typed',")
             fields.append('        accepts: [' + ', '.join(f"'{a}'" for a in q['accepts']) + '],')
         fields.append(f"        why: '{q['why']}',")
+        if q.get('source'):
+            fields.append(f"        source: '{q['source']}',")
+        if q.get('sourceUrl'):
+            fields.append(f"        sourceUrl: '{q['sourceUrl']}',")
         chunks.append('    {\n' + '\n'.join(fields) + '\n    },\n')
     ts = ts[:marker] + ''.join(chunks) + ts[marker:]
     APP_TS.write_text(ts, encoding='utf-8')
