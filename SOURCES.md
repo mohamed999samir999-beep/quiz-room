@@ -354,3 +354,12 @@ All from Arabic Wikipedia film articles, read via the REST summary API
 - تايتانيك (1997) — James Cameron.
 - قصر الشوق (1967) and السكرية (1973) — parts 2 and 3 of the Mahfouz trilogy, Hassan El Imam.
 Each question stores `source: ويكيبيديا العربية` plus its `sourceUrl`.
+
+## use4 — 21 questions, معلومات مفيدة: everyday first aid (Dec 7)
+All read from NHS condition pages (fetched Dec 7, 2026):
+- Heat exhaustion and heatstroke — cooling within 30 minutes, heatstroke signs, stay with them, symptoms, sports drink / oral rehydration.
+- Food poisoning — usually better within a week, no fruit juice or fizzy drinks, no anti-diarrhoea medicine under 12, no aspirin under 16, symptom timing.
+- Sunburn — better within 7 days, cool shower or damp towel, avoid alcohol, cover from direct sunlight.
+- Falls — check for injury before getting up, phone or personal alarm, shout or bang, change position every 30 minutes.
+- Carbon monoxide poisoning — colourless and odourless, appliances that can produce it, symptoms worse in the room and better outside.
+Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
