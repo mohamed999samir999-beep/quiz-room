@@ -101,3 +101,14 @@
 ## 5ب. قسم فاضي في القائمة
 
 «أفلام عالمية» كان بيظهر في قائمة اختيار المواضيع وهو فاضي. القائمة بقت بتتبني من الأقسام اللي عندها أسئلة فعلاً (`activeCategories` في `App.tsx`، في النسختين)، فمفيش قسم فاضي بيتعرض.
+
+
+## 7. النشر: المزامنة من Hugging Face لـGitHub
+
+Render بيبني من GitHub، بس مسار الدفع الشغال هو مرآة Hugging Face (`datasets/mohamed999samir/quiz-room`). عشان كده فيه workflow في `.github/workflows/sync-from-hf.yml`:
+
+- بيشتغل كل 30 دقيقة (و يدوي من تبويب Actions).
+- بيستنسخ مرآة HF، وينسخ ملفاتها على الشجرة (`rsync -a --delete` مع استثناء `.git` و`.github`)، ولو فيه فرق بيعمل commit «sync from hf» ويدفع بـ`GITHUB_TOKEN` بتاع الريبو.
+- يعني أي وكيل جديد محتاج يدفع على HF بس (`deploy.sh` بيعمل ده)، وGitHub وRender بيلحقوا في نص ساعة من غير أي بيانات دخول.
+
+لو الـworkflow واقف: شوف تبويب Actions، واتأكد إن Actions مفعّلة على الريبو وإن `permissions: contents: write` موجودة.
