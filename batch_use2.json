@@ -1,0 +1,562 @@
+[
+ {
+  "id": "use2-1-burn-deaths",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "كام واحد مات في العالم سنة 2023 بسبب النار والحرارة والمواد السخنة؟",
+  "options": [
+   "حوالي 163 ألف",
+   "حوالي 15 ألف",
+   "حوالي مليون",
+   "حوالي 500"
+  ],
+  "answer": 0,
+  "why": "تقديرات منظمة الصحة العالمية: حوالي 163 ألف وفاة سنة 2023 بسبب التعرض للنار والحرارة والمواد السخنة.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-2-burn-regions",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "أكبر نسبة من وفيات الحروق بتحصل في أنهي منطقتين؟",
+  "options": [
+   "أفريقيا وجنوب شرق آسيا",
+   "أوروبا وأمريكا الشمالية",
+   "أستراليا واليابان",
+   "أمريكا الجنوبية والخليج"
+  ],
+  "answer": 0,
+  "why": "منطقتا أفريقيا وجنوب شرق آسيا كان فيهما حوالي 52 ألف و56 ألف وفاة، أي حوالي 66 في المية من الإجمالي العالمي.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-3-burn-kids",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الأطفال تحت 15 سنة بيمثلوا كام في المية من وفيات الحروق؟",
+  "options": [
+   "22 في المية",
+   "2 في المية",
+   "50 في المية",
+   "70 في المية"
+  ],
+  "answer": 0,
+  "why": "تقديرات 2023: حوالي 35.6 ألف وفاة بين الأطفال أقل من 15 سنة، أي 22 في المية من الإجمالي العالمي.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-4-burn-cool",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "الحروق الحرارية البسيطة تتحط تحت مياه جارية فاترة لمدة قد إيه؟",
+  "options": [
+   "حوالي 20 دقيقة",
+   "دقيقة واحدة",
+   "ساعتين",
+   "ثانيتين"
+  ],
+  "answer": 0,
+  "why": "التبريد بمياه جارية فاترة فوراً لمدة حوالي 20 دقيقة هو الشائع للحروق الصغيرة اللي ينفع تتعمل بأمان، مع تدفئة باقي الجسم.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-5-burn-ice",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "إيه الحاجات اللي ممنوع تتحط على الحرق؟",
+  "options": [
+   "تلج وزيوت ومعجون أسنان",
+   "مياه جارية فاترة",
+   "شاش نظيف",
+   "كمادات باردة"
+  ],
+  "answer": 0,
+  "why": "ممنوع تحط تلج أو زيوت أو زبدة أو معجون أسنان أو أي مواد من البيت على الحرق.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-6-burn-blisters",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "لو الحرق عمل فقاعات، تعمل إيه؟",
+  "options": [
+   "متفتكش الفقاعات ومتشيلش الهدوم الملزوقة",
+   "تفتح الفقاعات بمية نار",
+   "تحط زيت",
+   "تدعك الحرق"
+  ],
+  "answer": 0,
+  "why": "ممنوع تفقأ الفقاعات أو تشد الهدوم أو أي حاجة ملزوقة في الجرح.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-7-burn-rings",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "ليه لازم تشيل الخواتم والساعة بدري بعد الحرق؟",
+  "options": [
+   "عشان التورم بعدين يمنع خلعها",
+   "عشان لونها يتغير",
+   "عشان تنضف إيدك",
+   "عشان الحرق يبرد"
+  ],
+  "answer": 0,
+  "why": "النصيحة تشيل الخواتم والساعات والحاجات الضيقة بدري، وتشيل الهدوم اللي مش ملزوقة في الجرح.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-8-burn-cover",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الحرق بعد التبريد يتغطى بإيه؟",
+  "options": [
+   "شاش نظيف مش لازق",
+   "قطن مباشرة على الجرح",
+   "بلاستر عادي",
+   "ورق مطبخ مبلول"
+  ],
+  "answer": 0,
+  "why": "غطي الحرق بشاش أو قماش نظيف غير لازق، واطلب رعاية طبية عاجلة للحروق العميقة أو الكبيرة أو الكهربائية أو الكيميائية.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-9-burn-urgent",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "أنهي حروق لازم تروح بيها للطبيب فوراً؟",
+  "options": [
+   "الوجه والإيدين والقدمين والأعضاء التناسلية",
+   "حرق صغير في الساعد",
+   "احمرار بسيط",
+   "حرق في الكوع"
+  ],
+  "answer": 0,
+  "why": "الحروق العميقة أو الكبيرة أو الكهربائية أو الكيميائية، وحروق الوجه والإيدين والقدمين والأعضاء التناسلية، أو احتمال إصابة استنشاق، كلها بتحتاج رعاية عاجلة.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-10-burn-chemical",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "في الحروق الكيميائية تعمل إيه؟",
+  "options": [
+   "تشيل الهدوم الملوثة وتغسل بمياه كتير",
+   "تحط زيت",
+   "تحط تلج",
+   "تغطيها ببلاستر"
+  ],
+  "answer": 0,
+  "why": "في الحرق الكيميائي تتجنب لمس المادة، وتشيل الهدوم الملوثة بأمان، وتشيل المواد الجافة بالفرشاة لو مناسب، وتغسل بمياه كتير.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns"
+ },
+ {
+  "id": "use2-11-pa-150",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "الحد الأدنى الموصى بيه للنشاط البدني للكبار أسبوعياً؟",
+  "options": [
+   "150 دقيقة نشاط متوسط الشدة",
+   "10 دقايق",
+   "ساعة واحدة",
+   "600 دقيقة"
+  ],
+  "answer": 0,
+  "why": "توصيات منظمة الصحة العالمية: 150 دقيقة على الأقل من النشاط البدني متوسط الشدة في الأسبوع للبالغين.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-12-pa-31",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "كام في المية من كبار العالم مش بيمارسوا نشاط بدني كافي؟",
+  "options": [
+   "حوالي 31 في المية",
+   "حوالي 5 في المية",
+   "حوالي 80 في المية",
+   "حوالي 50 في المية"
+  ],
+  "answer": 0,
+  "why": "حوالي 31 في المية من البالغين، أي 1.8 مليار شخص، مش بيوصلوا للتوصية الأسبوعية، والرقم زاد 5 نقاط بين 2010 و2022.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-13-pa-adolescents",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "كام في المية من المراهقين (11 إلى 17 سنة) بيمارسوا نشاط أقل من 7 أيام في الأسبوع؟",
+  "options": [
+   "86 في المية",
+   "30 في المية",
+   "50 في المية",
+   "10 في المية"
+  ],
+  "answer": 0,
+  "why": "86 في المية من المراهقين من 11 لـ17 سنة عندهم أقل من 7 أيام نشاط في الأسبوع، وواحد من كل أربعة ماعندوش أي يوم نشاط.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-14-pa-risk",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "الشخص اللي مش بيتحرك كفاية بيزيد خطر الوفاة بنسبة قد إيه؟",
+  "options": [
+   "20 إلى 30 في المية",
+   "2 في المية",
+   "100 في المية",
+   "5 في المية"
+  ],
+  "answer": 0,
+  "why": "الأشخاص غير النشيطين كفاية عندهم خطر وفاة أعلى بنسبة 20 إلى 30 في المية مقارنة بالنشيطين.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-15-pa-cost",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "تكلفة الخمول البدني على أنظمة الصحة العالمية المتوقعة بين 2020 و2030؟",
+  "options": [
+   "حوالي 300 مليار دولار",
+   "حوالي 3 مليار",
+   "حوالي 50 مليار",
+   "حوالي تريليون"
+  ],
+  "answer": 0,
+  "why": "التقدير: قرابة 300 مليار دولار بين 2020 و2030، أي حوالي 27 مليار دولار كل سنة.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-16-pa-target",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الهدف العالمي لتقليل الخمول البدني بحلول 2030؟",
+  "options": [
+   "تقليل 15 في المية عن مستوى 2010",
+   "زيادة الخمول 10 في المية",
+   "تقليل 90 في المية",
+   "مفيش هدف"
+  ],
+  "answer": 0,
+  "why": "الهدف العالمي هو تقليل نسبي 15 في المية في الخمول البدني بين البالغين والمراهقين بحلول 2030 مقارنة بـ2010.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-17-pa-women",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "مين أقل نشاطاً: الستات ولا الرجالة؟",
+  "options": [
+   "الستات أقل نشاطاً بخمس نقاط في المتوسط",
+   "الرجالة أقل نشاطاً",
+   "مفيش فرق",
+   "الستات أكتر نشاطاً بضعف"
+  ],
+  "answer": 0,
+  "why": "الستات أقل نشاطاً من الرجالة بخمس نقاط مئوية في المتوسط، والفرق ده ثابت من 2000.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-18-pa-older",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "بعد سن كام بيزيد الخمول البدني عند الرجالة والستات؟",
+  "options": [
+   "بعد 60 سنة",
+   "بعد 30 سنة",
+   "بعد 45 سنة",
+   "بعد 75 سنة"
+  ],
+  "answer": 0,
+  "why": "بعد سن 60 بيزيد مستوى الخمول البدني عند الرجال والنساء.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-19-pa-any",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "حسب منظمة الصحة العالمية، أي كمية من النشاط البدني أحسن من مفيش؟",
+  "options": [
+   "أي كمية أحسن من ولا حاجة",
+   "لازم ساعة كاملة",
+   "لازم جيم",
+   "مفيش فايدة تحت 150 دقيقة"
+  ],
+  "answer": 0,
+  "why": "الدليل بيقول أي كمية من النشاط البدني أحسن من مفيش، وكل نشاط بيتحسب، وكل الأعمار لازم تقلل وقت الجلوس.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-20-pa-pregnancy",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "النشاط البدني أثناء الحمل آمن على وزن المولود؟",
+  "options": [
+   "آمن ومفيش تأثير ضار على وزن المولود",
+   "بيقلل وزن المولود",
+   "بيزود خطر الإجهاض",
+   "ممنوع تماماً"
+  ],
+  "answer": 0,
+  "why": "النشاط البدني مالهوش تأثير ضار على وزن المولود ولا بيزود خطر الإجهاض، وبيقلل خطر تسمم الحمل وسكري الحمل والاكتئاب بعد الولادة.",
+  "source": "منظمة الصحة العالمية",
+  "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+ },
+ {
+  "id": "use2-21-el-overload",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "تحميل فيشة واحدة بأجهزة كتير بيعمل إيه؟",
+  "options": [
+   "خطر حريق",
+   "صوت أعلى",
+   "توفير كهرباء",
+   "تبريد أحسن"
+  ],
+  "answer": 0,
+  "why": "تحميل المقابس الزيادة بيعمل خطر حريق، ولازم تتأكد من تصنيف التيار للوصلة قبل توصيل الأجهزة.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-22-el-13a",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "معظم وصلات الكهرباء (الإكستنشن) متصنفة على كام أمبير؟",
+  "options": [
+   "13 أمبير",
+   "3 أمبير",
+   "30 أمبير",
+   "5 أمبير"
+  ],
+  "answer": 0,
+  "why": "معظم الوصلات متصنفة 13 أمبير، لكن الأقدم منها وبكرات الكابل ممكن تكون 10 أمبير أو أقل، والتصنيف مكتوب عليها.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-23-el-chain",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "ليه ممنوع توصل وصلة في وصلة تانية؟",
+  "options": [
+   "عشان الفيشة في الحيطة تسخن",
+   "عشان السلك يطول",
+   "عشان التيار يقل",
+   "عشان الصوت يعلى"
+  ],
+  "answer": 0,
+  "why": "توصيل وصلة بوصلة تانية ممكن يخلي الفيشة في الحيطة تسخن.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-24-el-reel",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "بكرة الكابل لما تكون ملفوفة، تصنيفها الحالي بيكون قد إيه؟",
+  "options": [
+   "منخفض زي 3 أو 4 أمبير",
+   "زي 13 أمبير",
+   "أعلى من 20 أمبير",
+   "مفيش تصنيف"
+  ],
+  "answer": 0,
+  "why": "لازم تتفتح بالكامل لو عايز التصنيف الكامل، لأن التصنيف لما تكون ملفوفة بينزل لحوالي 3 أو 4 أمبير، ولازم يكون فيها قاطع حراري.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-25-el-warn",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "أنهي علامة إن الفيشة أو المقبس فيه مشكلة؟",
+  "options": [
+   "علامات حرق أو صوت طقطقة أو سخونة",
+   "لمعة زيادة",
+   "لون أبيض",
+   "ريحة صابون"
+  ],
+  "answer": 0,
+  "why": "متتجاهلش علامات الحرق أو صوت الأركة (طنين أو طقطقة) أو الفيوزات اللي بتضرب أو القواطع اللي بتفصل أو السخونة عند اللمس: افصل الكهربا واتصل بالفني.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-26-el-rcd",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "جهاز الـ RCD في لوحة الكهربا بيحميك من إيه؟",
+  "options": [
+   "الصعق الكهربائي لو فيه جهاز بايظ",
+   "ارتفاع فاتورة الكهربا",
+   "الصدأ",
+   "الحرارة"
+  ],
+  "answer": 0,
+  "why": "الـ RCD بيحميك من الصعق لو جهاز فيه عيب، ولو مفيش حماية RCD تستخدم فيشة RCD على المقبس.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-27-el-alarm",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "كام كاشف دخان أو حرارة لازم يكون في البيت؟",
+  "options": [
+   "واحد على الأقل في كل دور",
+   "واحد في البيت كله",
+   "مفيش داعي",
+   "عشرة"
+  ],
+  "answer": 0,
+  "why": "لازم كاشف دخان أو حرارة واحد على الأقل في كل دور، وبعدد يكفي كل الأماكن اللي ممكن تبدأ فيها حريقة.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-28-el-test",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "كاشف الدخان يتجرب ويتغير كل قد إيه؟",
+  "options": [
+   "يتجرب كل شهر ويتغير كل 10 سنين",
+   "يتجرب كل 10 سنين",
+   "ميتجربش",
+   "يتغير كل سنة"
+  ],
+  "answer": 0,
+  "why": "جرّب الكاشفات مرة كل شهر على الأقل، وغيّرها كل عشر سنين أو حسب تعليمات الشركة.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/"
+ },
+ {
+  "id": "use2-29-el-plug",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "أشهر فيشة في بريطانيا (والأجهزة الحديثة) هي إيه؟",
+  "options": [
+   "فيشة مربعة 13 أمبير",
+   "فيشة دائرية 5 أمبير",
+   "فيشة أمريكية",
+   "فيشة أوروبية"
+  ],
+  "answer": 0,
+  "why": "أشهر فيشة في بريطانيا هي المربعة 13 أمبير، المستخدمة في الأجهزة الحديثة زي السيشوار والميكروويف والمكانسة.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ },
+ {
+  "id": "use2-30-el-fuse",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الفيوز اللي في الفيشة بيعمل إيه؟",
+  "options": [
+   "بيفصل الكهربا لو التيار زاد",
+   "بيزود الكهربا",
+   "بيبرد السلك",
+   "بيشحن الموبايل"
+  ],
+  "answer": 0,
+  "why": "الفيوز أداة حماية: بيضرب لو الجهاز أو الوصلة سحبت تيار أكبر من اللازم، فيقطع الكهربا ويمنع سخونة السلك والحريقة.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ },
+ {
+  "id": "use2-31-el-fuse-replace",
+  "category": "معلومات مفيدة",
+  "difficulty": "easy",
+  "q": "لو الفيوز ضرب، تحط مكانه إيه؟",
+  "options": [
+   "فيوز بنفس التصنيف",
+   "سلك نحاس",
+   "فيوز أعلى",
+   "قصدير"
+  ],
+  "answer": 0,
+  "why": "لو غيرت الفيوز، غيّره بواحد بنفس التصنيف بس، لأن التصنيف مرتبط بقدرة الجهاز.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ },
+ {
+  "id": "use2-32-el-fuse-13",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "جهاز من 700 لـ3000 وات بيتحطلّه فيوز كام أمبير؟",
+  "options": [
+   "13 أمبير",
+   "3 أمبير",
+   "5 أمبير",
+   "30 أمبير"
+  ],
+  "answer": 0,
+  "why": "كقاعدة عامة: الأجهزة من 700 لـ3000 وات (أقصى قدرة للمقبس) بيتحطلها فيوز 13 أمبير (بني اللون).",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ },
+ {
+  "id": "use2-33-el-fuse-3",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "أمثلة الأجهزة اللي بيتحطلها فيوز 3 أمبير؟",
+  "options": [
+   "تليفزيون وكمبيوتر وأباجورة",
+   "غسالة وميكروويف",
+   "كاتيل ومكواة",
+   "فرن"
+  ],
+  "answer": 0,
+  "why": "فيوز 3 أمبير: أباجورة وتليفزيون وكمبيوتر، بينما 13 أمبير للغسالة والميكروويف والكاتيل والمكواة والمكانسة.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ },
+ {
+  "id": "use2-34-el-check",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "إمتى تفحص السلك والفيشة؟",
+  "options": [
+   "والفيشة مش في الكهربا",
+   "والجهاز شغال",
+   "بعد ما تحط إيدك",
+   "وقت التنضيف بس"
+  ],
+  "answer": 0,
+  "why": "افحص بس لما الفيشة تكون مخلوعة من المقبس: اتأكد إن السلك مربوط كويس، وشوف القطع والكسر والتقشر أو أي وصلات بشريط لاصق.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ },
+ {
+  "id": "use2-35-el-bs",
+  "category": "معلومات مفيدة",
+  "difficulty": "hard",
+  "q": "الفيشة البريطانية المطابقة بتتكتب عليها علامة إيه؟",
+  "options": [
+   "BS 1363",
+   "ISO 9001",
+   "CE فقط",
+   "UL"
+  ],
+  "answer": 0,
+  "why": "الفيشة المطابقة للمواصفة البريطانية بيبقى مكتوب عليها BS 1363 على الضهر.",
+  "source": "Electrical Safety First",
+  "sourceUrl": "https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/"
+ }
+]

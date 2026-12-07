@@ -28,6 +28,10 @@ def obj(q):
         lines.append("        kind: 'typed',")
     if q.get('accepts'):
         lines.append("        accepts: [" + ', '.join(lit(a) for a in q['accepts']) + "],")
+    if q.get('source'):
+        lines.append(f"        source: {lit(q['source'])},")
+    if q.get('sourceUrl'):
+        lines.append(f"        sourceUrl: {lit(q['sourceUrl'])},")
     lines.append('    },')
     return '\n'.join(lines)
 

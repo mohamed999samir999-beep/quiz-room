@@ -305,3 +305,14 @@ Every question now carries a short `source` label (and `sourceUrl` when the page
 
 - Labelled: 13,459 questions (11,365 ويكي بيانات، 1,768 ويكيبيديا العربية، plus WHO, NHS, NCSC, بنك إنجلترا and per-batch references).
 - Not yet labelled: 1,603 questions whose `why` never recorded a source (نجوم كورة أجانب 431، كرة قدم عالمية 402، دين 236، كرة قدم مصرية 209، جغرافيا 102، والباقي موزع). These are the backfill queue, section by section.
+
+## معلومات مفيدة — batch use2 (35 questions, 7 Dec 2026)
+
+| Source | URL | Used for |
+| --- | --- | --- |
+| WHO, Burns fact sheet (21 October 2026) | https://www.who.int/news-room/fact-sheets/detail/burns | 10 questions: 163k deaths in 2023, regional split, 22% under-15, 20-minute cooling, what not to put on a burn, blisters, rings, dressing, urgent referral, chemical burns |
+| WHO, Physical activity fact sheet | https://www.who.int/news-room/fact-sheets/detail/physical-activity | 10 questions: 150 minutes, 31% inactive, 86% of adolescents, 20-30% death risk, US$300bn cost, 15% target, women, over-60, any activity counts, pregnancy |
+| Electrical Safety First, Overloading sockets | https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/overloading-sockets/ | 8 questions: fire risk, 13A rating, extension into extension, cable reels, warning signs, RCD, alarms per floor, monthly test and 10-year replacement |
+| Electrical Safety First, Plugs and fuses | https://www.electricalsafetyfirst.org.uk/guidance/safety-around-the-home/plugs-and-fuses/ | 7 questions: 13-amp plug, what a fuse does, same rating replacement, 700-3000W to 13A, 3A appliances, checking unplugged, BS 1363 |
+
+All four pages fetched and read on 7 Dec 2026; all returned HTTP 200.
