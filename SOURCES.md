@@ -679,3 +679,28 @@ All 29 from the Arabic Wikipedia intros of the pages below, each number read in 
 - برنامج أبولو — https://ar.wikipedia.org/wiki/برنامج_أبولو (3: began 1961, six landings 1969–1972, Apollo 11 landed 20 July 1969)
 - تحلية مياه — https://ar.wikipedia.org/wiki/تحلية_مياه (1: California building 17 industrial desalination plants)
 - ماء الشرب — https://ar.wikipedia.org/wiki/ماء_الشرب (1: 27% of people in the least developed countries without safe water in 2000)
+
+## Batch use18 — معلومات مفيدة (34 questions, 8 Dec 2026)
+
+All 34 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use18`.
+
+- بارود — https://ar.wikipedia.org/wiki/بارود (3: 75% saltpetre, 15% charcoal, 10% sulphur)
+- بوصلة — https://ar.wikipedia.org/wiki/بوصلة (2: east is 90°, south is 180°)
+- تلفاز — https://ar.wikipedia.org/wiki/تلفاز (1: colour added after 1953)
+- ديناميت — https://ar.wikipedia.org/wiki/ديناميت (1: Nobel patented it in 1867)
+- ساعة مائية — https://ar.wikipedia.org/wiki/ساعة_مائية (1: in China from 4000 BCE per some authors)
+- طائرة نفاثة — https://ar.wikipedia.org/wiki/طائرة_نفاثة (2: 10,000–15,000 m, Whittle and von Ohain in the 1930s)
+- آلة الطباعة — https://ar.wikipedia.org/wiki/آلة_الطباعة (2: over 20 million volumes by 1500, 150–200 million copies in the 16th century)
+- محرك بخاري — https://ar.wikipedia.org/wiki/محرك_بخاري (2: 86% of world electricity from steam turbines, 1 kW = 0.746 HP)
+- نواس — https://ar.wikipedia.org/wiki/نواس (2: Foucault discovered it, a seconds pendulum has a one-second period)
+- الألعاب الأولمبية — https://ar.wikipedia.org/wiki/الألعاب_الأولمبية (4: 200+ countries, IOC founded 1894, Athens 1896, now every two years in even years)
+- جمباز — https://ar.wikipedia.org/wiki/جمباز (1: six apparatus for men)
+- جودو — https://ar.wikipedia.org/wiki/جودو (2: Kano 1882, golden score at the 2004 Olympics)
+- سباحة — https://ar.wikipedia.org/wiki/سباحة (1: first indoor pool 1828)
+- شطرنج — https://ar.wikipedia.org/wiki/شطرنج (2: 64 squares, 16 pieces each)
+- كرة السلة — https://ar.wikipedia.org/wiki/كرة_السلة (1: hoop at 3 metres)
+- ماراثون — https://ar.wikipedia.org/wiki/ماراثون (2: 42.195 km, women's race added in 1984)
+- ملاكمة — https://ar.wikipedia.org/wiki/ملاكمة (1: rounds of 1 to 3 minutes)
+- ألعاب قوى — https://ar.wikipedia.org/wiki/ألعاب_قوى (1: world championships every two years since 1991)
+- الكرة الطائرة — https://ar.wikipedia.org/wiki/الكرة_الطائرة (1: Canada 1900)
+- كرة الطاولة — https://ar.wikipedia.org/wiki/كرة_الطاولة (2: 11 points, federation founded 1926 with 226 members)
