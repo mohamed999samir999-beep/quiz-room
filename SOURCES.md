@@ -640,3 +640,25 @@ All 47 from the Arabic Wikipedia intros of the pages below, each number read in 
 - رافعة — https://ar.wikipedia.org/wiki/رافعة (1: levers described by Archimedes in 260 BCE)
 - بطاقة ائتمان — https://ar.wikipedia.org/wiki/بطاقة_ائتمان (1: US companies issuing them in 1920)
 - نقل بالسكك الحديدية — https://ar.wikipedia.org/wiki/نقل_بالسكك_الحديدية (1: speeds above 300 km/h)
+
+## Batch use16 — معلومات مفيدة (36 questions, 8 Dec 2026)
+
+All 36 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use16`.
+
+- أمبير — https://ar.wikipedia.org/wiki/أمبير (1: named after André-Marie Ampère)
+- ثلج — https://ar.wikipedia.org/wiki/ثلج (1: forms with a cold current at 12.5 below zero)
+- طاقة نووية — https://ar.wikipedia.org/wiki/طاقة_نووية (2: 13–14% of world electricity in 2009, more than 150 nuclear submarines)
+- عاصفة رعدية — https://ar.wikipedia.org/wiki/عاصفة_رعدية (1: cumulonimbus can top 20 km)
+- كيلوواط ساعة — https://ar.wikipedia.org/wiki/كيلوواط_ساعة (2: average household 4000 kWh a year, one watt-hour is 3600 joules)
+- واط — https://ar.wikipedia.org/wiki/واط (2: James Watt 1736–1819, one watt is one joule a second)
+- خلية شمسية — https://ar.wikipedia.org/wiki/خلية_شمسية (2: Spain's 23 MW plant, Australia's planned 154 MW)
+- طاقة كهرمائية — https://ar.wikipedia.org/wiki/طاقة_كهرمائية (5: 16.6% of world electricity in 2015, 70% of renewable electricity, produced in 150 countries, China 920 TWh in 2013, 3–5 US cents a kWh for plants over 10 MW)
+- تربة — https://ar.wikipedia.org/wiki/تربة (1: density 1–2 g/cm³)
+- جمل — https://ar.wikipedia.org/wiki/جمل (4: Arabian camel 94% and Bactrian 6% of the world herd, fewer than 1000 wild Bactrian, ancestors crossed Beringia about 6 million years ago)
+- سمك — https://ar.wikipedia.org/wiki/سمك (2: 34,300 described species, 99% ray-finned)
+- صوف — https://ar.wikipedia.org/wiki/صوف (2: a fibre grows 2 mm a day, a Merino gives about 8850 km of wool a year)
+- ماعز — https://ar.wikipedia.org/wiki/ماعز (2: domesticated in Iran about 10,000 years ago, over 1.1 billion in 2022 with 150 million in India)
+- نبات — https://ar.wikipedia.org/wiki/نبات (2: 8.7 million species estimated in 2011, 287,655 described by 2004)
+- نخلة التمر — https://ar.wikipedia.org/wiki/نخلة_التمر (3: up to 30 m tall, lives over 100 years, fruit 3–7 cm)
+- دجاج — https://ar.wikipedia.org/wiki/دجاج (3: domesticated about 8000 years ago, over 26.5 billion birds in 2023, a laying hen over 300 eggs a year)
+- فرس — https://ar.wikipedia.org/wiki/فرس (1: 32 pairs of chromosomes)
