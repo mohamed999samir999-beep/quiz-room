@@ -525,3 +525,23 @@ read in the sentence shown under the answer. Prefix `use10`.
 - غرق — https://ar.wikipedia.org/wiki/غرق (2: third leading cause of injury death / 7%, 388,000 deaths in 2004)
 - لقاح — https://ar.wikipedia.org/wiki/لقاح (3: 25 diseases per WHO, Jenner 1798, Pasteur widened the term in 1881)
 - مضاد حيوي — https://ar.wikipedia.org/wiki/مضاد_حيوي (2: Waksman coined the term in 1942, 1.27M deaths from resistance in 2019)
+
+## Batch use11 — معلومات مفيدة (36 questions, 8 Dec 2026)
+
+All 36 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use11`.
+
+- كزاز — https://ar.wikipedia.org/wiki/كزاز (3: 35–70% of cases die, vaccine about 100% protective, booster within 24 hours of a wound)
+- التهاب الكبد ب — https://ar.wikipedia.org/wiki/التهاب_الكبد_ب (3: 30–180 day onset, 90% risk for newborns, 15–25% of complications fatal)
+- تبرع بالدم — https://ar.wikipedia.org/wiki/تبرع_بالدم (3: 5–10 minutes per donation, 400–450 ml, every 56 days)
+- حصاة كلوية — https://ar.wikipedia.org/wiki/حصاة_كلوية (3: stones over 5 mm block the ureter, 1–15% of people, 22.1M cases in 2015)
+- حصبة — https://ar.wikipedia.org/wiki/حصبة (2: vaccine 1963, al-Razi distinguished it in Baghdad in 900 CE)
+- حمى التيفوئيد — https://ar.wikipedia.org/wiki/حمى_التيفوئيد (4: 6–30 day onset, vaccine 40–90% in the first two years, 12.5M cases in 2015, 149k deaths vs 181k in 1990)
+- ربو — https://ar.wikipedia.org/wiki/ربو (2: 358M patients in 2015 vs 183M in 1990, 397,100 deaths in 2015)
+- سل — https://ar.wikipedia.org/wiki/سل (2: 10.6M cases in 2021 per WHO, 1.6M deaths including 187k with HIV)
+- قرحة هضمية — https://ar.wikipedia.org/wiki/قرحة_هضمية (2: 80% carry H. pylori, 4% of stomach ulcers are malignant)
+- كوليرا — https://ar.wikipedia.org/wiki/كوليرا (3: shock within 4–12 hours, 5% fatality in Africa vs under 1% elsewhere, immunity at least 3 years)
+- داء الخلايا المنجلية — https://ar.wikipedia.org/wiki/داء_الخلايا_المنجلية (3: life expectancy 58–66 years with good care, gene on chromosome 11, 7.7M patients in 2021)
+- شلل الأطفال — https://ar.wikipedia.org/wiki/شلل_الأطفال (2: 0.5% develop flaccid paralysis, Underwood 1789)
+- قصور كلوي — https://ar.wikipedia.org/wiki/قصور_كلوي (2: failure below 15% kidney function, acute 3 per 1000 a year in the US)
+- إغماء — https://ar.wikipedia.org/wiki/إغماء (1: about 4% of emergency-department cases died within 30 days)
+- فئات الدم — https://ar.wikipedia.org/wiki/فئات_الدم (1: O negative in China about 1 in 300–400)
