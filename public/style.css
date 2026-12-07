@@ -551,3 +551,11 @@ input[type="range"]::-moz-range-thumb {
 .back-btn:active {
     background: var(--teal-soft);
 }
+
+.standings-winner {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0 0 14px;
+}
