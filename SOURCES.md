@@ -589,3 +589,24 @@ All 44 from the Arabic Wikipedia intros of the pages below, each number read in 
 - محرك احتراق داخلي — https://ar.wikipedia.org/wiki/محرك_احتراق_داخلي (2: Lenoir 1859, Otto 1876)
 - قمر اصطناعي — https://ar.wikipedia.org/wiki/قمر_اصطناعي (5: Sputnik 4 October 1957, about 8900 launched from 40+ countries, about 1900 of 5000 still working in 2018, 29% in geostationary orbit at 36,000 km, US 1897 / China 412 / Russia 176)
 - هاتف محمول — https://ar.wikipedia.org/wiki/هاتف_محمول (1: 900 and 1800 MHz)
+
+## Batch use14 — معلومات مفيدة (35 questions, 8 Dec 2026)
+
+All 35 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use14`.
+
+- بيض (طعام) — https://ar.wikipedia.org/wiki/بيض_(طعام) (2: 62.1M tonnes in 2009 from 6.4 billion laying hens)
+- تمر — https://ar.wikipedia.org/wiki/تمر (1: 20–60 mm long)
+- ثوم — https://ar.wikipedia.org/wiki/ثوم (1: used more than 7000 years)
+- حليب — https://ar.wikipedia.org/wiki/حليب (3: 730M tonnes in 2011 from 260M dairy cows, 750–900 million people live on dairy farms)
+- خبز — https://ar.wikipedia.org/wiki/خبز (1: 279 kcal per 100 g)
+- زنجبيل — https://ar.wikipedia.org/wiki/زنجبيل (1: used in China over 2000 years for digestion)
+- زيت الزيتون — https://ar.wikipedia.org/wiki/زيت_الزيتون (3: 85% heart-friendly fats, oleic acid up to 83%, extra virgin free acidity at most 0.8%)
+- شاي — https://ar.wikipedia.org/wiki/شاي (4: grows to 9 m, farm bushes pruned to 90–150 cm, England about 1660, monopoly until 1834)
+- عسل — https://ar.wikipedia.org/wiki/عسل (1: a 15 ml spoon gives 46 kcal)
+- قرفة — https://ar.wikipedia.org/wiki/قرفة (3: stem 3–5 m, 4% volatile oils, 226,753 tonnes in 2021 with China 43%)
+- قهوة — https://ar.wikipedia.org/wiki/قهوة (3: grown in more than 70 countries, $495.5 billion industry in 2023, Brazil 31% in 2023)
+- برتقال — https://ar.wikipedia.org/wiki/برتقال (2: 79M tonnes in 2019, Brazil 22%)
+- تفاح — https://ar.wikipedia.org/wiki/تفاح (3: tree 3–12 m, fruit 5–9 cm, five petals)
+- تين — https://ar.wikipedia.org/wiki/تين (4: 7–10 m tall, fruit 3–5 cm, more than 800 species in the genus, California 1759)
+- شعير — https://ar.wikipedia.org/wiki/شعير (2: 70% used as animal feed, 149M tonnes in 2017 and fourth after rice, wheat, maize)
+- عدس — https://ar.wikipedia.org/wiki/عدس (1: domesticated about 13,000 years ago)
