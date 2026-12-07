@@ -662,3 +662,20 @@ All 36 from the Arabic Wikipedia intros of the pages below, each number read in 
 - نخلة التمر — https://ar.wikipedia.org/wiki/نخلة_التمر (3: up to 30 m tall, lives over 100 years, fruit 3–7 cm)
 - دجاج — https://ar.wikipedia.org/wiki/دجاج (3: domesticated about 8000 years ago, over 26.5 billion birds in 2023, a laying hen over 300 eggs a year)
 - فرس — https://ar.wikipedia.org/wiki/فرس (1: 32 pairs of chromosomes)
+
+## Batch use17 — معلومات مفيدة (29 questions, 8 Dec 2026)
+
+All 29 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use17`.
+
+- القمر — https://ar.wikipedia.org/wiki/القمر (5: a quarter of Earth's diameter, 1/81 of its mass, Luna reached the surface in 1959, 380 kg of rock brought back, Apollo 17 in 1972 the last crewed visit)
+- المجموعة الشمسية — https://ar.wikipedia.org/wiki/المجموعة_الشمسية (3: more than 150 known moons, the Sun is 99.9% of the system's mass, born 4.6 billion years ago)
+- المريخ — https://ar.wikipedia.org/wiki/المريخ (3: 6792 km across, 228 million km from the Sun, two moons Deimos and Phobos)
+- المشتري — https://ar.wikipedia.org/wiki/المشتري (3: two thirds of the other planets' mass, 67 moons, Galileo's four in 1610)
+- زحل — https://ar.wikipedia.org/wiki/زحل (3: winds near 1800 km/h, 61 known moons with 53 named, Galileo 1610)
+- فوياجر 1 — https://ar.wikipedia.org/wiki/فوياجر_1 (3: 722 kg, launched 5 September 1977, left the solar system on 21 March 2013)
+- مكوك فضاء — https://ar.wikipedia.org/wiki/مكوك_فضاء (2: up to 32 tonnes of payload, five complete orbiters built)
+- مركبة فضائية — https://ar.wikipedia.org/wiki/مركبة_فضائية (1: escape velocity 11.93 km/s)
+- ناسا — https://ar.wikipedia.org/wiki/ناسا (1: founded 1958)
+- برنامج أبولو — https://ar.wikipedia.org/wiki/برنامج_أبولو (3: began 1961, six landings 1969–1972, Apollo 11 landed 20 July 1969)
+- تحلية مياه — https://ar.wikipedia.org/wiki/تحلية_مياه (1: California building 17 industrial desalination plants)
+- ماء الشرب — https://ar.wikipedia.org/wiki/ماء_الشرب (1: 27% of people in the least developed countries without safe water in 2000)
