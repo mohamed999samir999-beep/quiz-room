@@ -359,6 +359,8 @@ input[type="range"]::-moz-range-thumb {
 .answer-card b { color: var(--teal); font-size: 18px; }
 
 .why { font-size: 14px; color: var(--ink-2); margin-top: 6px; }
+.src { font-size: 13px; color: var(--ink-3, #6b7280); margin-top: 4px; }
+.src a { color: inherit; text-decoration: underline; }
 
 .score-row {
     display: grid;

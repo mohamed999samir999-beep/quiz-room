@@ -794,6 +794,7 @@ function renderRoom() {
                 <span class="label">الإجابة الصح</span>
                 <b>${escapeHtml(correctAnswer)}</b>
                 ${reveal.why ? `<p class="why">${escapeHtml(reveal.why)}</p>` : ''}
+                ${reveal.source ? `<p class="src">المصدر: ${reveal.sourceUrl ? `<a href="${escapeHtml(reveal.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(reveal.source)}</a>` : escapeHtml(reveal.source)}</p>` : ''}
             </div>
             <p class="hint">${escapeHtml(state.question.q)}</p>
         </div>

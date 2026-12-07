@@ -482,6 +482,8 @@ function revealNow(room) {
         index: room.index,
         correctText: card.answerText,
         why: card.why,
+        source: card.source,
+        sourceUrl: card.sourceUrl,
         rows: rows.sort((a, b) => b.delta - a.delta),
     };
     room.status = 'reveal';

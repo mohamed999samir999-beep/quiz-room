@@ -83,6 +83,8 @@ export function toCard(question, random = Math.random) {
         difficulty: question.difficulty,
         q: question.q,
         why: question.why,
+        source: question.source,
+        sourceUrl: question.sourceUrl,
         typed,
         answerText,
         accepts: typed ? [answerText, ...(question.accepts ?? [])] : [answerText],
