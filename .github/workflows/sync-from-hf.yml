@@ -1,0 +1,47 @@
+name: sync from hf
+
+# Render builds from GitHub, but the working push path is the Hugging Face
+# mirror. This workflow copies the published files from HF into GitHub on a
+# schedule, using the repository's own GITHUB_TOKEN, so no credentials are
+# needed on any machine.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-from-hf
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Clone the Hugging Face mirror
+        run: git clone --depth 1 https://huggingface.co/datasets/mohamed999samir/quiz-room /tmp/hf
+
+      - name: Copy published files over the working tree
+        run: |
+          rsync -a --delete \
+            --exclude '.git' \
+            --exclude '.github' \
+            /tmp/hf/ ./
+          git status --short | head -50
+
+      - name: Commit and push when something changed
+        run: |
+          git config user.name "hf-sync"
+          git config user.email "hf-sync@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to sync"
+            exit 0
+          fi
+          git commit -m "sync from hf"
+          git push
