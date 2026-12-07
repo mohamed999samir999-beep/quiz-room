@@ -25,7 +25,7 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const created = await (await fetch(`${BASE}/api/rooms`, {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ name: 'محمد', size: 4, ids: ['ef-ard', 'gk-cairo', 'ef-kitkat', 'af-ahly-caf'] }),
+    body: JSON.stringify({ name: 'محمد', size: 4, ids: ['geo-redsea', 'gk-cairo', 'geo-katrine', 'af-ahly-caf'] }),
 })).json();
 const code = created.code;
 check('الغرفة اتعملت بكود أرقام', /^[0-9]{6}$/.test(code), code);

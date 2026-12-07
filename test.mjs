@@ -52,7 +52,7 @@ const answer = (code, body) => api('POST', `/api/rooms/${code}/answer`, body);
 const next = (code, body) => api('POST', `/api/rooms/${code}/next`, body);
 const state = (code, player) => api('GET', `/api/rooms/${code}/state?playerId=${player.playerId}&token=${player.token}`);
 
-const preferredChoiceIds = ['ef-ard', 'ef-kitkat', 'ef-bedayawnehaya', 'ef-risala', 'ef-tawk', 'ef-sawwa2', 'ef-aar-cast', 'ef-mowaten', 'ef-yacoubian'];
+const preferredChoiceIds = ['geo-redsea', 'geo-katrine', 'geo-kilimanjaro', 'geo-delta', 'af-firstworldcup', 'af-stadium', 'kf-egypt-1934-scorer', 'af-salah-from'];
 const choiceIds = preferredChoiceIds.filter((id) => byId.get(id) && byId.get(id).kind !== 'typed').slice(0, 4);
 if (choiceIds.length < 4) throw new Error('محتاجين 4 أسئلة اختيارات على الأقل للاختبار');
 
