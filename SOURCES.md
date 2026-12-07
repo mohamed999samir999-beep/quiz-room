@@ -510,3 +510,18 @@ Left without source: أم كلثوم questions (her article did not load), عب�
 ## معلومات مفيدة — دفعة use9 (35 سؤال، هدف الـ5,000)
 - من مقدمات ويكيبيديا العربية: الإنعاش القلبي الرئوي (عمق 5-6 سم، 100-120 ضغطة، 30:2)، التهاب الكبد C (130-170 مليون مصاب، اكتشاف 1989، شفاء 50-80%)، التدخين (1.3 مليار مدخن، 80% في بلاد منخفضة الدخل، 8 ملايين وفاة، 1.2 مليون بين غير المدخنين)، حمض الفوليك (400 ميكروغرام للبالغين، 80 بلد بيحصّن)، السمنة (مؤشر 25-30، 600 مليون بالغ و100 مليون طفل سنة 2015)، ضغط الدم (115/75)، الكوليسترول (HDL أعلى من 40، LDL أقل من 100)، فقر الدم (130-140 جم/لتر للرجال)، الملاريا (لافيران 1880، لقاح 40%)، الحروق (67 مليون إصابة 2015)، فيتامين سي (1912/1928/1933)، فيتامين د (1922 والكساح)، اليود (114 و184 درجة، كورتوا 1811)، الحديد (26 و32.1%)، الكالسيوم (20، ديفي 1808)، الكلب (14000-150000 سنة)، السكري (1.5 مليون وفاة، الأنسولين للنوع 1).
 - اتخطى: جدول «قائمة الدول حسب متوسط العمر المتوقع» — بياناته قديمة (CIA 2009 و الأمم المتحدة 2010-2015) ومكرّرة لكل دولة بقيم مختلفة، فمش صالح لسؤال عن «الحالي».
+
+## Batch use10 — معلومات مفيدة (26 questions, 8 Dec 2026)
+
+All 26 built from the Arabic Wikipedia intros of the pages below, each question's number
+read in the sentence shown under the answer. Prefix `use10`.
+
+- إسهال — https://ar.wikipedia.org/wiki/إسهال (5: 50 million children saved by ORS/zinc, 1.7–5 billion cases a year, 1.53M deaths in 2019 vs 2.9M in 1990, second cause of under-5 deaths in 2012)
+- باراسيتامول — https://ar.wikipedia.org/wiki/باراسيتامول (3: 4 g/day raises systolic pressure slightly, first made 1877/1852, >5M US prescriptions in 2020)
+- تسوس الأسنان — https://ar.wikipedia.org/wiki/تسوس_الأسنان (2: 3.6 billion people / 48%, 620 million children)
+- جدري الماء — https://ar.wikipedia.org/wiki/جدري_الماء (4: 10–21 day incubation, vaccine in the US 1995, 70–90% protection, 140M cases in 2013)
+- زنك — https://ar.wikipedia.org/wiki/زنك (2: atomic number 30, Marggraf isolated the pure metal in 1746)
+- ضربة الشمس — https://ar.wikipedia.org/wiki/ضربة_الشمس (3: body above 40 °C, 600+ US deaths a year, under 5% mortality with exertional heat stroke vs up to 65% otherwise)
+- غرق — https://ar.wikipedia.org/wiki/غرق (2: third leading cause of injury death / 7%, 388,000 deaths in 2004)
+- لقاح — https://ar.wikipedia.org/wiki/لقاح (3: 25 diseases per WHO, Jenner 1798, Pasteur widened the term in 1881)
+- مضاد حيوي — https://ar.wikipedia.org/wiki/مضاد_حيوي (2: Waksman coined the term in 1942, 1.27M deaths from resistance in 2019)
