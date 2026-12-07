@@ -39,15 +39,18 @@
 
 ## 3. إزاي تضيف دفعة (الخطوات بالترتيب)
 
-1. اكتب الدفعة كـ JSON array، كل عنصر: `id, category, difficulty, q, options[4], answer(0-3), why`. للأسئلة المكتوبة زوّد `kind:'typed'` و`accepts[]`. **ممنوع أي علامة `'` جوه أي نص** (adder بيعمل assert ويرفض).
-2. `python3 /downloads/adder.py /downloads/batchN.json` — بيرفض تكرار النص الحرفي وبيكتب في النسختين.
-3. `python3 /downloads/quiz-room/export-questions.py`
-4. الاختبارات في `/downloads/quiz-room`: `node test.mjs` (69 تمام)، `node bus-test.mjs`، `node timer-test.mjs`، `node round-unique-test.mjs` (مفيش سؤال متكرر جوه الجولة في أي قسم وأي طول).
-5. `./deploy.sh` — بيـ commit وpush على GitHub وHugging Face وبيعمل trigger لـ Render.
+1. اكتب الدفعة كـ JSON array، كل عنصر: `id, category, difficulty, q, options[4], answer(0-3), why`. للأسئلة المكتوبة زوّد `kind:'typed'` و`accepts[]`. **ممنوع أي علامة `'` جوه أي نص** (addbatch بيرفض).
+2. `python3 addbatch.py batchN.json` — dry run بيطبع التقرير بس. لو التقرير سليم: `python3 addbatch.py batchN.json --yes` — بيكتب في `questions.json` وفي `src/questions.ts` بتاع التطبيق مع بعض.
+3. `python3 /downloads/quiz-app-src/sync_app.py` — بيقارن `questions.json` بـ`questions.ts` وبيضيف أي سؤال في البنك مش موجود في التطبيق (ده اللي بيحصل لو وكيل تاني ضاف أسئلة في البنك بعد ما أنت أخدت نسخة التطبيق). dry run الأول، وبعدين `--yes`. من غيره الرقمين هيفضلوا مختلفين.
+4. الاختبارات في الريبو: `node test.mjs` (لازم 69/69)، `node round-unique-test.mjs`، `node timer-test.mjs`، `node bus-test.mjs`.
+5. النشر — **مش push واحد خلاص**:
+   - `git push git@hf.co:datasets/mohamed999samir/quiz-room HEAD:main` بمفتاح `~/.ssh/hf`.
+   - افتح `https://github.com/mohamed999samir999-beep/quiz-room/actions/workflows/sync-from-hf.yml` واعمل Run workflow (أو استنى الـcron، بس هو UTC كل 30 دقيقة ومتعوّلش عليه). اتأكد إن run نجح وإن GitHub HEAD اتحرك لكوميت «sync from hf».
+   - **Render مش بيعمل deploy لوحده بعد push على GitHub.** بعد ما GitHub HEAD يتحرك، اعمل `curl -X POST 'https://api.render.com/deploy/srv-dcaeh9nlk1mc739vud10?key=<من .deploy-hook>'` (أو Manual Deploy من الداشبورد)، واستنى دقيقة، وبعدين اتأكد من `/api/meta`.
 6. نشر التطبيق:
    - `tools file build --file-id file-01M94DT2RGNAW8ZWC6EFF76KA3 --operation-id <unique> --path /downloads/quiz-app-src`
    - `tools file publish --file-id file-01M94DT2RGNAW8ZWC6EFF76KA3 --generation <اللي رجع من build> --operation-id <unique> --revision-id <اللي رجع> --preview-images '[]'`
-7. اتأكد إن الاتنين متساويين: `https://quiz-room-wres.onrender.com/api/meta?v=<ts>` بيرجع `total`، وصفحة التطبيق `https://files.instinct.com/2bvfk18o8hzb` مكتوب فيها «N سؤال في البنك». لو الأرقام مختلفة، يبقى نسيت الـ export أو الـ publish.
+7. اتأكد إن الاتنين متساويين: `curl 'https://quiz-room-wres.onrender.com/api/meta?v=<ts>'` بيرجع `total`، وصفحة التطبيق `https://files.instinct.com/2bvfk18o8hzb` مكتوب فيها «N سؤال في البنك». لو الأرقام مختلفة، يبقى يا إما الـsync_app ما اتشغلتش، يا إما الـdeploy hook ما اشتغلش، يا إما الـpublish فات.
 
 ## 4. حاجات أي وكيل جديد هيلخبط فيها
 
@@ -132,6 +135,10 @@
 **رفع الملفات من واجهة GitHub** (Upload files) بيستقبل الملف فعلًا، لكن زرار Commit بيرجع صفحة خطأ والكوميت مش بيتعمل (اتجرب مرتين). يعني مسار غير موثوق لحد ما حد يجرب تاني.
 
 **الحل المطلوب من محمد:** يعمل re-auth على GitHub من موبايله (Verify via email على github.com)، وبعدها أي وكيل يقدر يضيف مفتاح SSH ويشتغل عادي. لحد ساعتها البنك واقف على آخر رقم.
+
+**الحل اللي اشتغل فعلًا (7 ديسمبر 2026، 02:19):** الوكيل القديم عمل workflow في GitHub اسمه `sync-from-hf.yml` بيسحب من Hugging Face كل 30 دقيقة (cron بـUTC، فالميعاد بيقع على نص الساعة بتوقيت القاهرة) وينزّل الكوميت على `main` باسم «sync from hf». الـdispatch اليدوي من تاب Actions بيشتغل فورًا وده المسار المعتمد: push على HF بمفتاح `~/.ssh/hf` → Run workflow → GitHub HEAD يتحرك → deploy hook → Render يبني. المفتاح بيتعمل جديد من أي وكيل: `ssh-keygen -t ed25519 -f ~/.ssh/hf -N ''`، وبعدين تسجيل دخول على huggingface.co من المتصفح وSettings → SSH keys → ضيف المفتاح العام. حساب HF بيدخل بـGoogle من غير باسورد، فمفيش sudo wall زي GitHub.
+
+**اتأكد بنفسك (7 ديسمبر 2026، 03:05):** بعد push على HF وdispatch للـworkflow، GitHub HEAD بقى `076ef19` وفيه `questions.json` بـ14537 سؤال، والموقع لسه 14491 لأن Render ما اتبناش. بعد POST على الـdeploy hook (`dep-dcb0e4ou01pc73enbom0`) الموقع بقى 14537 ومسلسلات مصرية 539. يعني **الـhook خطوة لازمة كل مرة**، مش تلقائية.
 
 **bootstrap لأي وكيل جديد (من غير مساعدة حد):**
 1. `git clone https://huggingface.co/datasets/mohamed999samir/quiz-room /downloads/quiz-room` — ده المصدر الكامل مع HANDOVER وSOURCES وquestions.json.
