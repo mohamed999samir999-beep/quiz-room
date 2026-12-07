@@ -412,3 +412,11 @@ Read from NHS condition pages (fetched Dec 7, 2026):
 - Flu — rapid onset and sudden high temperature, flu vs cold timing, no aspirin under 16, no paracetamol with flu remedies that contain it, antibiotics do not work on viruses, 999 signs.
 - Insect bites and stings — better in a few days, scrape a stinger sideways rather than tweezers, tick removal with fine-tipped tweezers, ice up to 20 minutes, antihistamines but not antihistamine cream, Lyme from ticks, wash with soap and water, remove jewellery.
 Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
+
+## use8 — 24 questions, معلومات مفيدة: ears, chickenpox, vitamin D, sun safety (Dec 7)
+Read from NHS pages (fetched Dec 7, 2026):
+- Earache — ear infection in children, help if no better in 2 to 3 days, nothing inside the ear, warm flannel and painkillers, signs in a young child.
+- Chickenpox — better in 1 to 2 weeks, itchy spotty rash, three stages, spots inside the mouth and around the genitals, harder to see on brown and black skin.
+- Vitamin D — calcium and phosphate, 10 mcg a day for adults and children over 1, 8.5 to 10 mcg for babies, 1 mcg = 40 IU, food sources, UK milk not fortified, autumn and winter supplement.
+- Sunscreen and sun safety — SPF 30 and 4-star UVA, 6 to 8 teaspoons for an adult, apply 30 minutes before and again before going out, reapply every 2 hours, shade 11am to 3pm March to October, babies under 6 months out of direct sunlight, no safe tan.
+Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
