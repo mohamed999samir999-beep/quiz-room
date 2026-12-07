@@ -436,3 +436,9 @@ Questions whose fact the page did not state were left without a source on purpos
 the 10-ton elephant record; cheetah speed — the cheetah article could not be fetched).
 Tooling: setsources.py (applies a verified list by id), rebuild_app.py (regenerates the
 app array from the bank so both surfaces carry the same fields).
+
+## Source backfill batch 2 (Dec 7) — 4 questions
+- محمد عبد الوهاب: nicknamed موسيقار الأجيال (sg-abdelwahab).
+- محمد منير: Egyptian singer and actor (sing-mounir-country).
+- النشيد الوطني المصري: words by محمد يونس القاضي, melody by سيد درويش, derived from a 1907 خطبة by مصطفى كامل (sing-wahab-anthem, sing-anthem-words).
+Left without source: أم كلثوم questions (her article did not load), عبد الحليم birth year, فيروز birth year, محمد منير 1977, مصطفى كامل — the pages read did not state those facts.
