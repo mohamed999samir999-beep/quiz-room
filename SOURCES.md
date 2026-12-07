@@ -704,3 +704,24 @@ All 34 from the Arabic Wikipedia intros of the pages below, each number read in 
 - ألعاب قوى — https://ar.wikipedia.org/wiki/ألعاب_قوى (1: world championships every two years since 1991)
 - الكرة الطائرة — https://ar.wikipedia.org/wiki/الكرة_الطائرة (1: Canada 1900)
 - كرة الطاولة — https://ar.wikipedia.org/wiki/كرة_الطاولة (2: 11 points, federation founded 1926 with 226 members)
+
+## Batch use19 — معلومات مفيدة (32 questions, 8 Dec 2026)
+
+All 32 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use19`.
+
+- أرق — https://ar.wikipedia.org/wiki/أرق (2: 10–30% of adults at any time, about 6% with insomnia alone)
+- بكتيريا — https://ar.wikipedia.org/wiki/بكتيريا (4: 0.5–5 µm, 40 million cells in a gram of soil, about a million per millilitre of fresh water, 5×10^30 on Earth)
+- تصوير مقطعي محوسب — https://ar.wikipedia.org/wiki/تصوير_مقطعي_محوسب (2: 80 million scans a year in the US, 50 million in Japan)
+- جهاز تنفسي — https://ar.wikipedia.org/wiki/جهاز_تنفسي (2: 12–20 breaths a minute at rest, outside 12–25 is abnormal)
+- حرق (إصابة) — https://ar.wikipedia.org/wiki/حرق_(إصابة) (1: 96% of US burn-centre admissions survived)
+- حمى — https://ar.wikipedia.org/wiki/حمى (4: normal 37.5–38.3 °C, fever rarely above 41–42, 30% of child care visits, up to 75% of seriously ill adults)
+- صداع نصفي — https://ar.wikipedia.org/wiki/صداع_نصفي (2: attacks last 2–72 hours, more than 10% of people affected)
+- عدوى — https://ar.wikipedia.org/wiki/عدوى (2: 9.2 million deaths in 2013, 17% of all deaths)
+- فيروس — https://ar.wikipedia.org/wiki/فيروس (2: about 5000 described, Beijerinck 1898 on tobacco mosaic)
+- اكتئاب — https://ar.wikipedia.org/wiki/اكتئاب (2: over 280 million people, about 3.5% of the world)
+- موجة فوق صوتية — https://ar.wikipedia.org/wiki/موجة_فوق_صوتية (1: above 20 kHz)
+- تقويم الأسنان — https://ar.wikipedia.org/wiki/تقويم_الأسنان (2: about 50% have malocclusion worth treating, under 10% medically necessary)
+- جلد — https://ar.wikipedia.org/wiki/جلد (2: 6–8 kg of skin covers about two square metres, three layers)
+- زراعة الأسنان — https://ar.wikipedia.org/wiki/زراعة_الأسنان (1: 93–98% success after five years)
+- عدسة لاصقة — https://ar.wikipedia.org/wiki/عدسة_لاصقة (1: 125 million users worldwide)
+- الأشعة فوق البنفسجية — https://ar.wikipedia.org/wiki/الأشعة_فوق_البنفسجية (2: 100–400 nm, about 10% of the Sun's output)
