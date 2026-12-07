@@ -564,3 +564,28 @@ All 32 from the Arabic Wikipedia intros of the pages below, each number read in 
 - بروتين — https://ar.wikipedia.org/wiki/بروتين (2: 20 amino acids in the genetic code, 1–2 day average half-life in mammalian cells)
 - فيتامين ألف — https://ar.wikipedia.org/wiki/فيتامين_ألف (2: 26% of men's intake from provitamin A carotene, fewer than 10% of 563 carotenoids produce vitamin A)
 - غدة درقية — https://ar.wikipedia.org/wiki/غدة_درقية (1: three hormones T3, T4, calcitonin)
+
+## Batch use13 — معلومات مفيدة (44 questions, 8 Dec 2026)
+
+All 44 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use13`.
+
+- سرعة الضوء — https://ar.wikipedia.org/wiki/سرعة_الضوء (3: 299,792,458 m/s, about 300,000 km/s, about 200,000 km/s in glass)
+- صوت — https://ar.wikipedia.org/wiki/صوت (2: 343 m/s in air, human hearing 20 Hz to 20 kHz)
+- جاذبية أرضية — https://ar.wikipedia.org/wiki/جاذبية_أرضية (3: 9.81, standard 9.80665, 9.78033 at the equator)
+- ضغط جوي — https://ar.wikipedia.org/wiki/ضغط_جوي (3: 1.0132 bar at sea level, 10 tonnes of air per square metre, 78% nitrogen / 21% oxygen)
+- مقياس ضغط جوي — https://ar.wikipedia.org/wiki/مقياس_ضغط_جوي (3: Torricelli 1643, 76 cm of mercury, 1,013 mbar = 760 mm Hg)
+- مقياس ريختر — https://ar.wikipedia.org/wiki/مقياس_ريختر (2: Richter 1935, quakes of 4.5 and above recorded worldwide)
+- تسونامي — https://ar.wikipedia.org/wiki/تسونامي (1: 2004 Indian Ocean tsunami, at least 230,000 dead or missing in 14 countries)
+- بركان — https://ar.wikipedia.org/wiki/بركان (2: about 500 active volcanoes, three quarters in the Ring of Fire)
+- إعصار استوائي — https://ar.wikipedia.org/wiki/إعصار_استوائي (3: winds near 200 km/h, 100–2000 km across, coastal flooding up to 40 km inland)
+- برق — https://ar.wikipedia.org/wiki/برق (1: about 15 visible forms)
+- كيلوغرام — https://ar.wikipedia.org/wiki/كيلوغرام (2: a pound is 0.4536 kg, the standard cylinder 39 mm across, 90% platinum / 10% iridium)
+- متر — https://ar.wikipedia.org/wiki/متر (3: 1/299,792,458 of a second, defined 1791, 39.37 inches)
+- ثانية — https://ar.wikipedia.org/wiki/ثانية (2: 1000 ms, the sky moves 15 arcseconds a second)
+- أشعة سينية — https://ar.wikipedia.org/wiki/أشعة_سينية (3: 10 pm to 10 nm, Röntgen 1895, Nobel 1901)
+- ثلاجة — https://ar.wikipedia.org/wiki/ثلاجة (1: Ferdinand Carré 1859)
+- عنفة رياح — https://ar.wikipedia.org/wiki/عنفة_رياح (1: largest turbines up to 6 MW)
+- ليزر — https://ar.wikipedia.org/wiki/ليزر (1: first laser 1960, Maiman at Hughes)
+- محرك احتراق داخلي — https://ar.wikipedia.org/wiki/محرك_احتراق_داخلي (2: Lenoir 1859, Otto 1876)
+- قمر اصطناعي — https://ar.wikipedia.org/wiki/قمر_اصطناعي (5: Sputnik 4 October 1957, about 8900 launched from 40+ countries, about 1900 of 5000 still working in 2018, 29% in geostationary orbit at 36,000 km, US 1897 / China 412 / Russia 176)
+- هاتف محمول — https://ar.wikipedia.org/wiki/هاتف_محمول (1: 900 and 1800 MHz)
