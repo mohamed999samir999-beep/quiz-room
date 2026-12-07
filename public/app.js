@@ -99,10 +99,16 @@ function rankBand(position, total) {
 }
 
 // الغرفة = جولة، فالسطور بتتحسب مرة واحدة لكل غرفة وتثبت مع الـpoll.
-function rankLinesFor(code, total) {
+// لو أكتر من لاعب خلصوا بنفس النتيجة، كل واحد فيهم بياخد السطر المحايد
+// بدل سطر الأخير اللي بيعيّط، عشان محدش يتريق على حد مستواه زي مستواه.
+function rankLinesFor(code, scores) {
+    const total = scores.length;
     if (rankShown.code !== code || rankShown.lines.length !== total) {
         const lines = [];
-        for (let i = 0; i < total; i += 1) lines.push(drawRankLine(rankBand(i, total)));
+        for (let i = 0; i < total; i += 1) {
+            const tied = scores.filter((score) => score === scores[i]).length > 1;
+            lines.push(drawRankLine(tied ? 'middle' : rankBand(i, total)));
+        }
         rankShown = { code, lines };
     }
     return rankShown.lines;
@@ -416,7 +422,7 @@ function renderStandings() {
             ${(state.standings || []).map((row, index, all) => {
                 const first = index === 0 && all.length > 1;
                 const last = index === all.length - 1 && all.length > 1;
-                const lines = rankLinesFor(state.code, all.length);
+                const lines = rankLinesFor(state.code, all.map((row) => row.score));
                 return `
                 <div class="score-row${first ? ' winner' : ''}${last ? ' loser' : ''}">
                     <div>
