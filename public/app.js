@@ -402,9 +402,16 @@ function noticeBanner() {
     return `<p class="note center notice-line">${escapeHtml(text)}</p>`;
 }
 
+// لو أعلى نتيجة مشتركة بين أكتر من لاعب، السطر بيقول إنهم تعادلوا بدل ما
+// يسمّي فايز واحد، والكأس ما بيتعرضش على صف متعادل.
 function winnerName() {
     const rows = state && Array.isArray(state.standings) ? state.standings : [];
     if (rows.length < 2) return '';
+    const top = rows[0].score;
+    const leaders = rows.filter((row) => row.score === top);
+    if (leaders.length > 1) {
+        return `<p class="standings-winner">${leaders.map((row) => escapeHtml(row.name)).join(' و')} تعادلوا</p>`;
+    }
     return `<p class="standings-winner">${escapeHtml(rows[0].name)} كسب الجولة</p>`;
 }
 
@@ -420,8 +427,12 @@ function renderStandings() {
             ${winnerName()}
             <span class="label">الترتيب</span>
             ${(state.standings || []).map((row, index, all) => {
-                const first = index === 0 && all.length > 1;
-                const last = index === all.length - 1 && all.length > 1;
+                const topScore = all[0].score;
+                const bottomScore = all[all.length - 1].score;
+                const topTied = all.filter((row) => row.score === topScore).length > 1;
+                const bottomTied = all.filter((row) => row.score === bottomScore).length > 1;
+                const first = index === 0 && all.length > 1 && !topTied;
+                const last = index === all.length - 1 && all.length > 1 && !bottomTied;
                 const lines = rankLinesFor(state.code, all.map((row) => row.score));
                 return `
                 <div class="score-row${first ? ' winner' : ''}${last ? ' loser' : ''}">
