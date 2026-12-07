@@ -545,3 +545,22 @@ All 36 from the Arabic Wikipedia intros of the pages below, each number read in 
 - قصور كلوي — https://ar.wikipedia.org/wiki/قصور_كلوي (2: failure below 15% kidney function, acute 3 per 1000 a year in the US)
 - إغماء — https://ar.wikipedia.org/wiki/إغماء (1: about 4% of emergency-department cases died within 30 days)
 - فئات الدم — https://ar.wikipedia.org/wiki/فئات_الدم (1: O negative in China about 1 in 300–400)
+
+## Batch use12 — معلومات مفيدة (32 questions, 8 Dec 2026)
+
+All 32 from the Arabic Wikipedia intros of the pages below, each number read in the sentence shown under the answer. Prefix `use12`.
+
+- دم — https://ar.wikipedia.org/wiki/دم (4: 8% of body mass, 60 kg person about 5 litres, plasma 55% of blood fluid with 90% water, 37 °C)
+- دماغ — https://ar.wikipedia.org/wiki/دماغ (2: 14–16 billion cortical neurons, 55–70 billion in the cerebellum)
+- رئة — https://ar.wikipedia.org/wiki/رئة (1: both lungs about 1.3 kg, right heavier)
+- قلب — https://ar.wikipedia.org/wiki/قلب (2: about 72 beats a minute at rest, cardiovascular disease 30% of deaths in 2008)
+- كبد — https://ar.wikipedia.org/wiki/كبد (2: about 500 functions, transplant the only option for total liver failure)
+- كلية — https://ar.wikipedia.org/wiki/كلية (3: about 12 cm long, about a million nephrons each, 13.4% prevalence of kidney failure)
+- ماء — https://ar.wikipedia.org/wiki/ماء (3: 71% of Earth's surface, 96.5% in the oceans, fresh water 2.5%)
+- ملح الطعام — https://ar.wikipedia.org/wiki/ملح_الطعام (3: 35 g per litre of sea water, WHO under 5 g a day, people use about 6% of the 200M tonnes produced)
+- إنسولين — https://ar.wikipedia.org/wiki/إنسولين (3: 51 amino acids / 5808 daltons, Banting and Best 1921, Sanger 1951)
+- فسفور — https://ar.wikipedia.org/wiki/فسفور (2: atomic number 15, isolated 1669)
+- مغنيسيوم — https://ar.wikipedia.org/wiki/مغنيسيوم (2: atomic number 12, eighth most abundant in the crust)
+- بروتين — https://ar.wikipedia.org/wiki/بروتين (2: 20 amino acids in the genetic code, 1–2 day average half-life in mammalian cells)
+- فيتامين ألف — https://ar.wikipedia.org/wiki/فيتامين_ألف (2: 26% of men's intake from provitamin A carotene, fewer than 10% of 563 carotenoids produce vitamin A)
+- غدة درقية — https://ar.wikipedia.org/wiki/غدة_درقية (1: three hormones T3, T4, calcitonin)
