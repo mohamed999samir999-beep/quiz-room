@@ -420,3 +420,19 @@ Read from NHS pages (fetched Dec 7, 2026):
 - Vitamin D — calcium and phosphate, 10 mcg a day for adults and children over 1, 8.5 to 10 mcg for babies, 1 mcg = 40 IU, food sources, UK milk not fortified, autumn and winter supplement.
 - Sunscreen and sun safety — SPF 30 and 4-star UVA, 6 to 8 teaspoons for an adult, apply 30 minutes before and again before going out, reapply every 2 hours, shade 11am to 3pm March to October, babies under 6 months out of direct sunlight, no safe tan.
 Each question stores `source: NHS: <topic>` plus its `sourceUrl`.
+
+## Source backfill batch 1 (Dec 7) — 12 questions
+First slice of the backfill for questions that had no stored source. Each fact was
+checked against the Arabic Wikipedia article read today via the REST summary API:
+- نعامة: heaviest living birds, largest eggs, cannot fly, 70 km/h (an-ostrich, -egg, -fly, -speed).
+- زرافة: tallest land animal (an-giraffe).
+- حوت أزرق: 30 m long, largest animal known (an-blue-whale, -len).
+- فيل أفريقي: genus of two living species (an-elephant-species).
+- خفاشيات: only mammals that fly (an-bat-only-flying).
+- دلفين: aquatic mammals (an-dolphin-mammal).
+- فيروز: real name نهاد وديع حداد, Lebanese singer (sg-fairuz, sing-fairuz-real).
+Questions whose fact the page did not state were left without a source on purpose
+(e.g. blue whale 200 tons — the article says 170 tons or more; the 313 kg lion record;
+the 10-ton elephant record; cheetah speed — the cheetah article could not be fetched).
+Tooling: setsources.py (applies a verified list by id), rebuild_app.py (regenerates the
+app array from the bank so both surfaces carry the same fields).

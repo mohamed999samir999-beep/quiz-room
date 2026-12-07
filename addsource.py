@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Give every question a short, phone-readable source label (and URL when known).
 
+Never removes a source already stored on a question: this only fills gaps.
+
 The label is derived from the citation already recorded in the question's `why`,
 so it never invents a source. Questions whose why records no source are left
 without one and reported, for the section-by-section backfill.
@@ -61,6 +63,9 @@ def main():
             else:
                 q.pop('sourceUrl', None)
             have[lab] += 1
+        elif q.get('source'):
+            # keep a source already stored on the question; this script only fills gaps
+            have[q['source']] += 1
         else:
             q.pop('source', None)
             q.pop('sourceUrl', None)
