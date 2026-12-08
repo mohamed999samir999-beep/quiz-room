@@ -1413,3 +1413,114 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D9%82%D9%8A%D8%B5%D8%B1
 - `use27-43-caesar-ruler-49` - يوليوس قيصر حكم روما من سنة كام قبل الميلاد؟  
   https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D9%82%D9%8A%D8%B5%D8%B1
+
+## Batch use28 (53 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use28-2-nile-egypt-97` - مصر بتعتمد على نهر النيل في حوالي كام % من مياه الري والشرب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use28-3-nile-blue-68` - النيل الأزرق بيحتوي على كام % من مياه النهر والطمي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use28-4-amazon-width-190` - أجزاء من نهر الأمازون بيزيد اتساعها عن كام كيلومتر في موسم الأمطار؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use28-5-sahara-9m` - مساحة الصحراء الكبرى بتفوق كام مليون كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use28-6-everest-8848` - جبل إفرست بيرتفع حوالي كام متر عن سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use28-7-everest-europeans-1847` - الأوروبيون شافوا جبل إفرست أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use28-8-pacific-area-169` - مساحة المحيط الهادئ حوالي كام مليون كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use28-9-pacific-mariana-10911` - أعمق نقطة في العالم في خندق ماريانا عمقها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use28-10-caspian-area-371` - مساحة بحر قزوين حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use28-11-caspian-depth-1023` - أقصى عمق لبحر قزوين كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use28-12-victoria-area-68870` - مساحة بحيرة فكتوريا حوالي كام كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use28-13-victoria-idrisi-1160` - مين الرحالة العربي اللي اتكلم عن إن النيل الأبيض بينبع من بحيرة فكتوريا حوالي سنة 1160م؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use28-14-gibraltar-711` - طارق بن زياد عبر مضيق جبل طارق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use28-15-gibraltar-14km` - أقصر مسافة بين ضفتي مضيق جبل طارق كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use28-16-panama-1914` - قناة بنما خلص شقها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use28-17-panama-8370` - قناة بنما قصّرت رحلة السفن بين نيويورك وسان فرانسيسكو لأقل من كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use28-18-panama-380m` - بناء قناة بنما كلف أمريكا حوالي كام مليون دولار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use28-20-suez-10years` - حفر قناة السويس استغرق كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use28-21-sun-diameter` - قطر الشمس حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use28-22-sun-mass-330k` - كتلة الشمس بتعادل كام ضعف كتلة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use28-23-sun-hydrogen` - الهيدروجين بيشكل قد إيه من مكونات الكتلة الشمسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use28-24-moon-diameter-quarter` - قطر القمر بيوصل لكام قطر الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use28-25-moon-luna-1959` - برنامج لونا السوفيتي وصل لسطح القمر بمركبة غير مأهولة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use28-26-moon-rocks-380` - بعثات أبولو جابت معاها كام كيلوجرام من صخور القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use28-27-mars-diameter-6792` - قطر المريخ حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use28-28-mars-orbit-228` - المريخ بيبعد عن الشمس حوالي كام مليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use28-29-jupiter-moons-67` - المشتري بيدور حواليه كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use28-30-jupiter-third-brightest` - المشتري ترتيبه إيه في لمعان الأجرام في سما الليل؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use28-31-venus-108` - الزهرة بتبعد عن الشمس حوالي كام مليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A9
+- `use28-32-venus-transit-2004` - عبور الزهرة اللي جه قبل عبور 2012 كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A9
+- `use28-33-mercury-diameter-4880` - قطر عطارد حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use28-34-mercury-year-87969` - عطارد بيكمل دورة حول الشمس في كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use28-35-neptune-mass-17` - كتلة نبتون كام ضعف كتلة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use28-36-neptune-discovered-1846` - نبتون اتكتشف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use28-37-saturn-winds-1800` - سرعة الرياح على سطح زحل بتقارب كام كم/س؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use28-38-saturn-moons-61` - كام قمر معروف بيدور حوالين زحل (ما عدا القميرات الصغيرة)؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use28-39-belt-1801` - العلماء عرفوا بوجود حزام الكويكبات سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use28-40-belt-four-largest` - أربع كويكبات كبيرة بيشغلوا نص كتلة حزام الكويكبات، مين فيهم؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use28-41-arabic-467m` - عدد اللي بيتكلموا العربية أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use28-42-arabic-27` - كام دولة بتعترف بالعربية كلغة رسمية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use28-43-arabic-dec18` - اليوم العالمي للغة العربية في أي يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use28-44-penguin-emperor` - البطريق الإمبراطوري البالغ بيوصل طوله كام متر ووزنه كام كيلو؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%B1%D9%8A%D9%82
+- `use28-46-bacteria-soil-40m` - الجرام الواحد من التربة بيحتوي على كام خلية بكتيرية تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D8%AA%D9%8A%D8%B1%D9%8A%D8%A7
+- `use28-47-dolphin-species-40` - أنواع الدلافين حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use28-48-brain-cortex-16b` - القشرة المخية للإنسان فيها حوالي كام مليار خلية عصبية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA
+- `use28-49-brain-cerebellum-70b` - المخيخ فيه حوالي كام مليار خلية عصبية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA
+- `use28-50-lungs-13` - وزن الرئتين مع بعض حوالي كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A6%D8%A9
+- `use28-51-liver-500` - كتب التدريس بتشير إن وظائف الكبد حوالي كام وظيفة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A8%D8%AF
+- `use28-52-ostrich-70` - النعامة بتجري بسرعة كام كم/س؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%A7%D9%85%D8%A9
+- `use28-53-dna-coding-15` - كمية الدنا المشفر للبروتين عند الإنسان مش بتتجاوز كام % من إجمالي الدنا؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B6_%D9%86%D9%88%D9%88%D9%8A_%D8%B1%D9%8A%D8%A8%D9%88%D8%B2%D9%8A_%D9%85%D9%86%D9%82%D9%88%D8%B5_%D8%A7%D9%84%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use28-54-cell-hooke-1665` - روبرت هوك اكتشف الخلايا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9
+- `use28-55-bat-eocene-50m` - الخفافيش بتتنقل في السما من كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%A7%D8%B4%D9%8A%D8%A7%D8%AA
+- `use28-56-elephant-iucn-2004` - من سنة كام والفيل الإفريقي مدرج في القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة كنوع ضعيف؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
