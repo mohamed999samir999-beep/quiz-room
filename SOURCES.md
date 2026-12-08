@@ -3599,3 +3599,75 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
 - `use73-19-africa-54` - القارة الإفريقية بتضم كام دولة؟  
   https://ar.wikipedia.org/wiki/%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
+
+## معلومات مفيدة (16 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use74-1-medina-400` - المدينة المنورة بتبعد حوالي كام كيلومتر عن مكة المكرمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use74-2-medina-1411599` - عدد سكان المدينة المنورة حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use74-4-aqsa-200` - عدد المعالم في المسجد الأقصى بيوصل لـ كام معلم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89
+- `use74-5-baghdad-85m` - عدد سكان بغداد سنة 2016 كان حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use74-6-baghdad-1258` - بغداد فقدت مكانتها منذ سنة كام لما غزاها المغول؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use74-7-beirut-1990` - الحرب الأهلية في لبنان انتهت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%B1%D9%88%D8%AA
+- `use74-8-beirut-2009` - بيروت اخدت المركز الأول في قائمة الأماكن اللي لازم تتزار سنة كام حسب نيويورك تايمز؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%B1%D9%88%D8%AA
+- `use74-9-dubai-expo-2021` - دبي افتتحت إكسبو 2020 في 1 أكتوبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D9%8A
+- `use74-10-damascus-635` - دمشق بقت عاصمة منطقة سوريا منذ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use74-11-damascus-19m` - عدد سكان دمشق حسب إحصاءات 2013 كان كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use74-12-damascus-44m` - عدد سكان دمشق الكبرى حسب إحصاء 2010 كان كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use74-13-fez-789` - فاس اتأسست سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use74-14-fez-1182963` - عدد سكان فاس حسب إحصاء 2024 كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use74-15-mecca-850` - مساحة مدينة مكة المكرمة حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+- `use74-16-mecca-277` - ارتفاع مكة عن مستوى سطح البحر حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+- `use74-17-mecca-75` - مكة بتبعد عن الطائف حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+
+## معلومات مفيدة (15 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use75-1-sydney-100m` - تكلفة بناء دار أوبرا سيدني كانت كام مليون دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%B3%D9%8A%D8%AF%D9%86%D9%8A
+- `use75-2-versailles-25` - قصر فرساي بيبعد كام كيلومتر غرب وسط باريس؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D9%81%D8%B1%D8%B3%D8%A7%D9%8A
+- `use75-3-versailles-1624` - لويس الثالث عشر أمر ببناء منزل صغير للصيد في فرساي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D9%81%D8%B1%D8%B3%D8%A7%D9%8A
+- `use75-4-versailles-1682` - بناء قصر فرساي بدأ سنة كام في عهد لويس الرابع عشر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D9%81%D8%B1%D8%B3%D8%A7%D9%8A
+- `use75-6-panama-8370` - بعد قناة بنما بقت المسافة بين نيويورك وسان فرانسيسكو أقل من كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use75-7-panama-20900` - قبل قناة بنما كانت السفن بتقطع حوالي كام كيلومتر حوالين أمريكا الجنوبية؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use75-8-panama-14702` - حركة المرور السنوي في قناة بنما وصلت لـ كام سفينة سنة 2008؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use75-9-panama-1880` - أول محاولة لبناء قناة بنما بدأت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use75-10-dubaiairport-90m` - القدرة الاستيعابية لمطار دبي حوالي كام مليون راكب سنويًا؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use75-11-dubaiairport-260` - في 2024 مطار دبي بقى بيربط أكتر من كام وجهة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use75-12-skyscraper-150` - المبنى بيتعد ناطحة سحاب لو ارتفاعه لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B7%D8%AD%D8%A9_%D8%B3%D8%AD%D8%A7%D8%A8
+- `use75-13-pisa-1173` - بناء برج بيزا المائل بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use75-14-pisa-294` - درج برج بيزا بيتألف من كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use75-15-bigben-1859` - ساعة بيغ بن بدأ عملها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86
+- `use75-16-bigben-2012` - برج الساعة اتسمى برج إليزابيث سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86
