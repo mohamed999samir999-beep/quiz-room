@@ -2823,3 +2823,179 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
 - `use51-27-australia-canberra` - عاصمة أستراليا هي؟  
   https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7
+
+## Batch use52 (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use52-1-opec-13` - أوبك مكونة من كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use52-2-opec-1960` - أوبك اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use52-3-opec-vienna-1965` - مقر أوبك في فيينا من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use52-4-un-1945` - الأمم المتحدة اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use52-5-eu-27` - الاتحاد الأوروبي بيتألف من كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use52-6-eu-449m` - عدد سكان الاتحاد الأوروبي أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use52-8-ioc-206` - عدد الأعضاء في اللجنة الأولمبية الدولية كام لجنة وطنية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use52-9-undp-177` - برنامج الأمم المتحدة الإنمائي بيعمل في كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D9%85%D8%A7%D8%A6%D9%8A
+- `use52-10-imf-190` - صندوق النقد الدولي بيتألف من كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use52-11-imf-1944` - صندوق النقد الدولي اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use52-12-g20-1989` - مجموعة العشرين اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86
+- `use52-13-wto-1995` - منظمة التجارة العالمية بدأت عملها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use52-14-wto-gatt-1948` - اتفاقية جات اللي سبقت منظمة التجارة العالمية ابرمت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use52-15-who-1948` - منظمة الصحة العالمية اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use52-16-who-150-offices` - منظمة الصحة العالمية عندها كام مكتب ميداني؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use52-17-unesco-1945` - اليونسكو اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+- `use52-18-au-54` - الاتحاد الإفريقي بيضم كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use52-19-au-2002` - الاتحاد الإفريقي اتدشن سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use52-20-nato-32` - حلف الناتو بيتكون من كام بلد عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use52-21-nato-1949` - حلف الناتو اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use52-22-commonwealth-56` - دول الكومنولث بتضم كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB
+- `use52-23-interpol-195` - الإنتربول بيضم كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use52-24-interpol-1923` - الإنتربول اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use52-25-unicef-1946` - اليونيسف اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%81
+- `use52-26-asean-11` - رابطة آسيان بتضم كام دولة في جنوب شرق آسيا؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D8%A7%D9%86
+- `use52-27-amnesty-7m` - منظمة العفو الدولية عندها أكتر من كام مليون عضو ومؤيد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B9%D9%81%D9%88_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use52-28-arableague-cairo` - المقر الدائم لجامعة الدول العربية في؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+
+## Batch use53 (16 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use53-2-sandstorm-50cm` - معظم الرمال في العاصفة الرملية ما بترتفعش أكتر من كام سم؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B5%D9%81%D8%A9_%D8%B1%D9%85%D9%84%D9%8A%D8%A9
+- `use53-3-sandstorm-2m` - بعض حبات الرمل بتصعد في العاصفة الرملية لارتفاع؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B5%D9%81%D8%A9_%D8%B1%D9%85%D9%84%D9%8A%D8%A9
+- `use53-4-sandstorm-16` - سرعة الرياح في العواصف الرملية بتوصل لـ كام كم في الساعة وأكثر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D8%B5%D9%81%D8%A9_%D8%B1%D9%85%D9%84%D9%8A%D8%A9
+- `use53-5-snow-125-below` - تكون الثلج بيحتاج تيارات باردة درجة حرارتها 12.5 تحت؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%84%D8%AC
+- `use53-6-rainbow-red-outside` - في قوس قزح اللون الأحمر بيكون في؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%D9%82%D8%B2%D8%AD
+- `use53-7-rainbow-violet-inside` - اللون البنفسجي في قوس قزح بيكون من؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%D9%82%D8%B2%D8%AD
+- `use53-8-acidrain-gases` - المطر الحمضي بينتج عن انبعاثات ثاني أكسيد الكبريت و؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%B1_%D8%AD%D9%85%D8%B6%D9%8A
+- `use53-9-tsunami-water` - تسونامي بيحدث بسبب إزاحة كمية كبيرة من؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A
+- `use53-10-lightning-charged` - البرق ناتج عن تفريغ مفاجئ في مناطق الغلاف الجوي؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82
+- `use53-11-thunder-gases` - الرعد هو صوت موجة الصدمة الناتجة عن ازدياد الضغط المفاجئ للجزيئات؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82
+- `use53-12-aurora-south` - الشفق القطبي بيتشكل على القطبين الشمالي و؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%81%D9%82_%D9%82%D8%B7%D8%A8%D9%8A
+- `use53-13-pressure-mercury` - الضغط الجوي بيتقاس بوحدات الهكتوباسكال أو المليمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%BA%D8%B7_%D8%AC%D9%88%D9%8A
+- `use53-14-hurricane-counterclockwise` - الإعصار بيدور في نصف الكرة الشمالي عكس اتجاه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B9%D8%B5%D8%A7%D8%B1
+- `use53-15-flood-water` - الفيضان هو تراكم أو تجمع قدر كبير من؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B6%D8%A7%D9%86
+- `use53-16-heatwave-unusual` - موجة الحر هي فترة من الطقس؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%AC%D8%A9_%D8%AD%D8%B1
+- `use53-17-earthquake-focus` - مركز الزلزال بيسمى؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84
+
+## Batch use54 (17 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use54-1-small-intestine-4-5` - طول الأمعاء الدقيقة يتراوح بين 4 و كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%B9%D8%A7%D8%A1_%D8%AF%D9%82%D9%8A%D9%82%D8%A9
+- `use54-2-spine-33` - عدد الفقرات عند الإنسان كام فقرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%88%D8%AF_%D9%81%D9%82%D8%B1%D9%8A
+- `use54-3-pituitary-05g` - وزن الغدة النخامية في المتوسط كام جرام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%AF%D8%A9_%D9%86%D8%AE%D8%A7%D9%85%D9%8A%D8%A9
+- `use54-4-pituitary-3-lobes` - الغدة النخامية ليها كام فصوص؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%AF%D8%A9_%D9%86%D8%AE%D8%A7%D9%85%D9%8A%D8%A9
+- `use54-5-skin-largest` - أكبر أعضاء جسم الإنسان هو؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%AF
+- `use54-6-spleen-120` - الطحال بيدور خلايا الدم اللي مضى عليها أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%AD%D8%A7%D9%84
+- `use54-7-bladder-pear` - المثانة لما تكون فارغة بتكون بحجم وشكل؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AB%D8%A7%D9%86%D8%A9
+- `use54-8-larynx-vocal` - الحنجرة بتحتوي على الحبال؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%86%D8%AC%D8%B1%D8%A9
+- `use54-9-pancreas-endocrine` - البنكرياس بيعمل كغدة خارجية الإفراز و؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%83%D8%B1%D9%8A%D8%A7%D8%B3
+- `use54-10-pancreas-glucagon` - البنكرياس بيفرز هرموني الإنسولين و؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%83%D8%B1%D9%8A%D8%A7%D8%B3
+- `use54-11-stomach-intrinsic` - المعدة ضرورية لتخليق الإنزيمات الهضمية و حمض المعدة و؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%AF%D8%A9
+- `use54-12-tooth-pulp` - لب السن بيحتوي على الأعصاب و؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86
+- `use54-13-spinalcord-medulla` - النخاع الشوكي بيبدأ من قاعدة الدماغ تحديدًا من؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D8%A7%D8%B9_%D8%B4%D9%88%D9%83%D9%8A
+- `use54-14-respiratory-co2` - الجهاز التنفسي بيوصل الأكسجين للخلايا وبيخلصها من؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%AA%D9%86%D9%81%D8%B3%D9%8A
+- `use54-15-digestive-anus` - الجهاز الهضمي قناة طويلة بتبدأ بالفم وتنتهي بـ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D9%87%D8%B6%D9%85%D9%8A
+- `use54-16-uterus-birth` - الرحم بيستضيف تطور الجنين لحد؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%AD%D9%85
+- `use54-17-nose-smell` - الأنف غير التنفس هو عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D9%81
+
+## Batch use55 (18 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use55-1-triangle-180` - مجموع زوايا المثلث الداخلية دائمًا كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AB%D9%84%D8%AB
+- `use55-2-triangle-3-sides` - المثلث مضلع له كام ضلع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AB%D9%84%D8%AB
+- `use55-3-square-90` - كل زاوية في المربع قياسها كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%A8%D8%B9
+- `use55-4-square-equal-sides` - المربع رباعي أضلاع منتظم أضلاعه الأربعة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%A8%D8%B9
+- `use55-5-prime-greater-1` - العدد الأولي أكبر من 1 وما بيقبلش القسمة غير على نفسه و؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D8%AF_%D8%A3%D9%88%D9%84%D9%8A
+- `use55-6-prime-5` - العدد 5 عدد أولي لأنه ما بيقبلش القسمة غير على 1 و؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D8%AF_%D8%A3%D9%88%D9%84%D9%8A
+- `use55-7-composite-6` - العدد 6 عدد مؤلف لأنه قابل للقسمة على 1 و2 و3 و؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D8%AF_%D8%A3%D9%88%D9%84%D9%8A
+- `use55-8-log-1000` - لغارتم 1000 للأساس 10 هو؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%BA%D8%A7%D8%B1%D8%AA%D9%85
+- `use55-9-fraction-3-4` - الكسر 3/4 بيمثل العدد 3 مقسوم على؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B3%D8%B1_%28%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%29
+- `use55-10-probability-1` - الاحتمال بيُقاس برقم بين الصفر و؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84
+- `use55-11-probability-zero` - الاحتمال الصفر بيشير لـ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84
+- `use55-12-algebra-muqabala` - اسم الجبر جاء من كتاب للخوارزمي اسمه المختصر في حساب الجبر و؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A8%D8%B1
+- `use55-13-circle-radius` - المسافة من أي نقطة على محيط الدائرة للمركز تسمى؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9
+- `use55-14-circle-diameter` - القطر هو قطعة مستقيمة بتمر بـ؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9
+- `use55-15-volume-3d` - الحجم مقياس لحيز كم بعد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D9%85
+- `use55-17-matrix-rows-columns` - المصفوفة في الرياضيات ترتيب مستطيل من الأعداد في؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9_%28%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%29
+- `use55-18-pythagoras-right` - مبرهنة فيثاغورس بتربط بين أطوال أضلاع المثلث؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%B1%D9%87%D9%86%D8%A9_%D9%81%D9%8A%D8%AB%D8%A7%D8%BA%D9%88%D8%B1%D8%B3
+- `use55-19-euclid-elements` - إقليدس وضع أسس الهندسة في كتابه؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A5%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9
