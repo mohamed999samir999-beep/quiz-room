@@ -808,3 +808,88 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%B1%D8%A9
 - `use20-34-nutrition-temp` - التغذية بتثبت درجة حرارة الجسم عند كام درجة مئوية؟  
   https://ar.wikipedia.org/wiki/%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9
+
+## Batch use21 (40 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use21-1-oxy-atomic` - العدد الذري للأكسجين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-2-oxy-atmosphere` - غاز الأكسجين بيشكل كام من تركيب الغلاف الجوي للأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-3-oxy-crust` - أكثر العناصر وفرة في القشرة الأرضية إيه ونسبته كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-4-oxy-o16` - وفر النظير أكسجين-16 الطبيعي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-5-fe-earth-mass` - الحديد بيمثل كام من وفرة العناصر الكيميائية في الأرض قياساً إلى الكتلة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use21-6-fe-smelt-temp` - استخراج الحديد من خاماته بيحتاج درجات حرارة توصل لكام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use21-7-au-world-2015` - كام طن ذهب موجود إجمالاً في العالم وفق بيانات سنة 2015؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use21-8-au-china` - أنهي دولة تتصدر الإنتاج العالمي للذهب وبكام طن سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use21-9-au-jewelry` - كام في المية من استهلاك الذهب المنتج حديثاً بيروح لصناعة الحلي؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use21-10-wa-oceans` - مياه البحار والمحيطات بتمثل كام من الماء على الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use21-11-wa-fresh` - نسبة الماء العذب من الماء الموجود على الأرض كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use21-12-wa-formula` - الصيغة الكيميائية لجزيء الماء إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use21-13-ni-length` - طول نهر النيل كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use21-14-ni-egypt` - مصر بتعتمد على النيل في كام في المية من مياه الري والشرب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use21-15-ni-blue` - النيل الأزرق بيحتوي على كام من المياه والطمي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use21-16-ni-countries` - حوض نهر النيل بيغطي كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use21-17-sa-area` - مساحة الصحراء الكبرى كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use21-18-sa-second` - الصحراء الكبرى تاني أكبر صحراء في العالم بعد أنهي صحراء؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use21-19-te-height` - شجرة الشاي بتنمو في موطنها لارتفاع كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use21-20-te-farm` - طول شجيرات الشاي في المزارع بيبقى كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use21-21-te-1834` - أنهي شركة احتكرت توريد الشاي لبريطانيا وحتى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use21-22-ho-cave` - أقدم رسوم الكهوف عن إنتاج العسل في كهوف العنكبوت بإسبانيا عمرها كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B3%D9%84
+- `use21-23-ho-spoon` - ملعقة طعام عسل قياسية (15 مل) بتدي طاقة تعادل كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B3%D9%84
+- `use21-24-ol-oleic` - حمض الأوليك بيمثل كام في المية من زيت الزيتون؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AA_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86
+- `use21-25-ol-evoo` - زيت الزيتون البكر الممتاز لازم نسبة الحموضة الحرة فيه متتجاوزش كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AA_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86
+- `use21-26-li-forms` - أشكال البرق الظاهرية عددها حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82
+- `use21-27-dn-coding` - كمية الدنا المشفر للبروتين لدى الإنسان بتتجاوزش كام من إجمالي الدنا؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B6_%D9%86%D9%88%D9%88%D9%8A_%D8%B1%D9%8A%D8%A8%D9%88%D8%B2%D9%8A_%D9%85%D9%86%D9%82%D9%88%D8%B5_%D8%A7%D9%84%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-28-dn-repeats` - كام في المية من الدنا عبارة عن تسلسلات متكررة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B6_%D9%86%D9%88%D9%88%D9%8A_%D8%B1%D9%8A%D8%A8%D9%88%D8%B2%D9%8A_%D9%85%D9%86%D9%82%D9%88%D8%B5_%D8%A7%D9%84%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-29-dn-miescher` - مين استخلص الدنا أول مرة سنة 1869؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B6_%D9%86%D9%88%D9%88%D9%8A_%D8%B1%D9%8A%D8%A8%D9%88%D8%B2%D9%8A_%D9%85%D9%86%D9%82%D9%88%D8%B5_%D8%A7%D9%84%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use21-30-gl-silica` - زجاج صودا الجير بيتكون من كام في المية سيليكا؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use21-31-co-share` - محصول القطن بيبلغ كام من مقدار مجموع المحاصيل المختلفة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use21-32-nt-atmosphere` - غاز النيتروجين بيشكل كام من الغلاف الجوي للأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use21-33-hy-universe` - الهيدروجين بيشكل كام من حجم الكون؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use21-34-he-universe` - الهيليوم بيشكل كام من الكون بالنسبة لكتلة العناصر؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%84%D9%8A%D9%88%D9%85
+- `use21-35-hg-liquid` - كثافة الزئبق في الظروف القياسية كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A6%D8%A8%D9%82
+- `use21-36-cu-first` - أول فلز قدر الإنسان يصهره ويسبكه في قوالب كان إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use21-37-cu-bronze` - البرونز بينتج من سبك النحاس مع إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use21-38-al-oersted` - مين أعلن اكتشاف الألومنيوم سنة 1825؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
+- `use21-39-al-bauxite` - إنتاج البوكسيت عالمياً سنة 2016 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
+- `use21-40-cb-c14` - أنهي نظير للكربون بيستخدم في التأريخ الإشعاعي؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A8%D9%88%D9%86
