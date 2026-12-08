@@ -1866,3 +1866,64 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
 - `use32-28-mutanabbi-326` - تراث المتنبي الشعري بلغ قرابة كام قصيدة؟  
   https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
+
+## Batch use33 (28 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use33-1-qarawiyyin-859` - بناء جامع القرويين بدأ في 30 نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use33-2-qarawiyyin-fatima` - مين اللي شيدت جامع القرويين؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use33-3-qarawiyyin-3000` - الأمراء الزناتيون ضافوا كام متر مربع للمسجد؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use33-4-aleppo-pop-2004` - عدد سكان محافظة حلب حسب تقديرات 2004 فاق كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D8%A8
+- `use33-5-aleppo-damascus-310` - حلب بتبعد عن دمشق كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D8%A8
+- `use33-6-aleppo-suez-1869` - افتتاح قناة السويس كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D8%A8
+- `use33-7-dar-alhikma-1004` - دار الحكمة أسسها الحاكم بأمر الله سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+- `use33-8-dar-alhikma-volumes` - دار الحكمة حوت كام مجلد؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+- `use33-9-dar-alhikma-math-6500` - عدد المخطوطات في الرياضيات بدار الحكمة كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+- `use33-10-bayt-hikma-656` - بيت الحكمة في بغداد اتدمر بعد الغزو المغولي سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+- `use33-11-damascus-635` - دمشق بقت عاصمة منطقة سوريا من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use33-12-damascus-pop-2013` - عدد سكان دمشق حسب إحصاءات 2013 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use33-13-damascus-2010` - دمشق اعتبرت واحدة من أفضل المقاصد السياحية في العالم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use33-14-granada-738` - غرناطة موجودة على ارتفاع متوسط كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use33-15-granada-1996` - بطولة العالم للتزلج اتعملت قرب غرناطة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use33-16-granada-pop-2005` - عدد سكان مدينة غرناطة سنة 2005 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use33-17-fes-pop-2024` - عدد سكان فاس حسب إحصاء 2024 كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use33-18-fes-founded-789` - مدينة فاس اتأسست سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use33-19-fes-jadid-1276` - فاس الجديد اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use33-22-dome-rock-height-15` - الصخرة بترتفع نحو كام متر عن أرضية البناء؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9
+- `use33-23-cordoba-pop-2011` - عدد سكان قرطبة حوالي كام حسب تعداد 2011؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use33-24-cordoba-latitude-38` - قرطبة بتقع على دائرة عرض كام شمال خط الاستواء؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use33-25-alhambra-built` - قصر الحمراء اتبنى بين كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use33-26-alhambra-madrid-430` - قصر الحمراء بيبعد عن مدريد كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use33-27-alhambra-150years` - بناء قصر الحمراء استغرق أكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use33-28-marrakesh-pop-2024` - عدد سكان مراكش حسب إحصاء 2024 كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%A7%D9%83%D8%B4
+- `use33-31-cathedral-784` - عبد الرحمن الأول أمر بتحويل الكنيسة لمسجد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D9%82%D8%B1%D8%B7%D8%A8%D8%A9_%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D9%87%D8%A7
+- `use33-32-cathedral-1236` - قرطبة رجعت للحكم المسيحي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D9%82%D8%B1%D8%B7%D8%A8%D8%A9_%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D9%87%D8%A7
