@@ -2661,3 +2661,165 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A
 - `use47-20-vulture-largest-raptors` - النسور هي أكبر الطيور؟  
   https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%B1
+
+## Batch use48 (17 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use48-1-rice-half-asia` - الأرز الغذاء الرئيسي لأكتر من نص سكان العالم، وخاصة في قارة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B2
+- `use48-2-apple-3-12` - طول شجرة التفاح يتراوح من 3 لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%A7%D8%AD
+- `use48-3-grape-300` - عنقود العنب بيحتوي عادة من 6 لـ كام ثمرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8
+- `use48-4-tea-9m` - شجرة الشاي بتنمو في موطنها لارتفاع كام أمتار؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use48-5-tea-90-150` - في المزارع بيقلم الشاي لطول من 90 لـ كام سم؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use48-6-potato-fourth` - البطاطا مصنفة في المركز الكام من حيث الأهمية بعد القمح والأرز والذرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7
+- `use48-7-potato-four-centuries` - البطاطا دخلت الأنديز من أكتر من كام قرن؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7
+- `use48-8-cucumber-depth-18` - الخيار بيتغرس على عمق يتراوح بين 12 و كام ملم؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%A7%D8%B1
+- `use48-9-cucumber-80-100` - مكث الخيار بيقدر بين 80 و كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%A7%D8%B1
+- `use48-10-onion-third-type` - النوع الثالث من البصل اللي ظهر حديثًا هو البصل الأبيض؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B5%D9%84
+- `use48-11-onion-sulfur` - رائحة البصل النفاذة بترجع لكثرة المواد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B5%D9%84
+- `use48-12-tomato-aztec` - تسمية الطماطم جاية من لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%85%D8%A7%D8%B7%D9%85
+- `use48-13-wheat-rice-maize` - القمح الغذاء الرئيسي لكثير من شعوب العالم، وما بينافسه غير الذرة و؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%AD
+- `use48-14-garlic-cloves` - بصلة الثوم تحت الأرض بتتكون من عدة؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D9%85
+- `use48-15-coffee-three-drinks` - القهوة واحدة من أكتر كام مشروب شعبية في العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%87%D9%88%D8%A9
+- `use48-16-coffee-caffeine` - القهوة فيها مادة منبهة اسمها؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%87%D9%88%D8%A9
+- `use48-17-olive-evergreen` - شجرة الزيتون من النباتات الزيتية؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AA%D9%88%D9%86
+
+## Batch use49 (16 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use49-1-apollo11-1969` - أبولو 11 هبطت على القمر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88%D9%84%D9%88_11
+- `use49-3-eiffel-1889` - برج إيفل اتفتح للجماهير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use49-4-burj-829` - ارتفاع برج خليفة الإجمالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use49-5-burj-2004` - بناء برج خليفة بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use49-6-panama-1914` - قناة بنما اكتمل شقها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use49-7-panama-8370` - قناة بنما قصرت رحلة نيويورك-سان فرانسيسكو لأقل من كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use49-8-panama-20900` - قبل قناة بنما كانت الرحلة حوالين أمريكا الجنوبية حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use49-9-sputnik-1957` - سبوتنك 1 أُطلق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use49-10-sputnik-58cm` - قطر بدن سبوتنك 1 كان كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use49-11-sputnik-3-weeks` - سبوتنك 1 فضل يعمل كام أسبوع لحد ما بطارياته نفدت؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use49-13-hsr-usa-145` - في أمريكا تعريف القطار فائق السرعة بيبدأ من كام كم/ساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A9_%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9_%D9%81%D8%A7%D8%A6%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%B1%D8%B9%D8%A9
+- `use49-14-jet-15000` - الطائرة النفاثة بتوصل لارتفاع من 10,000 لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9_%D9%86%D9%81%D8%A7%D8%AB%D8%A9
+- `use49-15-titanic-1912` - أول إبحار لتيتانيك كان في 10 أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D8%B1_%D8%A5%D9%85_%D8%A5%D8%B3_%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%83
+- `use49-17-iss-five-agencies` - محطة الفضاء الدولية مشروع بيضم كام وكالة فضاء؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use49-18-tunnel-width` - النفق طوله أكبر من ضعف؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82
+- `use49-19-boeing747-2023` - بوينغ 747 اتصنعت بين 1968 و سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_747
+
+## Batch use50 (13 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use50-2-piano-1700` - البيانو اخترعه الإيطالي بارتولوميو كريستوفوري حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D9%88
+- `use50-3-oud-14` - العود بيحوي على 12 أو كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use50-4-oud-7-tracks` - أوتار العود بتتجمع في 6 أو كام مسار؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use50-5-oud-octaves` - مجال العود الصوتي حوالي الأوكتافين و؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use50-6-violin-4-strings` - الكمان آلة وترية بكام وتر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D8%A7%D9%86
+- `use50-7-tabla-2-drums` - الطبلة بتتكون من كام طبل صغير؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D9%84%D8%A9
+- `use50-8-cairo-film-fest-1976` - مهرجان القاهرة السينمائي الدولي اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use50-9-cannes-1946` - مهرجان كان السينمائي اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A
+- `use50-10-cannes-may` - مهرجان كان بيقام عادة في شهر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A
+- `use50-13-abdelhalim-1977` - عبد الحليم حافظ اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%85_%D8%AD%D8%A7%D9%81%D8%B8
+- `use50-16-wahhab-1991` - محمد عبد الوهاب اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8
+- `use50-17-wahhab-1917` - محمد عبد الوهاب بدأ حياته الفنية في فرقة فوزي الجزايرلي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8
+- `use50-18-wahhab-radio-1934` - محمد عبد الوهاب بدأ العمل في الإذاعة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%A8
+
+## Batch use51 (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use51-1-istanbul-15m` - عدد سكان إسطنبول أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use51-2-istanbul-19pct` - سكان إسطنبول بيشكلوا كام % من سكان تركيا؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use51-3-brazil-85` - مساحة البرازيل كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use51-4-brazil-213m` - عدد سكان البرازيل أكتر من كام مليون شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use51-6-riyadh-pop` - عدد سكان الرياض حسب تعداد 2022 كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6
+- `use51-7-china-174pct` - سكان الصين بيمثلوا كام % من سكان العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use51-9-mexico-area` - مساحة المكسيك تقريبًا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use51-10-india-1410m` - عدد سكان الهند أكتر من كام مليار إنسان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use51-11-india-largest-pop` - أكبر دولة في العالم من حيث عدد السكان من 2023 هي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use51-12-usa-50-states` - الولايات المتحدة بتضم كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use51-13-paris-2010-pop` - عدد سكان باريس سنة 2010 كان كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use51-14-beijing-22m` - عدد سكان بكين كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D9%8A%D9%86
+- `use51-15-beijing-16-districts` - بكين بتضم كام منطقة حضرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D9%8A%D9%86
+- `use51-16-tokyo-1868` - طوكيو عاصمة اليابان من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use51-17-tokyo-14m` - عدد سكان طوكيو تجاوز كام مليون نسمة في 2023؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use51-18-london-84` - عدد سكان لندن حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use51-19-london-1965` - التقسيم الإداري الحالي للندن اتأسس في 1 أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use51-20-moscow-13m` - عدد سكان موسكو داخل حدود المدينة أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use51-21-canada-3-territories` - كندا بتتألف من 10 مقاطعات و كام إقليم؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
+- `use51-22-canada-2nd-area` - كندا هي البلد الكام عالميًا من حيث المساحة الكلية؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
+- `use51-23-nigeria-36-states` - نيجيريا جمهورية اتحادية بتضم كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use51-24-delhi-1484` - مساحة إقليم دلهي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%87%D9%8A
+- `use51-25-russia-85` - روسيا بتضم كام كيان اتحادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7
+- `use51-26-newyork-5-boroughs` - مدينة نيويورك بتتألف من كام حي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use51-27-australia-canberra` - عاصمة أستراليا هي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7
