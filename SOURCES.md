@@ -1144,3 +1144,92 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%AC%D9%88%D8%A8%D9%8A
 - `use24-39-volga-length` - طول نهر الفولغا كام كيلومتر؟  
   https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%BA%D8%A7
+
+## Batch use25 (42 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use25-1-athens-history` - تاريخ أثينا المسجل بيمتد لأكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7
+- `use25-2-athens-pop` - عدد سكان بلدية أثينا حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7
+- `use25-3-athens-suburbs` - عدد سكان أثينا مع ضواحيها حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7
+- `use25-4-athens-parnitha` - ارتفاع جبل بارنيثاس قرب أثينا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7
+- `use25-5-amsterdam-city` - عدد سكان أمستردام داخل نطاقها الإداري أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85
+- `use25-6-amsterdam-metro` - عدد سكان منطقة أمستردام الكبرى كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85
+- `use25-7-amsterdam-randstad` - عدد سكان راندستاد حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85
+- `use25-8-amsterdam-canals` - قنوات أمستردام اتضافت لمواقع التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85
+- `use25-9-oslo-pop-2022` - عدد سكان بلدية أوسلو سنة 2022 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B3%D9%84%D9%88
+- `use25-10-oslo-founded-1040` - أوسلو اتشكلت كمدينة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B3%D9%84%D9%88
+- `use25-11-oslo-capital-1300` - أوسلو بقت عاصمة حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B3%D9%84%D9%88
+- `use25-12-algiers-pop` - عدد سكان مدينة الجزائر (العاصمة) كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29
+- `use25-13-algiers-casbah` - القصبة في الجزائر على تلة ارتفاعها كام متر فوق سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29
+- `use25-14-riyadh-elevation` - الرياض على ارتفاع كام متر فوق سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6
+- `use25-15-riyadh-pop-2022` - عدد سكان الرياض حسب تعداد السعودية 2022 كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6
+- `use25-16-riyadh-area` - مساحة الرياض وصلت لكام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6
+- `use25-17-medina-distance-mecca` - المدينة المنورة بتبعد عن مكة حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use25-18-medina-pop` - عدد سكان المدينة المنورة حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use25-19-brussels-municipalities` - إقليم بروكسل العاصمة بيضم كام بلدية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%84
+- `use25-20-brussels-area` - مساحة إقليم بروكسل كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%84
+- `use25-21-brussels-pop` - عدد سكان بروكسل أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%83%D8%B3%D9%84
+- `use25-22-baghdad-pop-2016` - عدد سكان بغداد سنة 2016 كان حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use25-23-baghdad-world-rank` - بغداد بتيجي في المرتبة الكام عالمياً من حيث عدد السكان؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use25-24-baghdad-1258` - سنة كام غزا المغول والتتار بغداد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use25-25-beirut-pop-2007` - عدد سكان بيروت حسب إحصائية 2007 كان بيتعدى كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%B1%D9%88%D8%AA
+- `use25-26-tunis-pop-2014` - عدد سكان مدينة تونس سنة 2014 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29
+- `use25-27-tunis-unesco-2017` - مدينة تونس اتسجلت في قائمة اليونسكو للمدن المبدعة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29
+- `use25-28-jeddah-distance-riyadh` - جدة بتبعد عن الرياض كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%AF%D8%A9
+- `use25-29-jeddah-pop-2021` - عدد سكان جدة سنة 2021 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%AF%D8%A9
+- `use25-30-jeddah-corniche` - كورنيش جدة بيمتد بطول أكتر من كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%AF%D8%A9
+- `use25-31-jeddah-fountain` - نافورة الملك فهد في جدة بترتفع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%AF%D8%A9
+- `use25-32-damascus-capital-635` - دمشق بقت عاصمة منطقة سوريا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use25-33-damascus-pop-2013` - عدد سكان دمشق سنة 2013 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use25-34-stockholm-founded-1252` - ستوكهولم اتأسست كمدينة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%83%D9%87%D9%88%D9%84%D9%85
+- `use25-35-stockholm-urban` - عدد سكان ستوكهولم في المناطق الحضرية كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%83%D9%87%D9%88%D9%84%D9%85
+- `use25-36-vienna-pop` - عدد سكان فيينا حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%8A%D9%86%D8%A7
+- `use25-37-copenhagen-urban` - عدد سكان منطقة كوبنهاغن الحضرية كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D9%86%D9%87%D8%A7%D8%BA%D9%86
+- `use25-38-copenhagen-university-1479` - جامعة كوبنهاغن اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D9%86%D9%87%D8%A7%D8%BA%D9%86
+- `use25-39-lisbon-capital-1256` - لشبونة بقت عاصمة البرتغال سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B4%D8%A8%D9%88%D9%86%D8%A9
+- `use25-40-lisbon-pop` - عدد سكان لشبونة داخل حدودها الإدارية كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B4%D8%A8%D9%88%D9%86%D8%A9
+- `use25-41-lisbon-area` - مساحة لشبونة الإدارية كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B4%D8%A8%D9%88%D9%86%D8%A9
+- `use25-42-mecca-distance-jeddah` - مكة بتبعد عن جدة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
