@@ -3893,3 +3893,85 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
 - `use79-31-suez-1798` - فكرة إنشاء قناة السويس بدأت سنة كام مع الحملة الفرنسية؟  
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+
+## معلومات مفيدة (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use80-2-battuta-27` - رحلة ابن بطوطة استغرقت كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use80-3-battuta-121k` - ابن بطوطة قطع أكتر من كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use80-4-battuta-book` - اسم كتاب رحلة ابن بطوطة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use80-6-sina-200` - ابن سينا ألّف كام كتاب؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use80-8-andalus-1492` - غرناطة استسلمت سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use80-9-andalus-last` - مين آخر أمير لغرناطة سلّمها للملكين الكاثوليكيين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use80-10-abbasid-750` - الدولة العباسية قامت سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use80-11-abbasid-762` - بغداد اتأسست سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use80-12-abbasid-1258` - بغداد سقطت في إيد هولاكو سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use80-13-abbasid-767` - الخلافة العباسية استمرت حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use80-14-abbasid-first` - أول خليفة عباسي كان مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use80-15-cairo-21m` - عدد سكان القاهرة الكبرى حسب إحصائيات 2021 كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use80-16-cairo-20pct` - القاهرة الكبرى بتمثل كام في المية من سكان مصر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use80-17-cairo-641` - عمرو بن العاص بنى الفسطاط سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use80-18-cairo-37` - القاهرة بتتقسم لكام حي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use80-19-wisdom-32` - بيت الحكمة مر عليه كام خليفة عباسي من إنشائه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9
+- `use80-20-saladin-1138` - صلاح الدين الأيوبي اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use80-21-hattin-1187` - معركة حطين كانت سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AD%D8%B7%D9%8A%D9%86
+- `use80-22-hattin-winner` - معركة حطين انتهت بانتصار مين؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AD%D8%B7%D9%8A%D9%86
+- `use80-24-constantinople-1453` - فتح القسطنطينية كان سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D9%82%D8%B3%D8%B7%D9%86%D8%B7%D9%8A%D9%86%D9%8A%D8%A9
+- `use80-25-constantinople-1500` - الإمبراطورية البيزنطية صمدت طيلة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D9%82%D8%B3%D8%B7%D9%86%D8%B7%D9%8A%D9%86%D9%8A%D8%A9
+- `use80-27-khwarizmi-book` - أشهر كتب الخوارزمي اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use80-28-khwarizmi-1145` - كتاب الجبر الخوارزمي اترجم للاتينية حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+
+## معلومات مفيدة (13 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use81-2-oxygen-2094` - الأكسجين بيشكل كام في المية من الغلاف الجوي للأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use81-3-oxygen-most` - أكتر عنصر وفرة في القشرة الأرضية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use81-5-iron-321` - الحديد بيشكل كام في المية من كتلة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use81-6-iron-4g` - جسم الإنسان البالغ فيه حوالي كام جرام حديد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use81-8-mercury-freeze` - الزئبق بيتجمد عند كام درجة مئوية تحت الصفر؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A6%D8%A8%D9%82
+- `use81-9-mercury-liquid` - الزئبق في الظروف العادية بيكون إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A6%D8%A8%D9%82
+- `use81-11-aluminium-8pct` - الألومنيوم بيشكل كام في المية من كتلة سطح الأرض الصلب؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
+- `use81-13-aluminium-115` - إنتاج الألومنيوم العالمي سنة 2016 كان حوالي كام مليون طن؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
+- `use81-14-copper-29` - العدد الذري للنحاس كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use81-15-copper-bronze` - سبك النحاس مع القصدير أدى لسبيكة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use81-16-salt-35` - مياه المحيط فيها حوالي كام جرام ملح لكل لتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use81-17-salt-200m` - الإنتاج السنوي للملح في العالم حوالي كام مليون طن؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use81-18-salt-8000` - معالجة الملح بترجع لـ كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
