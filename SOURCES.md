@@ -3223,3 +3223,183 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
 - `use63-25-athletics-1983` - أول دورة لبطولة العالم لألعاب القوى كانت سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D9%82%D9%88%D9%89
+
+## معلومات مفيدة (15 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use64-1-camel-94` - الجمل العربي بيشكل كام من أعداد الجمال في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use64-3-gorilla-dna-99` - الحمض النووي للغوريلا بيتشابه مع الإنسان من 95 لـ كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use64-4-gorilla-height-18` - ارتفاع الغوريلا بيوصل ما بين 1.25 و كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use64-5-gorilla-life-40` - الغوريلا بتعيش في البرية من 35 لـ كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use64-6-cheetah-120` - سرعة الفهد بتوصل لكام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF
+- `use64-7-cheetah-3s` - الفهد بيوصل لسرعة 103 كيلومترات في الساعة من الصفر خلال كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF
+- `use64-8-cat-60-breeds` - اتحدد لحد دلوقتي حوالي كام سلالة قطط؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use64-9-cat-7500` - استئناس القطط بدأ في الشرق الأدنى منذ حوالي كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use64-10-cat-us-95m` - في 2017 كان عدد القطط المنزلية في أمريكا كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use64-12-kangaroo-428m` - الحكومة الأسترالية قدرت إن حوالي كام مليون كنغر كانوا عايشين سنة 2019؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use64-13-lion-250` - كتلة ذكور الأسود الكبيرة بتفوق كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use64-14-lioness-14` - اللبؤات في المناطق المحمية ممكن توصل لعمر ما بين 12 و كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use64-15-polarbear-680` - وزن ذكر الدب القطبي البالغ بيوصل ما بين 400 و كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A
+- `use64-19-elephant-7000` - ذكور الفيلة الأفريقية ممكن تزن كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84
+- `use64-20-elephant-70` - الفيلة بتعيش حوالي كام سنة في البرية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84
+
+## معلومات مفيدة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use65-1-petra-312` - البتراء اتأسست حوالي سنة كام ق.م؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1
+- `use65-2-petra-1812` - يوهان لودفيغ بركهارت أعاد اكتشاف البتراء سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1
+- `use65-3-petra-unesco-1985` - البتراء اتدرجت على لائحة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1
+- `use65-4-babylon-200000` - بابل كانت أول مدينة يوصل عدد سكانها لـ كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84
+- `use65-5-babylon-85` - بابل تبعد عن بغداد حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84
+- `use65-6-maya-44-languages` - من لهجات المايا اتولد حوالي كام لغة ماياوية مختلفة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7
+- `use65-7-maya-3000` - حضارة المايا بيقدر تاريخها بحوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7
+- `use65-8-rome-753` - تاريخ تأسيس روما بيُحدد تقليديًا بعام كام ق.م؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use65-9-rome-476` - الإمبراطورية الرومانية استمرت من 27 ق.م لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use65-10-rome-117` - في أوج قوتها سنة كام ميلادية سيطرت الإمبراطورية الرومانية على رقعة شاسعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use65-11-stonehenge-4m` - ارتفاع شواهد ستونهنج حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+- `use65-12-stonehenge-2000bc` - علماء الآثار بيعتقدوا إن ستونهنج اتبنى بين 3000 و كام ق.م؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+- `use65-14-greatwall-2000` - بناء سور الصين العظيم بدأ قبل أكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use65-15-carthage-640` - مساحة منطقة قرطاج كام هكتار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A7%D8%AC
+- `use65-16-machu-2340` - ماتشو بيتشو بتقع على ارتفاع كام متر فوق سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AA%D8%B4%D9%88_%D8%A8%D9%8A%D8%AA%D8%B4%D9%88
+- `use65-17-machu-1983` - اليونسكو صنفت ماتشو بيتشو في قائمة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AA%D8%B4%D9%88_%D8%A8%D9%8A%D8%AA%D8%B4%D9%88
+- `use65-18-alexlibrary-48bc` - مكتبة الإسكندرية القديمة اتدمرت في حريق سنة كام ق.م؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use65-20-giza-2500bc` - أهرامات الجيزة اتبنت بين حوالي 2600 و كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9
+- `use65-21-giza-9km` - مجمع أهرامات الجيزة بيبعد حوالي كام كيلومتر غرب نهر النيل؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9
+- `use65-22-greece-323bc` - الإسكندر الأكبر اتوفى سنة كام ق.م؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use65-23-ziggurat-28` - عدد الزقورات في العراق كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%82%D9%88%D8%B1%D8%A9
+- `use65-24-viking-1066` - عصر الفايكنغ انتهى بمعركة جسر ستامفورد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%8A%D9%83%D9%86%D8%AC
+- `use65-25-colosseum-80` - الكولوسيوم اكتمل بناؤه بشكل أساسي سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3%D9%8A%D9%88%D9%85
+- `use65-26-colosseum-80000` - سعة مدرجات الكولوسيوم بتتراوح ما بين 50,000 و كام شخص؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3%D9%8A%D9%88%D9%85
+- `use65-27-colosseum-100days` - مراسم افتتاح الكولوسيوم استمرت كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3%D9%8A%D9%88%D9%85
+
+## معلومات مفيدة (28 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use66-1-andalus-1492` - الأندلس فضلت تحت الحكم الإسلامي من سنة 711م لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use66-2-andalus-cordoba-179` - إمارة قرطبة دامت كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use66-3-andalus-toledo-1085` - ألفونسو السادس سيطر على طليطلة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use66-4-andalus-cordoba-1236` - قرطبة سقطت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use66-5-ussr-1922` - الاتحاد السوفيتي قام سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%B3%D9%88%D9%81%D9%8A%D8%AA%D9%8A
+- `use66-6-ussr-1991` - الاتحاد السوفيتي اتفكك سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%B3%D9%88%D9%81%D9%8A%D8%AA%D9%8A
+- `use66-7-ussr-civilwar-1921` - الحرب الأهلية الروسية دامت لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%B3%D9%88%D9%81%D9%8A%D8%AA%D9%8A
+- `use66-8-frenchrev-1799` - الثورة الفرنسية استمرت من سنة 1789 لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9
+- `use66-9-frenchrev-feudalism-1789` - نظام الإقطاع اتلغى في أغسطس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9
+- `use66-10-coldwar-1962` - أزمة الصواريخ الكوبية كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9
+- `use66-11-coldwar-1991` - انهيار الاتحاد السوفيتي سنة كام أدى لهيمنة الولايات المتحدة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9
+- `use66-13-ww1-1918` - الحرب العالمية الأولى انتهت في نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use66-14-ww1-70m` - اتجمع للحرب العالمية الأولى أكتر من كام مليون عسكري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use66-15-ww2-1939` - الحرب العالمية الثانية بدأت في سبتمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use66-16-ww2-1945` - الحرب العالمية الثانية انتهت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use66-17-ww2-100m` - شارك في الحرب العالمية الثانية أكتر من كام مليون شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use66-18-abbasid-750` - الدولة العباسية قامت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use66-19-abbasid-1258` - الدولة العباسية الفعلية انتهت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use66-20-abbasid-747` - الثورة العباسية انطلقت من خراسان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use66-21-saladin-1138` - صلاح الدين الأيوبي اتولد سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use66-22-saladin-fatimid-262` - الدولة الفاطمية استمرت كام سنة لحد ما صلاح الدين قضى عليها؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use66-24-conquest-1453` - فتح القسطنطينية حصل سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D9%82%D8%B3%D8%B7%D9%86%D8%B7%D9%8A%D9%86%D9%8A%D8%A9
+- `use66-25-conquest-55` - حصار القسطنطينية دام كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D9%82%D8%B3%D8%B7%D9%86%D8%B7%D9%8A%D9%86%D9%8A%D8%A9
+- `use66-26-conquest-1500` - الإمبراطورية الرومانية الشرقية صمدت تقريبًا كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D9%82%D8%B3%D8%B7%D9%86%D8%B7%D9%8A%D9%86%D9%8A%D8%A9
+- `use66-28-aynjalut-1260` - معركة عين جالوت وقعت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AC%D8%A7%D9%84%D9%88%D8%AA
+- `use66-29-napoleon-1821` - نابليون بونابرت اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%A8%D9%84%D9%8A%D9%88%D9%86_%D8%A8%D9%88%D9%86%D8%A7%D8%A8%D8%B1%D8%AA
+- `use66-30-harun-786` - هارون الرشيد حكم الدولة العباسية من سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%B1%D9%88%D9%86_%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF
+- `use66-32-muhammadali-1849` - محمد علي باشا اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A8%D8%A7%D8%B4%D8%A7
+
+## معلومات مفيدة (12 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use67-3-periodic-1869` - ديمتري مندلييف نشر أول جدول دوري معروف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+- `use67-4-periodic-118` - آخر عنصر اتكتشف أو اتركب عدده الذري كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+- `use67-6-iron-321` - الحديد بيشكل كام من كتلة العناصر الكيميائية في الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use67-7-iron-1500` - استخراج الحديد من خاماته بيحتاج درجات حرارة توصل لـ كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use67-9-gold-186700` - إجمالي الذهب في العالم سنة 2015 كان حوالي كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use67-10-gold-china-450` - الصين بتنتج حوالي كام طن ذهب سنويًا؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use67-11-lightspeed-299792458` - سرعة الضوء في الفراغ بتساوي كام متر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B9%D8%A9_%D8%A7%D9%84%D8%B6%D9%88%D8%A1
+- `use67-12-nuclear-14` - في 2009 شكلت الكهرباء من الطاقة النووية حوالي 13 لـ كام من إجمالي الكهرباء في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9_%D9%86%D9%88%D9%88%D9%8A%D8%A9
+- `use67-14-water-71` - الماء بيغطي كام من سطح الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use67-15-water-965` - مياه البحار والمحيطات بتمثل حوالي كام من الماء على الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use67-17-sound-20hz` - الإنسان بيسمع الصوت عند ترددات تبدأ من حوالي كام هيرتز؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
+- `use67-18-light-700` - الطول الموجي للضوء المرئي بيوصل لـ كام نانومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D8%A1

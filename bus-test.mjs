@@ -53,6 +53,18 @@ const words = (cat, index) => {
     const list = WORDS[cat]?.[key] ?? [];
     return list[index % Math.max(1, list.length)] ?? '';
 };
+
+// The room treats two answers as duplicates when they match after Arabic
+// normalization (ة/ه, أ/ا, ى/ي, diacritics), so the expectation must too.
+function normArabic(text) {
+    return String(text || '')
+        .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+        .replace(/[أإآٱ]/g, 'ا')
+        .replace(/ى/g, 'ي')
+        .replace(/ة/g, 'ه')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
 const hostAnswers = {};
 const guestAnswers = {};
 // Work out what the room should score, so the test holds whatever letter is drawn:
@@ -76,7 +88,7 @@ cats.forEach((cat, index) => {
         const guestWord = words(cat, 1);
         hostAnswers[cat] = hostWord;
         guestAnswers[cat] = guestWord;
-        const same = hostWord === guestWord;
+        const same = normArabic(hostWord) === normArabic(guestWord);
         addCell('host', same ? 5 : 10);
         addCell('guest', same ? 5 : 10);
     }
