@@ -725,3 +725,13 @@ All 32 from the Arabic Wikipedia intros of the pages below, each number read in 
 - زراعة الأسنان — https://ar.wikipedia.org/wiki/زراعة_الأسنان (1: 93–98% success after five years)
 - عدسة لاصقة — https://ar.wikipedia.org/wiki/عدسة_لاصقة (1: 125 million users worldwide)
 - الأشعة فوق البنفسجية — https://ar.wikipedia.org/wiki/الأشعة_فوق_البنفسجية (2: 100–400 nm, about 10% of the Sun's output)
+
+## Audit pass 1 — 8 Dec 2026 (batches use10-use19)
+
+Fixes applied after a check of every useful-info batch added since use10:
+
+- Reversed conversion removed: the use18 question built on the steam-engine page's line "1 كيلوواط = 0.746 HP" was wrong as stated (1 mechanical horsepower is about 745.7 W, so 0.746 kW = 1 hp and 1 kW is about 1.34 hp). The Arabic Wikipedia page states the relation backwards, so the question was dropped rather than rewritten. No other conversion question was reversed: ounce 28.3495 g, troy ounce 31.1035 g, pound 0.4536 kg, US gallon 3.78 l, imperial gallon about 4.5 l, water freezes at 32 °F and boils at 212 °F, knot 1.852 km/h (20 knots = 37 km/h), feddan about 4200 m², km² a million m² and 100 ha, one square mile 2.5899 km², litre 1000 cm³, hectare 10,000 m², metre 39.37 inches, second 1000 ms, watt-hour 3600 J.
+- Implausible figure dropped: the wool page's claim that a Merino yields "8850 km of wool a year" (the same page says a fibre grows 2 mm a day) was not usable, so that question was removed.
+- Medical advice removed: the tetanus question telling a vaccinated person when to get a booster within 24 hours of a wound was dropped as advice, not a fact. The CPR questions were rephrased to attribute the numbers to the resuscitation guidelines instead of reading as instructions.
+- Missing date added where the number only means something with it: tooth decay 3.6 billion people and 620 million children are now marked as 2016, and TB deaths as 2021.
+- Field bug fixed: 348 questions from use10-use19 had the explanation and the source URL swapped, so the site showed a raw URL as the explanation and the source link pointed at prose. Both fields were corrected on every affected question.
