@@ -3671,3 +3671,111 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86
 - `use75-16-bigben-2012` - برج الساعة اتسمى برج إليزابيث سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86
+
+## معلومات مفيدة (20 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use76-1-dollar-1792` - قانون الصك الأمريكي الصادر سنة 1792 قسّم الدولار لكام سنت؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A
+- `use76-2-dollar-1900` - أول قانون لمقياس الذهب ربط الدولار بالذهب وحده سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A
+- `use76-3-dollar-1971` - سنة كام اتلغت كل روابط الدولار بالذهب؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A
+- `use76-4-dollar-1934` - في 1934 سعر الدولار قدام الأونصة اترفع لكام دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A
+- `use76-5-euro-20` - اليورو العملة الرسمية لكام دولة من الـ27 دولة العضو في الاتحاد الأوروبي؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%88
+- `use76-6-euro-343` - منطقة اليورو بتضم كام مليون مواطن تقريبًا حسب إحصاءات 2019؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%88
+- `use76-8-euro-madrid` - اسم اليورو اتعتمد رسميًا سنة 1995 في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%88
+- `use76-9-euro-2002` - الأوراق النقدية والمعدنية لليورو دخلت التداول في أول يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%88
+- `use76-10-egp-1000` - الجنيه المصري بيساوي كام مليم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D9%8A%D9%87_%D9%85%D8%B5%D8%B1%D9%8A
+- `use76-12-egp-1836` - الجنيه المصري اتصك واتطرح للتداول لأول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D9%8A%D9%87_%D9%85%D8%B5%D8%B1%D9%8A
+- `use76-13-aed-100` - الدرهم الإماراتي بينقسم لكام فلس؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%87%D9%85_%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A
+- `use76-14-aed-367` - الدرهم الإماراتي مربوط بالدولار بسعر ثابت حوالي كام درهم للدولار؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%87%D9%85_%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A
+- `use76-16-sar-1986` - الريال السعودي مرتبط بالدولار عند 3.75 ريال من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+- `use76-18-gold-186700` - إجمالي الذهب الموجود في العالم حوالي كام طن حسب بيانات 2015؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use76-19-gold-china` - أنهي دولة بتتصدر إنتاج الذهب العالمي؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use76-20-gold-50pct` - كام في المية من استهلاك الذهب العالمي بيروح لصناعة الحلي؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use76-21-yen-1871` - الين الياباني اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%86_%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A
+- `use76-22-yen-1882` - بنك اليابان اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%86_%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A
+- `use76-23-yen-360` - الين اتثبت على كام ين للدولار حسب نظام بريتون وودز؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%86_%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A
+- `use76-24-yen-128` - اتفاق البلازا 1985 نزّل الين لكام ين للدولار سنة 1988؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%86_%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A
+
+## معلومات مفيدة (29 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use77-1-redsea-area` - مساحة البحر الأحمر تقريبًا كام ألف كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use77-2-redsea-depth` - متوسط عمق البحر الأحمر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use77-3-redsea-width` - أوسع نقطة في البحر الأحمر عرضها كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use77-4-sahara-9m` - الصحراء الكبرى مساحتها تفوق الـ كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use77-5-sahara-biggest` - أكبر صحراء في العالم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use77-6-pacific-46` - المحيط الهادئ بيغطي كام في المية من إجمالي مساحة البحار؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use77-7-pacific-marianas` - عمق خندق ماريانا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use77-8-pacific-balboa` - أول أوروبي شاف المحيط الهادئ كان مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use77-9-pacific-1521` - ماجلان سمّى المحيط الهادئ بالاسم ده سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use77-10-volcano-500` - عدد البراكين النشطة في العالم حوالي كام بركان؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86
+- `use77-11-volcano-ring` - تلات تربع البراكين النشطة في العالم موجودة فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86
+- `use77-12-volcano-aconcagua` - أعلى جبل نشط في القارة الأمريكية اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86
+- `use77-13-niagara-56` - أعلى ارتفاع لشلالات نياجارا في الجانب الأمريكي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use77-14-niagara-305` - عرض الشلالات الأمريكية في نياجارا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use77-15-niagara-26m` - كام مليون سايح بيزور شلالات نياجارا سنويًا؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use77-16-niagara-10000` - عمر شلالات نياجارا حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use77-18-nile-97` - مصر بتعتمد على النيل في حوالي كام في المية من مياه الري والشرب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use77-19-nile-blue68` - النيل الأزرق بيحتوي على كام في المية من مياه النهر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use77-20-antarctica-oz` - القارة القطبية الجنوبية خامس أكبر قارة بمساحة تقارب ضعف مساحة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use77-21-antarctica-98` - الجليد بيغطي كام في المية من القارة القطبية الجنوبية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use77-22-antarctica-80` - كام في المية من احتياطيات المياه العذبة في العالم موجودة في أنتاركتيكا؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use77-23-antarctica-1820` - القارة القطبية الجنوبية اتشافت أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use77-24-antarctica-1959` - كام دولة وقعت على معاهدة القارة القطبية الجنوبية سنة 1959؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use77-25-victoria-area` - مساحة بحيرة فكتوريا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use77-26-victoria-biggest` - أكبر بحيرة في إفريقيا من حيث المساحة هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use77-27-victoria-superior` - تاني أكبر بحيرة مياه عذبة في العالم بعد فكتوريا هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use77-29-victoria-kenya` - كينيا بتشغل كام في المية من مساحة بحيرة فكتوريا؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use77-30-victoria-idrisi` - مين أول من قال إن النيل الأبيض بينبع من بحيرة فكتوريا؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use77-31-amazon-190` - أجزاء من نهر الأمازون بتتسع أكتر من كام كيلومتر في موسم الأمطار؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
