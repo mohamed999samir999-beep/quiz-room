@@ -3065,3 +3065,161 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D9%83%D8%A9_%D8%A7%D9%84%D9%82%D9%85%D8%B1
 - `use59-13-salmon-family` - سمك السلمون بينتمي لعائلة؟  
   https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%88%D9%86
+
+## معلومات مفيدة (20 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use60-1-uranus-1781` - وليام هرشل أعلن اكتشاف كوكب أورانوس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use60-2-uranus-wind-250` - سرعة الرياح على أورانوس ممكن توصل لكام متر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use60-3-earth-age-454` - الأرض تكونت منذ حوالي كام مليار سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%B6
+- `use60-5-venus-transit-2004` - عبور الزهرة اتشاهد سنة 2012، واللي قبله كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A9
+- `use60-6-sun-surface-5778` - درجة حرارة سطح الشمس بتوصل تقريبًا لكام كلفن؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use60-7-sun-mass-share` - الشمس بتشكل نسبة كام % من كتلة المجموعة الشمسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use60-8-moon-mass-81` - كتلة القمر بتساوي كام من كتلة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use60-9-moon-rocks-380` - رحلات أبولو جابت من القمر حوالي كام كيلوجرام من الصخور؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use60-10-solarsystem-46` - النظام الشمسي اتولد قبل حوالي كام مليار سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9
+- `use60-12-mars-moons` - المريخ عنده كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use60-14-jupiter-juno-2016` - مسبار جونو وصل لمدار المشتري في سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use60-15-pluto-1930` - بلوتو اكتشفه كلايد تومبو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88
+- `use60-16-asteroids-1801` - العلماء ما كانوش يعرفوا بوجود حزام الكويكبات لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use60-17-ceres-950` - قطر سيريس أكبر الكويكبات حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use60-18-saturn-61-moons` - زحل بيدور حوله كام قمر معروف؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use60-20-mercury-year-87969` - عطارد بيكمل دورته حول الشمس خلال كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use60-21-neptune-1846` - نبتون اكتشف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use60-23-halleys-76` - مذنب هالي بيرجع يظهر تاني بعد كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D9%86%D8%A8
+- `use60-24-halleys-1758` - إدموند هالي تنبأ إن مذنبه هيظهر تاني سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D9%86%D8%A8
+- `use60-25-nebula-herschel-1774` - ويليام هرشل درس النجوم بدقة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF%D9%8A%D9%85
+
+## معلومات مفيدة (16 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use61-1-deadsea-400` - منسوب شاطئ البحر الميت بيوصل لحوالي كام متر تحت مستوى سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use61-2-deadsea-34` - نسبة الأملاح في البحر الميت حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use61-3-deadsea-width-17` - عرض البحر الميت في أقصى حد بيوصل كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use61-7-niledelta-240` - دلتا النيل بتشغل مسافة كام كيلومتر على ساحل البحر المتوسط؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use61-8-niledelta-160` - طول دلتا النيل من الشمال للجنوب حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use61-11-amazon-190` - اتساع أجزاء من الأمازون ممكن يزيد عن كام كيلومتر في موسم الأمطار؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use61-12-mississippi-2340` - طول نهر المسيسيبي حوالي كام ميل؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use61-13-mississippi-32` - حوض المسيسيبي بينقل المياه من أجزاء من كام ولاية أمريكية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use61-15-nile-97` - مصر بتعتمد على النيل في حوالي كام من مياه الري والشرب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use61-16-nile-blue-68` - النيل الأزرق بيحتوي على كام من مياه النهر والطمي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use61-17-euphrates-2940` - طول نهر الفرات من منبعه في تركيا لمصبه في شط العرب حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA
+- `use61-20-victoria-82` - أعمق نقطة في بحيرة فكتوريا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use61-21-victoria-superior` - بحيرة فكتوريا تاني أكبر بحيرة مياه عذبة في العالم بعد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use61-22-everest-8848` - ارتفاع جبل إفرست حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use61-23-everest-1847` - الأوروبيين اكتشفوا جبل إفرست أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use61-24-ganges-2510` - طول نهر الكنك كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%86%D9%83
+
+## معلومات مفيدة (14 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use62-1-printing-1500-20m` - بحلول عام 1500 المطابع في أوروبا الغربية أنتجت أكتر من كام مليون مجلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use62-3-train-1789` - إنجلترا كانت أول من استخدمت السكك الحديدية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use62-4-train-speed-500` - القطارات الكهربائية بتوصل لسرعات تفوق كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use62-5-steam-86` - كام من الطاقة الكهربائية في العالم بتتولد بالتوربينات البخارية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use62-6-watt-1736` - جيمس واط مخترع المحرك البخاري اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use62-7-telegraph-1810` - صمويل مورس اخترع التلغراف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%82
+- `use62-8-telegraph-1888` - أول إبراق لاسلكي أنجزه هنريش هرتز سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%82
+- `use62-10-lilienthal-1891` - محاولات ليلينتال للطيران عام كام بتعتبر بداية الطيران المأهول؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use62-11-jet-1939` - أول طائرة نفاثة في التاريخ ظهرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use62-12-aviation-4b` - الطيران التجاري بينقل أكتر من كام مليار راكب سنويًا؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use62-13-edison-1879` - توماس إديسون ابتكر أول مصباح كهربائي عملي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use62-14-edison-40h` - أول مصباح كهربائي عملي لإديسون استمر في الإضاءة كام ساعة متواصلة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use62-15-phone-2002` - مجلس النواب الأمريكي اعترف رسميًا سنة كام إن ميوتشي أول مخترع لفكرة الهاتف؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81
+- `use62-16-phone-1889` - أنطونيو ميوتشي اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81
+
+## معلومات مفيدة (19 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use63-3-athens-1896` - أول دورة ألعاب أولمبية حديثة اتقامت في أثينا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use63-4-olympics-cancelled-1944` - الحروب العالمية أدت لإلغاء الألعاب الأولمبية سنة 1916 و1940 وسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use63-5-winter-1924` - أول دورة للألعاب الأولمبية الشتوية اتقامت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A%D8%A9
+- `use63-6-winter-1994` - بعد دورة 1992، الدورة الأولمبية الشتوية اللي بعدها اتقامت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A%D8%A9
+- `use63-7-winter-usa-4` - الألعاب الأولمبية الشتوية اتقامت في الولايات المتحدة كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A%D8%A9
+- `use63-8-ucl-1955` - دوري أبطال أوروبا بينظمه الاتحاد الأوروبي لكرة القدم من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use63-9-ucl-1993` - البطولة اتسمت بدوري أبطال أوروبا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use63-10-ucl-32` - دوري أبطال أوروبا حاليًا مكون من كام نادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use63-11-wc-1930` - كأس العالم بتتقام كل أربع سنين من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use63-12-wc-48` - في النظام الحالي لكأس العالم بيشارك كام منتخب وطني؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use63-13-wc-brazil-5` - البرازيل فازت بكأس العالم كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use63-14-football-250m` - كام مليون لاعب بيلعبوا كرة القدم في العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use63-15-football-1863` - قوانين كرة القدم اتوضعت سنة كام في إنجلترا؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use63-16-handball-7` - فريق كرة اليد بيتكون من كام لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%8A%D8%AF
+- `use63-19-marathon-1984` - ماراثون السيدات اتضاف للأولمبياد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use63-21-chess-1886` - أول بطل عالم في الشطرنج معترف به اخد اللقب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use63-22-chess-deepblue-1997` - حاسوب ديب بلو هزم جاري كاسباروف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use63-24-tabletennis-1988` - كرة الطاولة اتضافت للأولمبياد من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use63-25-athletics-1983` - أول دورة لبطولة العالم لألعاب القوى كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D9%82%D9%88%D9%89
