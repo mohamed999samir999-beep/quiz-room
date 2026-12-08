@@ -4053,3 +4053,65 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
 - `use83-31-civilization-335` - المتحف القومي للحضارة المصرية على مساحة كام فدان؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9
+
+## معلومات مفيدة (19 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use84-4-olympics-cancelled` - الأولمبياد اتلغت في سنين إيه بسبب الحروب العالمية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use84-5-olympics-14000` - أكتر من كام رياضي تنافسوا في أولمبياد 2016 و2018 مجتمعين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use84-6-olympics-200` - الأولمبياد بتشارك فيها أكتر من كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use84-7-fifa-1904` - الاتحاد الدولي لكرة القدم اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use84-8-fifa-zurich` - مقر الفيفا في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use84-9-fifa-211` - الفيفا بتضم كام اتحاد وطني لكرة القدم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use84-10-fifa-1930` - بطولة كأس العالم انطلقت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use84-11-fifa-58` - إيرادات الفيفا سنة 2022 كانت أكتر من كام مليار دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use84-12-euro-4y` - بطولة أمم أوروبا بتتقام كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A3%D9%85%D9%85_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use84-13-euro-1968` - اسم البطولة اتغير لبطولة أمم أوروبا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A3%D9%85%D9%85_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use84-14-euro-spain` - مين الفريق الوحيد اللي فاز بألقاب يورو متتالية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A3%D9%85%D9%85_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use84-15-euro-300m` - نهائي يورو 2012 اتفرج عليه كام مليون شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A3%D9%85%D9%85_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use84-16-euro-2024` - آخر نسخة من يورو 2024 اتقامت في أنهي دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A3%D9%85%D9%85_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use84-17-judo-1882` - الجودو أسسه جيغورو كانو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AF%D9%88
+- `use84-18-judo-2004` - النقطة الذهبية في الجودو استخدمت في الأولمبياد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AF%D9%88
+- `use84-20-swim-10000` - السباحة بترجع للعصر الحجري قبل أكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D8%A7%D8%AD%D8%A9
+- `use84-23-basket-3m` - السلة في كرة السلة على ارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9
+- `use84-25-marathon-1984` - الماراثون دخل الأولمبياد لفئة الإناث سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use84-26-medal-1928` - تصميم وجه الميدالية الأولمبية اتعمل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9_%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+
+## معلومات مفيدة (7 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use85-1-climate-30` - المناخ بيتحسب عادة على مدى كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%AE
+- `use85-2-climate-1948` - نظام ثورنثويت المستخدم في تصنيف المناخ بيستخدم من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%A7%D8%AE
+- `use85-3-pressure-78` - النيتروجين بيشكل كام في المية من الغلاف الجوي؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%BA%D8%B7_%D8%AC%D9%88%D9%8A
+- `use85-5-pressure-10t` - وزن عمود الهواء عند سطح البحر على مساحة متر مربع حوالي كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%BA%D8%B7_%D8%AC%D9%88%D9%8A
+- `use85-6-temp-absolute` - الصفر المطلق بيساوي كام درجة مئوية تحت الصفر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%AC%D8%A9_%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9
+- `use85-7-lightning-15` - عدد أشكال البرق الظاهرية حوالي كام شكل؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82
+- `use85-8-snow-125` - الثلج بيتكون عند التقاء تيارات باردة درجة حرارتها كام تحت الصفر؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%84%D8%AC
