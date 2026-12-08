@@ -4996,3 +4996,54 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
 - `use102-32-gagarin-12` - جاجارين طار على متن فوستوك 1 في يوم كام؟  
   https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%8A_%D8%AC%D8%A7%D8%AC%D8%A7%D8%B1%D9%8A%D9%86
+
+## معلومات مفيدة (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use103-1-frrev-1789` - الثورة الفرنسية بدأت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9
+- `use103-2-frrev-1799` - الثورة الفرنسية استمرت لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9
+- `use103-3-ww1-1914` - الحرب العالمية الأولى بدأت في 28 يوليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use103-4-ww1-1918` - الحرب العالمية الأولى خلصت في 11 نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use103-5-ww2-1939` - الحرب العالمية الثانية بدأت في 1 سبتمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use103-6-ww2-1945` - الحرب العالمية الثانية خلصت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use103-8-ottoman-1453` - العثمانيون فتحوا القسطنطينية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9
+- `use103-9-ottoman-29` - عدد الولايات العثمانية وصل لكام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9
+- `use103-10-rome-753` - تأسيس روما بيُحدد تقليدياً بعام كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use103-11-rome-117` - الإمبراطورية الرومانية وصلت أوج قوتها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use103-12-saladin-1138` - صلاح الدين الأيوبي اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use103-14-conquest-1500` - الإمبراطورية الرومانية الشرقية صمدت حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D9%82%D8%B3%D8%B7%D9%86%D8%B7%D9%8A%D9%86%D9%8A%D8%A9
+- `use103-16-muhammadali-1769` - محمد علي باشا اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A8%D8%A7%D8%B4%D8%A7
+- `use103-17-hittin-1187` - معركة حطين وقعت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AD%D8%B7%D9%8A%D9%86
+- `use103-18-napoleon-1815` - إمبراطورية نابليون سقطت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%A8%D9%84%D9%8A%D9%88%D9%86_%D8%A8%D9%88%D9%86%D8%A7%D8%A8%D8%B1%D8%AA
+- `use103-19-napoleon-1785` - نابليون تخرج من دروسه الحربية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%A8%D9%84%D9%8A%D9%88%D9%86_%D8%A8%D9%88%D9%86%D8%A7%D8%A8%D8%B1%D8%AA
+- `use103-20-ayyubid-1187` - صلاح الدين استرد بيت المقدس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A%D8%A9
+- `use103-21-fatimid-969` - الفاطميون فتحوا مصر وأسسوا القاهرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9
+- `use103-22-fatimid-1171` - الدولة الفاطمية انتهت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9
+- `use103-23-mamluk-1250` - حكم المماليك البحرية بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%88%D9%83%D9%8A%D8%A9
+- `use103-24-mamluk-1517` - حكم المماليك البرجية انتهى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%88%D9%83%D9%8A%D8%A9
+- `use103-25-greece-323` - الإسكندر الأكبر مات سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use103-26-greece-600` - العصور القديمة الكلاسيكية انتهت نحو سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
