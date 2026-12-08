@@ -5276,3 +5276,60 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D8%B2%D9%8A%D9%84%D9%86%D8%AF%D8%A7
 - `use108-28-nz-1500` - نيوزيلندا على بعد حوالي كام كيلومتر جنوب شرق أستراليا؟  
   https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D8%B2%D9%8A%D9%84%D9%86%D8%AF%D8%A7
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use109-1-hungary-93030` - مساحة المجر كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D8%B1
+- `use109-2-hungary-9584627` - عدد سكان المجر حسب إحصاء 2025 حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D8%B1
+- `use109-4-mexico-130` - عدد سكان المكسيك أكتر من كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use109-5-mexico-31` - المكسيك اتحاد بيضم كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use109-6-austria-83855` - مساحة النمسا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%85%D8%B3%D8%A7
+- `use109-7-austria-87` - عدد سكان النمسا نحو كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%85%D8%B3%D8%A7
+- `use109-8-austria-9` - النمسا بتضم كام ولاية اتحادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%85%D8%B3%D8%A7
+- `use109-9-poland-312679` - مساحة بولندا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%86%D8%AF%D8%A7
+- `use109-10-poland-38m` - عدد سكان بولندا أكتر من كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%86%D8%AF%D8%A7
+- `use109-11-poland-966` - المؤرخين بيرجحوا تأريخ إقامة الدولة البولندية لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%86%D8%AF%D8%A7
+- `use109-12-turkey-1071` - معركة ملاذكرد كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7
+- `use109-13-turkey-1243` - الغزو المغولي لسلطنة سلاجقة الروم كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7
+- `use109-14-chile-4828` - سواحل تشيلي على المحيط الهادئ بتمتد مسافة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%8A%D9%84%D9%8A
+- `use109-15-chile-756626` - مساحة تشيلي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%8A%D9%84%D9%8A
+- `use109-16-chile-175` - عدد سكان تشيلي حسب تعداد 2017 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%8A%D9%84%D9%8A
+- `use109-20-romania-1918` - ترانسيلڤانيا وبوكوفينا وبيسارابيا انضموا لرومانيا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use109-21-romania-238391` - مساحة رومانيا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use109-22-romania-19535380` - عدد سكان رومانيا كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use109-23-france-686` - عدد سكان فرنسا في يناير 2025 حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%86%D8%B3%D8%A7
+- `use109-24-france-1950` - فرنسا كانت عندها تاني أكبر إمبراطورية استعمارية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%86%D8%B3%D8%A7
+- `use109-25-finland-55` - عدد سكان فنلندا حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7
+- `use109-26-finland-336` - فنلندا عندها حكومات محلية في كام بلدية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7
+- `use109-27-finland-1809` - فنلندا بقت دوقية ذاتية الحكم ضمن الإمبراطورية الروسية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7
+- `use109-30-canada-1763` - فرنسا تنازلت عن مستعمراتها في أمريكا الشمالية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
+- `use109-31-czech-78871` - مساحة جمهورية التشيك كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%83
+- `use109-32-czech-1198` - التشيك بقت مملكة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%83
