@@ -5172,3 +5172,50 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D8%AF%D8%B1
 - `use106-23-badr-13march` - غزوة بدر وقعت في 17 رمضان الموافق يوم كام؟  
   https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D8%AF%D8%B1
+
+## معلومات مفيدة (21 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use107-1-qarawiyyin-859` - جامع القرويين بنته فاطمة الفهري سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use107-2-qarawiyyin-1963` - جامعة القرويين اندمجت في نظام الجامعات الحكومية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use107-3-bologna-1088` - جامعة بولونيا اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7
+- `use107-4-bologna-100k` - عدد الطلاب المسجلين في جامعة بولونيا نحو كام طالب؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7
+- `use107-5-stanford-1885` - جامعة ستانفورد اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B3%D8%AA%D8%A7%D9%86%D9%81%D9%88%D8%B1%D8%AF
+- `use107-6-stanford-1891` - جامعة ستانفورد قبلت أول طلابها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B3%D8%AA%D8%A7%D9%86%D9%81%D9%88%D8%B1%D8%AF
+- `use107-7-cambridge-1209` - جامعة كامبريدج اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%83%D8%A7%D9%85%D8%A8%D8%B1%D9%8A%D8%AF%D8%AC
+- `use107-8-cambridge-89` - جامعة كامبريدج حصلت على كام جايزة نوبل؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%83%D8%A7%D9%85%D8%A8%D8%B1%D9%8A%D8%AF%D8%AC
+- `use107-9-harvard-1636` - جامعة هارفارد اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%87%D8%A7%D8%B1%D9%81%D8%A7%D8%B1%D8%AF
+- `use107-10-harvard-1900` - جامعة هارفارد شاركت في تأسيس رابطة الجامعات الأمريكية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%87%D8%A7%D8%B1%D9%81%D8%A7%D8%B1%D8%AF
+- `use107-11-heidelberg-1386` - جامعة هايدلبرغ اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%87%D8%A7%D9%8A%D8%AF%D9%84%D8%A8%D8%B1%D8%BA
+- `use107-12-heidelberg-1899` - جامعة هايدلبرغ بقت مختلطة تقبل الذكور والإناث سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%87%D8%A7%D9%8A%D8%AF%D9%84%D8%A8%D8%B1%D8%BA
+- `use107-14-g20-2008` - مجموعة العشرين وسعت جدول أعمالها من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86
+- `use107-15-loc-1800` - الكونجرس انتقل لواشنطن العاصمة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3
+- `use107-16-loc-6487` - مجموعة توماس جيفرسون اللي اشتروها كانت كام كتاب؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3
+- `use107-17-oic-1969` - منظمة التعاون الإسلامي اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use107-18-oic-57` - منظمة التعاون الإسلامي بتجمع كام دولة إسلامية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use107-19-asean-45` - مساحة الدول الأعضاء في آسيان كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D8%A7%D9%86
+- `use107-20-asean-673` - عدد سكان دول آسيان حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D8%A7%D9%86
+- `use107-21-mit-1861` - معهد ماساتشوستس للتقانة اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%87%D8%AF_%D9%85%D8%A7%D8%B3%D8%A7%D8%AA%D8%B4%D9%88%D8%B3%D8%AA%D8%B3_%D9%84%D9%84%D8%AA%D9%82%D8%A7%D9%86%D8%A9
+- `use107-22-mit-1916` - معهد ماساتشوستس للتقانة انتقل من بوسطن لكامبريدج سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%87%D8%AF_%D9%85%D8%A7%D8%B3%D8%A7%D8%AA%D8%B4%D9%88%D8%B3%D8%AA%D8%B3_%D9%84%D9%84%D8%AA%D9%82%D8%A7%D9%86%D8%A9
