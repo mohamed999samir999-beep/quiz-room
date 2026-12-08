@@ -2469,3 +2469,101 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
 - `use43-33-qarun-distance` - بحيرة قارون بتبعد عن نهر النيل حوالي كام كيلومتر؟  
   https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%82%D8%A7%D8%B1%D9%88%D9%86
+
+## Batch use44 (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use44-1-wc-every-4` - كأس العالم بتقام كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use44-2-wc-teams-48` - عدد المنتخبات في نظام كأس العالم الحالي كام منتخب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use44-4-olympics-every-2` - الألعاب الأولمبية بتنظم حالياً كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use44-5-fifa-1904` - الفيفا اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use44-6-fifa-members-211` - عدد الاتحادات الوطنية الأعضاء في الفيفا كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use44-7-epl-teams-20` - الدوري الإنجليزي الممتاز بيتكون من كام فريق؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A_%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2
+- `use44-8-epl-matches-380` - مجموع مباريات الدوري الإنجليزي في الموسم كام مباراة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A_%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2
+- `use44-9-epl-per-team-38` - كل فريق في الدوري الإنجليزي بيلعب كام مباراة في الموسم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A_%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2
+- `use44-11-euro-every-4` - بطولة أمم أوروبا بتقام كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A3%D9%85%D9%85_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use44-12-ucl-1955` - دوري أبطال أوروبا بيتنظم من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use44-13-ucl-viewers-100m` - نهائي دوري أبطال أوروبا بيجذب أكتر من كام مليون مشاهد؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use44-14-real-1902` - ريال مدريد اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use44-15-real-ucl-15` - ريال مدريد كسب دوري أبطال أوروبا كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use44-16-barca-1899` - نادي برشلونة اتأسس في نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9
+- `use44-18-marathon-women-1984` - الماراثون للسيدات دخل الأولمبياد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use44-19-phelps-gold-23` - مايكل فيلبس كسب كام ميدالية ذهبية أولمبية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D9%84_%D9%81%D9%8A%D9%84%D8%A8%D8%B3
+- `use44-20-bolt-100-958` - الرقم القياسي العالمي ليوسين بولت في 100 متر كان كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%8A%D9%86_%D8%A8%D9%88%D9%84%D8%AA
+- `use44-21-bolt-200-1919` - رقم يوسين بولت في 200 متر كان كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%8A%D9%86_%D8%A8%D9%88%D9%84%D8%AA
+- `use44-22-messi-ballon-8` - ميسي كسب الكرة الذهبية كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%84_%D9%85%D9%8A%D8%B3%D9%8A
+- `use44-23-football-250m` - عدد اللي بيلعبوا كرة القدم في العالم حوالي كام مليون لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use44-24-basketball-hoop-3m` - ارتفاع سلة كرة السلة حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9
+- `use44-25-basketball-five` - فريق كرة السلة بيتألف من كام لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9
+- `use44-26-football-eleven` - فريق كرة القدم بيتكون من كام لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use44-27-swimming-10000` - السباحة معروفة من العصر الحجري قبل أكتر من كام ألف سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D8%A7%D8%AD%D8%A9
+- `use44-29-egypt-first-1920` - أول مباراة لمنتخب مصر كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AA%D8%AE%D8%A8_%D9%85%D8%B5%D8%B1_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use44-30-egypt-fa-1921` - الاتحاد المصري لكرة القدم اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AA%D8%AE%D8%A8_%D9%85%D8%B5%D8%B1_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use44-32-olympics2024-aug-11` - أولمبياد باريس 2024 اتقام في الفترة من 24 يوليو لحد كام أغسطس؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%B5%D9%8A%D9%81%D9%8A%D8%A9_2024
+
+## Batch use45 (17 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use45-1-skeleton-baby-270` - عدد عظام الطفل عند الولادة كام عظمة؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%83%D9%84_%D8%B9%D8%B8%D9%85%D9%8A_%D8%A8%D8%B4%D8%B1%D9%8A
+- `use45-2-skeleton-adult-206` - عدد عظام الإنسان البالغ كام عظمة؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%83%D9%84_%D8%B9%D8%B8%D9%85%D9%8A_%D8%A8%D8%B4%D8%B1%D9%8A
+- `use45-5-plasma-55` - البلازما بتشكل كام % من سوائل الدم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85
+- `use45-6-blood-5l` - شخص كتلته 60 كجم يكون فيه حوالي كام لتر دم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85
+- `use45-7-heart-chambers-4` - قلب الإنسان بينقسم لكام حجرة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%A8
+- `use45-8-kidney-12cm` - طول الكلية حوالي كام سم؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D8%A9
+- `use45-9-kidney-fifth` - الكلى بتصفى كام حجم الدم اللي بيدخلها؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D8%A9
+- `use45-10-sound-343` - سرعة الصوت في الهواء عند 20 درجة مئوية حوالي كام متر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B9%D8%A9_%D8%A7%D9%84%D8%B5%D9%88%D8%AA
+- `use45-11-sound-km-2.92` - الصوت بيقطع كيلومتر واحد في كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B9%D8%A9_%D8%A7%D9%84%D8%B5%D9%88%D8%AA
+- `use45-12-sound-kmh-1235` - سرعة الصوت في الهواء بتساوي كام كم في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B9%D8%A9_%D8%A7%D9%84%D8%B5%D9%88%D8%AA
+- `use45-13-light-700` - الطول الموجي للضوء المرئي من 400 لـ كام نانومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D8%A1
+- `use45-14-air-nitrogen-78` - نسبة النيتروجين في الهواء حوالي كام %؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%88%D8%A7%D8%A1
+- `use45-15-air-oxygen-21` - نسبة الأوكسجين في الهواء حوالي كام %؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%88%D8%A7%D8%A1
+- `use45-16-air-argon-09` - نسبة الآرغون في الهواء حوالي كام %؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%88%D8%A7%D8%A1
+- `use45-17-air-height-880` - الهواء بيحيط بالأرض لارتفاع كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%88%D8%A7%D8%A1
+- `use45-18-periodic-noble-18` - الغازات النبيلة هي المجموعة رقم كام في الجدول الدوري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+- `use45-19-periodic-halogens-17` - الهالوجينات هي المجموعة رقم كام في الجدول الدوري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
