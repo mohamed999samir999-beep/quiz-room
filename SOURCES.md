@@ -2402,3 +2402,70 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
 - `use42-32-nearest-star-sun` - أقرب نجم للأرض هو؟  
   https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85
+
+## Batch use43 (31 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use43-1-asia-area` - مساحة قارة آسيا أكتر من كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D8%B3%D9%8A%D8%A7
+- `use43-2-asia-pop` - عدد سكان آسيا حوالي كام مليار نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D8%B3%D9%8A%D8%A7
+- `use43-3-sphinx-length` - طول تمثال أبو الهول كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use43-4-sphinx-height` - ارتفاع أبو الهول كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use43-5-redsea-area` - مساحة البحر الأحمر حوالي كام ألف كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use43-6-redsea-depth` - أقصى عمق في البحر الأحمر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use43-8-aswan-year` - بدأ تشييد السد العالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use43-9-sahara-area` - مساحة الصحراء الكبرى أكتر من كام مليون كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use43-10-atlantic-area` - مساحة المحيط الأطلسي حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use43-11-pacific-area` - مساحة المحيط الهادئ كام مليون كم²؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use43-12-mariana-depth` - عمق خندق ماريانا بيوصل لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use43-13-khufu-year` - بناء الهرم الأكبر بيرجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use43-14-khufu-height` - ارتفاع الهرم الأكبر الأصلي كان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use43-16-giza-distance` - أهرامات الجيزة بتبعد عن نهر النيل حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9
+- `use43-17-kilimanjaro-height` - أعلى قمة في جبل كليمنجارو كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%83%D9%84%D9%8A%D9%85%D9%86%D8%AC%D8%A7%D8%B1%D9%88
+- `use43-18-victoria-area` - مساحة بحيرة فكتوريا كام كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use43-19-victoria-islands` - بحيرة فكتوريا بتضم حوالي كام جزيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use43-20-amazon-width` - أجزاء من نهر الأمازون بتزيد عن كام كيلومتر وقت الأمطار؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use43-21-andes-length` - طول سلسلة جبال الأنديز حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AF%D9%8A%D8%B2
+- `use43-22-africa-area` - مساحة قارة أفريقيا كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
+- `use43-23-africa-pop` - عدد سكان أفريقيا حوالي كام مليار نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
+- `use43-24-med-area` - مساحة البحر المتوسط حوالي كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use43-25-gibraltar-width` - عرض مضيق جبل طارق حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use43-26-nile-length` - طول نهر النيل حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use43-27-nile-egypt-water` - مصر بتعتمد على النيل في حوالي كام % من مياه الري والشرب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use43-28-himalaya-everest` - أعلى قمة في الهيمالايا ارتفاعها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%85%D9%84%D8%A7%D9%8A%D8%A7
+- `use43-29-himalaya-peaks` - الهيمالايا فيها أكتر من كام جبل ارتفاعه فوق 7,200 متر؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%85%D9%84%D8%A7%D9%8A%D8%A7
+- `use43-30-suez-length` - طول قناة السويس كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use43-31-suez-days` - قناة السويس بتوفر حوالي كام يوم من وقت الرحلة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use43-32-suez-french` - فكرة إنشاء قناة السويس بدأت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use43-33-qarun-distance` - بحيرة قارون بتبعد عن نهر النيل حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%82%D8%A7%D8%B1%D9%88%D9%86
