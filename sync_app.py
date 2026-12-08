@@ -11,6 +11,9 @@ BANK = pathlib.Path('/downloads/quiz-room/questions.json')
 APP = pathlib.Path('/downloads/quiz-app-src/src/questions.ts')
 
 def lit(s):
+    s = s.replace('\r', ' ').replace('\n', ' ')
+    while '  ' in s:
+        s = s.replace('  ', ' ')
     if "'" in s or '\\' in s:
         raise SystemExit(f'refusing: quote or backslash in {s!r}')
     return "'" + s + "'"

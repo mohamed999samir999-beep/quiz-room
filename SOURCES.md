@@ -4580,3 +4580,54 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%86%D9%8A%D9%84%D8%A7
 - `use94-28-istanbul-330` - قسطنطين الكبير جعل المدينة عاصمة للإمبراطورية الرومانية سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+
+## معلومات مفيدة (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use95-3-nile-68` - النيل الأزرق بيحتوي على كام في المية من مياه النهر والطمي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use95-4-volga-3531` - طول نهر الفولجا كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%BA%D8%A7
+- `use95-5-danube-2850` - نهر الدانوب بيتدفق مسافة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D9%88%D8%A8
+- `use95-6-danube-817k` - مساحة حوض تصريف نهر الدانوب كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D9%88%D8%A8
+- `use95-7-mississippi-3766` - نهر المسيسيبي بيتدفق مسافة كام كيلومتر نحو خليج المكسيك؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use95-9-congo-4700` - طول نهر الكونغو حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88
+- `use95-10-congo-40k` - متوسط قوة تدفق مياه نهر الكونغو بيفوق كام متر مكعب في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88
+- `use95-11-amazon-190` - أجزاء من نهر الأمازون بتتسع عن كام كيلومتر وقت موسم الأمطار؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use95-12-everest-8848` - ارتفاع جبل إفرست عن سطح البحر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use95-13-everest-1865` - التسمية «إفرست» اعتمدها الغرب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use95-14-kenya-5199` - أعلى قمة في جبل كينيا (باتيان) ارتفاعها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%83%D9%8A%D9%86%D9%8A%D8%A7
+- `use95-15-kenya-3m` - جبل كينيا نشأ بعد فتح تصدع شرق إفريقيا بحوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%83%D9%8A%D9%86%D9%8A%D8%A7
+- `use95-16-sahara-9m` - مساحة الصحراء الكبرى بتفوق كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use95-17-rubk-430k` - مساحة الربع الخالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A
+- `use95-18-rubk-1931` - أول رحلة موثقة لرحالة غربي للربع الخالي كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A
+- `use95-19-caspian-371k` - مساحة بحر قزوين كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use95-20-caspian-5` - كام دولة بتطل على بحر قزوين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use95-21-dead-400` - منسوب شاطئ البحر الميت حوالي كام متر تحت مستوى سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use95-22-dead-34` - نسبة الأملاح في البحر الميت حوالي كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use95-25-pacific-169` - مساحة المحيط الهادئ كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use95-28-indian-20` - المحيط الهندي بيغطي حوالي كام في المية من المياه على سطح الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A
+- `use95-29-southpole-32` - سمك الطبقة الجليدية عند القطب الجنوبي حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B7%D8%A8_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A
+- `use95-30-northpole-73` - القطب المغناطيسي الشمالي بيقع عند خط عرض كام درجة شمالاً؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B7%D8%A8_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A
