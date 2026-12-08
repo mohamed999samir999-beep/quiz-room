@@ -2241,3 +2241,101 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%8A%D9%88%D8%B2_%28%D8%B9%D8%A7%D8%A6%D9%84%D8%A9_%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9%29
 - `use39-27-probe-accuracy-1m` - دقة تعيين مكان المسبار الفضائي بتوصل لكام متر؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%A8%D8%A7%D8%B1_%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+
+## Batch use40 (21 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use40-1-bt-1994` - تطوير البلوتوث في شركة إريكسون بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB
+- `use40-2-bt-members-30k` - مجموعة تطوير البلوتوث بتضم أكتر من كام ألف شركة عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB
+- `use40-3-google-1998` - جوجل اتأسست في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84
+- `use40-4-google-staff-2009` - عدد موظفي جوجل في 31 مارس 2009 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84
+- `use40-5-google-votes-56` - بايج وبرين بيسيطرا على كام % من قوة تصويت المساهمين؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84
+- `use40-6-ai-1956` - الذكاء الاصطناعي اتأسس تخصص أكاديمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use40-7-ai-2012` - الاهتمام بالذكاء الاصطناعي اتضاعف بعد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use40-8-ai-transformer-2017` - بنية المحوّل في الذكاء الاصطناعي ظهرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use40-9-ai-nobel-2024` - ألفا فولد خد نص جائزة نوبل في الكيمياء سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use40-10-robot-1920` - كلمة روبوت ظهرت أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%88%D8%AA
+- `use40-11-3d-2014` - تقرير المعهد الوطني للمعايير والتقنية عن التصنيع الإضافي صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF
+- `use40-12-3d-price-5000` - سعر الطابعة ثلاثية الأبعاد بيوصل لـ كام دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF
+- `use40-13-3d-1980s` - الظهور الأول لتقنية الطباعة ثلاثية الأبعاد كان في أي عقد؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF
+- `use40-14-hdd-1956` - محركات الأقراص الصلبة اتقدمت أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B5_%D8%B5%D9%84%D8%A8
+- `use40-15-hdd-sizes` - أحجام الأقراص الصلبة الحديثة الأساسية كام بوصة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B5_%D8%B5%D9%84%D8%A8
+- `use40-16-linux-super-2017` - لينكس بقى الوحيد المستعمل في أقوى 500 حاسوب فائق منذ نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%86%D9%83%D8%B3
+- `use40-17-ms-1974` - مايكروسوفت اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA
+- `use40-18-ms-revenue-2016` - عائد مايكروسوفت سنة 2016 كان أكتر من كام مليار دولار؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA
+- `use40-19-ms-gaming-2022` - قسم مايكروسوفت للألعاب اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA
+- `use40-21-wifi-speed-10` - سرعة نقل البيانات في واي فاي بتوصل لـ كام جيجابايت في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D9%8A_%D9%81%D8%A7%D9%8A
+- `use40-22-cpu-pentium-15m` - معالج بنتيوم 4 بيحتوي على كام مليون مقحل؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC_%D8%B5%D8%BA%D8%B1%D9%8A
+
+## Batch use41 (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use41-1-scorpion-2000` - عدد أنواع العقارب في العالم حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D8%B1%D8%A8
+- `use41-2-spider-types-40000` - رتبة العناكب بتشمل أكتر من كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA
+- `use41-3-spider-threads-400k` - أنثى العنكبوت بتصل خيوطها لـ كام ألف خيط؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA
+- `use41-4-spider-thread-20cm` - طول الخيط الواحد عند العنكبوت كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA
+- `use41-5-spider-morocco-500` - كام نوع عنكبوت معروف في المغرب؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA
+- `use41-6-hippo-group-40` - مجموعات أفراس النهر بتوصل حوالي كام رأس؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3_%D8%A7%D9%84%D9%86%D9%87%D8%B1
+- `use41-7-hippo-55m` - أفراس النهر انفصلت عن أقربائها من حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3_%D8%A7%D9%84%D9%86%D9%87%D8%B1
+- `use41-8-hippo-fossil-16m` - أقدم المستحثات لفرس النهر عمرها حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3_%D8%A7%D9%84%D9%86%D9%87%D8%B1
+- `use41-9-hippo-speed-30` - سرعة فرس النهر بتوصل لحدود كام ميل في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3_%D8%A7%D9%84%D9%86%D9%87%D8%B1
+- `use41-10-shark-white-6m` - القرش الأبيض الكبير ممكن يوصل طوله لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use41-11-shark-white-weight` - وزن القرش الأبيض الكبير ممكن يوصل لـ كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use41-12-shark-maturity-15` - القروش البيضاء بتوصل النضج الجنسي عند حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use41-13-shark-life-30` - أمد حياة القرش الأبيض الكبير حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use41-14-shark-decline-71` - من سنة 1970 عدد أسماك القرش انخفض بنسبة كام %؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%28%D8%B3%D9%85%D9%83%D8%A9%29
+- `use41-15-bee-species-16000` - عدد أنواع النحل المعروفة أكتر من كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D9%84
+- `use41-16-bee-social-90` - أكتر من كام % من أنواع النحل بتعيش انفرادية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D9%84
+- `use41-17-bee-size-39` - أكبر أنواع النحل القارض بيوصل طول إناثها لـ كام ملم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D9%84
+- `use41-18-ant-evolve-99` - النمل تطور من أسلاف أشباه الدبابير قبل حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use41-19-ant-types-22000` - إجمالي أنواع النمل حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use41-20-ant-biomass-25` - النمل ممكن يشكل من 15 لـ كام % من الكتلة الحيوية للطيور والثدييات البرية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use41-21-dragonfly-5680` - أنواع اليعسوب المعروفة حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D8%B9%D8%B3%D9%88%D8%A8
+- `use41-22-jellyfish-water-95` - الماء بيشكل حوالي كام % من وزن قنديل البحر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%AF%D9%8A%D9%84_%D8%A8%D8%AD%D8%B1
+- `use41-23-jellyfish-age-500m` - قنديل البحر موجود على الأرض منذ أكتر من كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%AF%D9%8A%D9%84_%D8%A8%D8%AD%D8%B1
