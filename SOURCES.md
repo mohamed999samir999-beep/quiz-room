@@ -4251,3 +4251,47 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9
 - `use87-31-cannes-1946` - مهرجان كان السينمائي بيرجع تأسيسه لسنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A
+
+## معلومات مفيدة (9 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use88-1-edu-90` - أكتر من كام في المية من أطفال سن الدراسة الابتدائية بيلتحقوا بالمدارس حاليًا؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D9%84%D9%8A%D9%85
+- `use88-2-azhar-third` - جامعة الأزهر تالت أقدم جامعة في العالم بعد الزيتونة و إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use88-3-azhar-970` - جامعة الأزهر اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use88-4-qarawiyyin-859` - جامعة القرويين بنتها السيدة فاطمة الفهري سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use88-5-qarawiyyin-1963` - جامعة القرويين اندمجت في نظام الجامعات الحكومية بالمغرب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%B1%D9%88%D9%8A%D9%8A%D9%86
+- `use88-6-univ-1088` - أول جامعة بالمعنى الحديث كانت جامعة بولونيا اللي اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9
+- `use88-7-school-35` - رياض الأطفال بتضم أطفال من عمر كام لـ كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%B1%D8%B3%D8%A9
+- `use88-8-print-dilmun` - أختام دلمون اللي في شرق الجزيرة العربية بترجع للقرن كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use88-9-print-geniza` - بعض الوثائق المطبوعة المكتشفة في جنيزة القاهرة بترجع للقرن كام الميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+
+## معلومات مفيدة (8 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use89-1-tea-9m` - شجيرة الشاي في موطنها بتنمو لارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use89-2-tea-1834` - شركة الهند الشرقية البريطانية احتكرت توريد الشاي لبريطانيا حتى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use89-3-tea-1680` - الشاي وصل للمستعمرات الأمريكية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use89-4-tea-3y` - شجيرات الشاي المستنبتة من البذور بتبدأ تنتج بعد حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use89-5-tea-50y` - شجيرات الشاي ممكن تفضل تنتج لمدة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use89-6-fish-99` - كام في المية من أنواع الأسماك الباقية بتنتمي لطائفة شعاعيات الزعانف؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D9%83
+- `use89-8-cocoa-4000` - شجرة الكاكاو بتنمو في أمريكا الجنوبية من كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
+- `use89-9-cocoa-75` - شجرة الكاكاو بتوصل لارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
