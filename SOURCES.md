@@ -4115,3 +4115,139 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82
 - `use85-8-snow-125` - الثلج بيتكون عند التقاء تيارات باردة درجة حرارتها كام تحت الصفر؟  
   https://ar.wikipedia.org/wiki/%D8%AB%D9%84%D8%AC
+
+## معلومات مفيدة (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use86-2-un-51` - عدد الدول الأعضاء في الأمم المتحدة وقت التأسيس كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use86-3-un-193` - عدد الدول الأعضاء في الأمم المتحدة بقى كام بعد انضمام جنوب السودان 2011؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use86-4-un-charter` - ميثاق الأمم المتحدة اعتُمد في 26 يونيو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use86-5-eu-27` - الاتحاد الأوروبي بيتكون من كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use86-7-eu-1992` - معاهدة ماستريخت اللي اتأسس عليها الاتحاد الأوروبي اتوقعت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use86-8-eu-euro21` - كام دولة في الاتحاد الأوروبي بتستخدم اليورو؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use86-9-eu-nobel` - الاتحاد الأوروبي خد جائزة نوبل للسلام سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use86-10-eu-brexit` - بريطانيا خرجت رسميًا من الاتحاد الأوروبي في 31 يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use86-11-nato-32` - حلف الناتو بيتكون من كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use86-13-nato-12` - عدد الدول الأصلية المؤسسة لحلف الناتو كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use86-14-nato-sweden` - السويد بقت العضو رقم كام في الناتو؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use86-15-nato-finland` - فنلندا انضمت للناتو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use86-16-nato-5pct` - قمة الناتو 2025 في لاهاي وافقت على رفع الإنفاق الدفاعي لـ كام في المية من الناتج المحلي بح  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use86-17-sc-1946` - أول جلسة لمجلس الأمن عُقدت في 17 يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%84%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9_%D9%84%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use86-18-sc-13` - بعثات حفظ السلام التابعة للأمم المتحدة في مارس 2019 كانت كام بعثة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%84%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9_%D9%84%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use86-19-icj-1945` - محكمة العدل الدولية اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use86-20-icj-15` - محكمة العدل الدولية بتتكون من كام قاضي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use86-21-icj-9y` - مدة عضوية قاضي محكمة العدل الدولية كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use86-22-wto-1995` - منظمة التجارة العالمية بدأت عملها في أول يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use86-24-wto-220` - الميزانية السنوية لمنظمة التجارة العالمية حوالي كام مليون دولار؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use86-25-who-1948` - منظمة الصحة العالمية اتأسست في 7 أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use86-26-who-194` - جمعية الصحة العالمية بتتكون من كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use86-27-who-geneva` - مقر منظمة الصحة العالمية في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use86-28-unesco-195` - اليونسكو بتتبع كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+- `use86-29-unesco-1984` - أمريكا انسحبت من اليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+- `use86-30-unesco-1997` - بريطانيا رجعت لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+- `use86-31-arableague-cairo` - المقر الدائم لجامعة الدول العربية في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use86-32-arableague-55` - الوطن العربي بيمثل كام في المية من سكان العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use86-33-arableague-area` - مجموع مساحة الدول الأعضاء في جامعة الدول العربية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use86-37-au-g20` - الاتحاد الإفريقي انضم لمجموعة العشرين كعضو رقم كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use86-38-wb-1946` - البنك الدولي بيديره رئيس و كام مدير تنفيذي اعتبارًا من 2022؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use86-39-wb-189` - عدد البلدان الأعضاء في البنك الدولي للإنشاء والتعمير كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use86-40-opec-1960` - أوبك اتأسست سنة كام في بغداد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use86-41-opec-13` - عدد الدول الأعضاء في أوبك كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use86-42-opec-vienna` - مقر أوبك في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use86-43-opec-804` - كام في المية من احتياطيات البترول المؤكدة في العالم كانت عند دول أوبك نهاية 2021؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+
+## معلومات مفيدة (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use87-1-nobel-1895` - ألفريد نوبل وقّع وصيته الخاصة بالجائزة في 27 نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-2-nobel-1901` - أول منح لجوائز نوبل كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-3-nobel-1968` - جائزة نوبل في العلوم الاقتصادية اتعملت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-4-nobel-1969` - أول جائزة في العلوم الاقتصادية اتمنحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-5-nobel-9m` - قيمة جائزة نوبل سنة 2020 كانت كام مليون كرونة سويدية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-6-nobel-597` - بين 1901 و2019 جوائز نوبل اتمنحت كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-7-nobel-23k` - ميداليات نوبل اللي قدمت قبل 1980 كانت بتتصك من ذهب عيار كام قيراط؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84
+- `use87-8-nobel-lit-1901` - جائزة نوبل في الأدب بتتمنح من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D9%86%D9%88%D8%A8%D9%84_%D9%81%D9%8A_%D8%A7%D9%84%D8%A3%D8%AF%D8%A8
+- `use87-11-oscar-3140` - عدد تماثيل الأوسكار اللي اتمنحت من 1929 كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%83%D8%A7%D8%B1
+- `use87-12-grammy-1959` - جوائز الغرامي اتعملت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%BA%D8%B1%D8%A7%D9%85%D9%8A
+- `use87-13-grammy-first` - أول احتفال بجوائز الغرامي كان في 4 مايو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%BA%D8%B1%D8%A7%D9%85%D9%8A
+- `use87-14-grammy-31` - أكبر عدد جوائز غرامي حصل عليه جورج سولتي كان كام جائزة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%BA%D8%B1%D8%A7%D9%85%D9%8A
+- `use87-15-grammy-78` - جوائز الغرامي بتتوزع على كام تصنيف؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%BA%D8%B1%D8%A7%D9%85%D9%8A
+- `use87-16-booker-50k` - قيمة جائزة بوكر كام ألف جنيه إسترليني؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A8%D9%88%D9%83%D8%B1
+- `use87-17-booker-1992` - جائزة بوكر الروسية اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A8%D9%88%D9%83%D8%B1
+- `use87-18-booker-arabic` - الجائزة العالمية للرواية العربية أُطلقت في أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A8%D9%88%D9%83%D8%B1
+- `use87-19-faisal-1977` - جائزة الملك فيصل اتأسست سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%8A%D8%B5%D9%84
+- `use87-20-faisal-1979` - أول جائزة الملك فيصل اتمنحت سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%8A%D8%B5%D9%84
+- `use87-21-faisal-308` - عدد اللي نالوا جائزة الملك فيصل حتى 2026 كام فائز؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%8A%D8%B5%D9%84
+- `use87-24-pl-1992` - الدوري الإنجليزي الممتاز اتسمى بالاسم ده سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A_%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2
+- `use87-25-ucl-1993` - دوري أبطال أوروبا اتحول لاسمه الحالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use87-26-ucl-32` - دوري الأبطال حاليًا بيتكون من كام نادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use87-27-ucl-15` - ريال مدريد فاز بدوري أبطال أوروبا كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+- `use87-28-cwc-2000` - كأس العالم للأندية اتقامت أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9
+- `use87-29-cwc-2005` - كأس العالم للأندية بتتقام كل سنة من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9
+- `use87-30-cwc-5` - ريال مدريد كسب كأس العالم للأندية كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9
+- `use87-31-cannes-1946` - مهرجان كان السينمائي بيرجع تأسيسه لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A
