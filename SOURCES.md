@@ -1805,3 +1805,64 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%86%D9%85%D8%B1
 - `use31-38-wolf-300000` - الذئاب الرمادية عاشت على الأرض من حوالي كام سنة؟  
   https://ar.wikipedia.org/wiki/%D8%B0%D8%A6%D8%A8_%D8%B1%D9%85%D8%A7%D8%AF%D9%8A
+
+## Batch use32 (28 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use32-1-shawqi-dates` - أحمد شوقي عاش من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B4%D9%88%D9%82%D9%8A
+- `use32-2-layla-1706` - أول نسخة إنجليزية من ألف ليلة وليلة صدرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81_%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D9%84%D9%8A%D9%84%D8%A9
+- `use32-3-battuta-dates` - ابن بطوطة عاش من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use32-4-battuta-725` - ابن بطوطة خرج من طنجة سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use32-5-battuta-756` - ابن بطوطة أملى أخبار رحلته في فاس سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use32-6-khaldun-dates` - ابن خلدون عاش من كام لكام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AE%D9%84%D8%AF%D9%88%D9%86
+- `use32-7-khaldun-1636` - جاكوب خوليو ألف كتاب رحلات ابن خلدون سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AE%D9%84%D8%AF%D9%88%D9%86
+- `use32-8-rushd-dates` - ابن رشد عاش من كام لكام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B1%D8%B4%D8%AF
+- `use32-9-rushd-1182` - ابن رشد تولى قضاء قرطبة سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B1%D8%B4%D8%AF
+- `use32-10-jahiz-dates` - الجاحظ عاش من كام لكام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D8%AD%D8%B8
+- `use32-11-khalil-arud` - مين واضع علم العروض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A%D8%AF%D9%8A
+- `use32-12-farabi-born` - الفارابي اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%A7%D8%A8%D9%8A
+- `use32-13-hakim-dates` - توفيق الحكيم عاش من كام لكام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%81%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D9%83%D9%8A%D9%85
+- `use32-14-hakim-paris-3` - توفيق الحكيم قعد في باريس كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%81%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D9%83%D9%8A%D9%85
+- `use32-15-cairo-univ-1908` - جامعة القاهرة اتأسست في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use32-16-cairo-univ-nobel-3` - عدد خريجي جامعة القاهرة الحائزين على جائزة نوبل كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use32-17-cairo-univ-2004` - جامعة القاهرة اتصنفت ضمن أكبر 500 جامعة عالميًا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use32-18-sibawayh-dates` - سيبويه عاش من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use32-19-taha-dates` - طه حسين عاش من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use32-20-taha-phd-1914` - طه حسين حصل على الدكتوراه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use32-21-taha-book-1926` - كتاب في الشعر الجاهلي لطه حسين صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use32-22-mahfouz-dates` - نجيب محفوظ عاش من كام لكام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use32-23-mahfouz-70` - مسيرة نجيب محفوظ الأدبية امتدت لأكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use32-24-mahfouz-30novels` - نجيب محفوظ ألف أكتر من كام رواية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use32-25-mahfouz-2004` - آخر كتاب لنجيب محفوظ صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use32-26-mutanabbi-dates` - المتنبي عاش من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
+- `use32-27-mutanabbi-9` - المتنبي نظم أول أشعاره وعمره كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
+- `use32-28-mutanabbi-326` - تراث المتنبي الشعري بلغ قرابة كام قصيدة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
