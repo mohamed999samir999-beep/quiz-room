@@ -4802,3 +4802,56 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7
 - `use98-31-ucl-1992` - البطولة بقت تسمى رسمياً دوري أبطال أوروبا من سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
+
+## معلومات مفيدة (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use99-1-qarun-50` - بحيرة قارون تبعد عن نهر النيل نحو كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%82%D8%A7%D8%B1%D9%88%D9%86
+- `use99-2-cairo-tower-1961` - بناء برج القاهرة خلص سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use99-3-cairo-tower-187` - ارتفاع برج القاهرة كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use99-4-cairo-tower-16` - برج القاهرة بيتكون من كام طابق؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use99-5-cairo-tower-45` - الرحلة جوه مصعد برج القاهرة بتستغرق كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use99-6-cairo-tower-43` - برج القاهرة أعلى من الهرم الأكبر بحوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use99-7-azhar-970` - جامعة الأزهر اتأنشئت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use99-9-cairo-univ-155` - جامعة القاهرة بيتخرج منها سنوياً أكتر من كام ألف طالب؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use99-10-pharaoh-8` - جزيرة فرعون تبعد كام كيلومتر عن طابا؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%81%D8%B1%D8%B9%D9%88%D9%86
+- `use99-11-opera-1988` - دار الأوبرا المصرية الجديدة افتتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9
+- `use99-12-opera-1971` - دار الأوبرا الخديوية احترقت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9
+- `use99-13-opera-850` - دار الأوبرا الخديوية كانت بتتسع لكام شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9
+- `use99-14-abdeen-1872` - قصر عابدين كان مقر للحكم من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86
+- `use99-15-muhammadali-1848` - إنشاء مسجد محمد علي خلص سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A
+- `use99-16-bibalex-2002` - مكتبة الإسكندرية الجديدة اتعاد إحياؤها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use99-17-bibalex-48` - المكتبة القديمة في الإسكندرية اتدمرت بحرائق سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use99-18-giza-2500` - أهرام الجيزة اتبنت بين حوالي 2600 وسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9
+- `use99-19-giza-1979` - هضبة أهرام الجيزة اتدرجت في قائمة اليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9
+- `use99-20-giza-16000` - حقول الأهرامات بتغطي مساحة كام هكتار؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9
+- `use99-21-siwa-300` - واحة سيوة تبعد حوالي كام كيلومتر عن ساحل البحر المتوسط؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%88%D8%A9
+- `use99-22-siwa-37k` - عدد سكان واحة سيوة بيقارب كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%88%D8%A9
+- `use99-23-siwa-7800` - مساحة المحمية الطبيعية في سيوة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%88%D8%A9
+- `use99-24-rasmohammed-1983` - محمية رأس محمد اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF
+- `use99-25-rasmohammed-12` - محمية رأس محمد على بعد كام كيلومتر من شرم الشيخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF
