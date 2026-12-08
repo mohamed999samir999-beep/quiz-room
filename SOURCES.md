@@ -3779,3 +3779,117 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
 - `use77-31-amazon-190` - أجزاء من نهر الأمازون بتتسع أكتر من كام كيلومتر في موسم الأمطار؟  
   https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+
+## معلومات مفيدة (30 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use78-3-sun-1496` - متوسط مسافة الشمس عن الأرض حوالي كام مليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use78-4-sun-8min` - ضوء الشمس بيوصل للأرض في قد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use78-5-sun-5778` - درجة حرارة سطح الشمس حوالي كام كلفن؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use78-6-sun-nearest` - أقرب نجم للأرض بعد الشمس إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use78-7-sun-200b` - مجرة درب التبانة فيها حوالي كام مليار نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use78-9-moon-380` - رحلات أبولو جابت كام كيلوغرام من صخور القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use78-10-moon-1972` - آخر رحلة أبولو نزلت على القمر كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use78-12-mars-228` - المريخ بيدور حوالين الشمس على مسافة حوالي كام مليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use78-13-mars-2moons` - المريخ ليه كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use78-14-mars-deimos` - اسم واحد من قمري المريخ إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use78-15-mars-8craft` - كام مركبة فضائية شغالة حاليًا عند المريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use78-16-jupiter-67` - المشتري ليه كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use78-17-jupiter-galileo` - مين اكتشف أقمار المشتري الكبيرة سنة 1610؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use78-18-jupiter-juno` - مسبار جونو وصل مدار المشتري سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use78-19-saturn-1800` - سرعة الرياح على سطح زحل حوالي كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use78-20-saturn-61` - عدد أقمار زحل المعروفة كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use78-21-saturn-8000` - قطر الإعصار اللي رصده كاسيني في قطب زحل الجنوبي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use78-22-ly-300k` - سرعة الضوء حوالي كام ألف كيلومتر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use78-23-ly-9461` - السنة الضوئية بتساوي حوالي كام تريليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use78-24-ly-centauri` - المسافة بيننا وبين نظام القنطوري الألفا حوالي كام سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use78-26-mercury-87969` - عطارد بيكمل دورته حول الشمس في كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use78-27-mercury-mariner` - أول مسبار فضائي زار كوكب عطارد كان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use78-28-neptune-1648` - نبتون بيكمل دورته حول الشمس كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use78-30-neptune-2100` - سرعة الرياح على نبتون بتوصل كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use78-32-venus-449` - متوسط حرارة سطح الزهرة كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A9
+- `use78-33-milkyway-1000` - سمك مجرة درب التبانة حوالي كام سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use78-35-hubble-1990` - تلسكوب هابل اتطلق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D9%87%D8%A7%D8%A8%D9%84_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use78-36-hubble-593` - ارتفاع مدار تلسكوب هابل فوق سطح البحر كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D9%87%D8%A7%D8%A8%D9%84_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use78-37-hubble-24` - فتحة عدسة تلسكوب هابل قدرها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D9%87%D8%A7%D8%A8%D9%84_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use78-38-hubble-1993` - مهمة الإصلاح اللي ضبطت مرآة هابل كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D9%87%D8%A7%D8%A8%D9%84_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+
+## معلومات مفيدة (22 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use79-1-vatican-1929` - دولة مدينة الفاتيكان اتعملت باتفاقيات اتوقعت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D9%8A%D9%83%D8%A7%D9%86
+- `use79-2-vatican-1147` - عدد أتباع الكنيسة الكاثوليكية بيربو على كام مليار نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D9%8A%D9%83%D8%A7%D9%86
+- `use79-3-jerusalem-third` - القدس عند المسلمين تالت أقدس المدن بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use79-4-jerusalem-destroyed` - القدس اتعرضت للتدمير كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use79-5-jerusalem-siege` - القدس اتحاصرت كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use79-6-jerusalem-1967` - القدس الشرقية اتحتلت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use79-7-jerusalem-quarters` - المدينة القديمة في القدس اتقسمت لـ كام حارة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use79-8-jerusalem-1982` - الأردن رشحت المدينة القديمة لقائمة التراث العالمي المهددة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use79-10-khalifa-2004` - برج خليفة بدأ بناؤه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use79-12-khalifa-57` - برج خليفة فيه كام مصعد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use79-13-khalifa-2009` - برج خليفة تجاوز برج تايبيه 101 سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use79-14-taj-mumtaz` - تاج محل اتبنى تخليدًا لذكرى مين؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use79-17-taj-1983` - تاج محل بقى من مواقع التراث العالمي لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use79-19-bosphorus-1074` - المسافة بين أبراج جسر البوسفور كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1
+- `use79-20-bosphorus-1973` - جسر البوسفور اكتمل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1
+- `use79-21-bosphorus-first` - جسر البوسفور معروف بشكل غير رسمي باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1
+- `use79-23-wall-2007` - سور الصين العظيم اتختار من عجائب الدنيا السبع الجديدة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use79-27-suez-1956` - قناة السويس اتأممت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use79-28-suez-8y` - قناة السويس اتقفلت بعد حرب 1967 لأكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use79-29-suez-2015` - قناة السويس الجديدة اتفتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use79-30-suez-94` - أعلى إيراد سنوي لقناة السويس وصل لحوالي كام مليار دولار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use79-31-suez-1798` - فكرة إنشاء قناة السويس بدأت سنة كام مع الحملة الفرنسية؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
