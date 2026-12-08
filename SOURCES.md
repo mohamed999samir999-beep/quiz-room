@@ -5333,3 +5333,46 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%83
 - `use109-32-czech-1198` - التشيك بقت مملكة سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%83
+
+## معلومات مفيدة (19 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use110-1-tnd-1958` - الدينار التونسي اتعتمد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%AA%D9%88%D9%86%D8%B3%D9%8A
+- `use110-2-tnd-1891` - الفرنك التونسي كان عملة البلاد من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%AA%D9%88%D9%86%D8%B3%D9%8A
+- `use110-3-dzd-1964` - الدينار الجزائري اطرح للتداول أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A
+- `use110-4-iqd-1000` - الدينار العراقي بينقسم لكام فلس؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%B9%D8%B1%D8%A7%D9%82%D9%8A
+- `use110-5-iqd-2015` - البنك المركزي العراقي أعلن إصدار عملة فئة خمسين ألف دينار سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%B9%D8%B1%D8%A7%D9%82%D9%8A
+- `use110-6-kwd-1960` - أول دينار كويتي اتصدر في الأسواق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D9%83%D9%88%D9%8A%D8%AA%D9%8A
+- `use110-7-kwd-2014` - آخر إصدار للدينار الكويتي كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D9%83%D9%88%D9%8A%D8%AA%D9%8A
+- `use110-8-rub-100` - الروبل الروسي بيتكون من كام كوبيك؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%84_%D8%B1%D9%88%D8%B3%D9%8A
+- `use110-9-inr-100` - الروبية الهندية بتنقسم لكام بيسة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%8A%D8%A9_%D9%87%D9%86%D8%AF%D9%8A%D8%A9
+- `use110-12-omr-1000` - الريال العماني بيتكون من كام بيسة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%B9%D9%85%D8%A7%D9%86%D9%8A
+- `use110-13-qar-364` - الريال القطري مرتبط بالدولار بسعر ثابت مقداره كام ريال للدولار؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%82%D8%B7%D8%B1%D9%8A
+- `use110-14-qar-1980` - الربط الثابت للريال القطري بالدولار بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%82%D8%B7%D8%B1%D9%8A
+- `use110-15-sek-1981` - الكرونة السويدية الحالية اتصدرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%88%D9%86%D8%A9_%D8%B3%D9%88%D9%8A%D8%AF%D9%8A%D8%A9
+- `use110-16-sek-2010` - عملات الأور السويدية انقطع استخدامها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%88%D9%86%D8%A9_%D8%B3%D9%88%D9%8A%D8%AF%D9%8A%D8%A9
+- `use110-17-try-2005` - كل العملات التركية القديمة اتسحبت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%B1%D8%A9_%D8%AA%D8%B1%D9%83%D9%8A%D8%A9
+- `use110-18-try-6` - كام صفر اتشال من الليرة التركية في التعديل؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%B1%D8%A9_%D8%AA%D8%B1%D9%83%D9%8A%D8%A9
+- `use110-19-jpy-1871` - قانون العملة الجديدة في اليابان صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%86_%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A
+- `use110-21-cny-2015` - كريستين لاغارد أعلنت إن اليوان استوفى شروط صندوق النقد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%A7%D9%86_%D8%B5%D9%8A%D9%86%D9%8A
+- `use110-22-cad-2012` - الدولار الكندي احتل المرتبة السادسة بين العملات الأكثر تداولاً من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D9%83%D9%86%D8%AF%D9%8A
