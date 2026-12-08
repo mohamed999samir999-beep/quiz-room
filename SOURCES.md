@@ -1233,3 +1233,92 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%84%D8%B4%D8%A8%D9%88%D9%86%D8%A9
 - `use25-42-mecca-distance-jeddah` - مكة بتبعد عن جدة كام كيلومتر؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+
+## Batch use26 (42 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use26-1-hagia-sophia-537` - مبنى آيا صوفيا اتبنى في الأصل ككاتدرائية مسيحية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%A7_%D8%B5%D9%88%D9%81%D9%8A%D8%A7
+- `use26-2-hagia-sophia-years` - بناء آيا صوفيا استغرق حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%A7_%D8%B5%D9%88%D9%81%D9%8A%D8%A7
+- `use26-3-azhar-first-lesson-975` - أول درس في الجامع الأزهر اتلقى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use26-4-azhar-988-staff` - سنة 988م اتقررت مرتبات لفقهاء الجامع الأزهر وعدتهم كانت كام رجل؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use26-5-azhar-university-1961` - الأزهر بقى جامعة مستقلة رسمياً سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use26-6-dam-length-3600` - طول السد العالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use26-7-dam-height-111` - ارتفاع السد العالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use26-8-dam-base-980` - عرض قاعدة السد العالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use26-9-dam-concrete-43m` - جسم السد العالي بيتألف من حوالي كام مليون متر مكعب من الخرسانة المسلحة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use26-10-dam-discharge` - السد العالي بيقدر يمرر تدفقات مائية توصل لكام متر مكعب في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use26-11-aqsa-area` - مساحة المسجد الأقصى قرابة كام متر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89
+- `use26-12-aqsa-monuments` - عدد المعالم اللي بيشملها المسجد الأقصى حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89
+- `use26-13-nabawi-built-622` - المسجد النبوي اتبنى بعد الهجرة سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use26-14-nabawi-expansion-1994` - أكبر توسعة للمسجد النبوي في عهد الدولة السعودية كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use26-15-nabawi-lamps-1909` - المسجد النبوي كان أول مكان في شبه الجزيرة العربية يتضاء بالمصابيح الكهربائية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use26-16-burj-height-829` - الارتفاع الإجمالي لبرج خليفة كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use26-17-burj-opened-2010` - برج خليفة اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use26-18-taj-years` - تاج محل اتبنى في الفترة من كام لكام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use26-19-taj-minaret-37` - ارتفاع مآذن تاج محل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use26-20-taj-dome-17` - قطر القبة الرئيسية في تاج محل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use26-21-liberty-1886` - فرنسا أهدت تمثال الحرية لأمريكا في 28 أكتوبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use26-22-liberty-torch-1916` - الوصول للشعلة في تمثال الحرية اتمنع من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use26-23-bosphorus-length-1560` - طول جسر البوسفور كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1
+- `use26-24-bosphorus-towers-165` - الارتفاع الكلي لأبراج جسر البوسفور كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1
+- `use26-25-dome-rock-begun-685` - بناء قبة الصخرة بدأ سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9
+- `use26-26-dome-rock-finished-691` - بناء قبة الصخرة انتهى سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9
+- `use26-27-suez-length-193` - طول قناة السويس كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use26-28-suez-days-saved` - قناة السويس بتوفر حوالي كام يوم من وقت الرحلة في المتوسط؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use26-29-suez-workers` - حوالي كام عامل مصري شارك في حفر قناة السويس؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use26-30-suez-deaths` - أكتر من كام عامل ماتوا أثناء حفر قناة السويس؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use26-31-suez-build-years` - بناء قناة السويس استغرق كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use26-32-panama-1914` - قناة بنما اتفتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use26-33-panama-old-distance` - قبل قناة بنما كانت السفن بتلف حوالي كام كيلومتر حول أمريكا الجنوبية؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use26-34-panama-ships-2008` - عدد السفن اللي عبرت قناة بنما سنة 2008 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use26-35-panama-cost` - أمريكا بنت قناة بنما بتكلفة حوالي كام دولار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use26-36-masdar-irena-2009` - مقر الوكالة الدولية للطاقة المتجددة أيرينا في مدينة مصدر من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%85%D8%B5%D8%AF%D8%B1
+- `use26-37-dubai-airport-capacity` - الطاقة الاستيعابية لمطار دبي الدولي حوالي كام راكب في السنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use26-38-dubai-airport-2023` - مطار دبي كان في المرتبة الكام بين المطارات الأكثر ازدحاماً سنة 2023؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use26-39-alex-library-2002` - مكتبة الإسكندرية الجديدة اتفتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use26-40-channel-tunnel-length` - طول نفق المانش كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82_%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%B4
+- `use26-41-cordoba-784` - أمر تحويل كنيسة قرطبة لمسجد كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D9%82%D8%B1%D8%B7%D8%A8%D8%A9_%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D9%87%D8%A7
+- `use26-42-colosseum-century` - الكولوسيوم في روما اتبنى في القرن الكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3%D9%8A%D9%88%D9%85
