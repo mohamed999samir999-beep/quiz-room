@@ -2567,3 +2567,97 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
 - `use45-19-periodic-halogens-17` - الهالوجينات هي المجموعة رقم كام في الجدول الدوري؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+
+## Batch use46 (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use46-1-umayyad-132` - الدولة الأموية حكمت من سنة 41 هـ لسنة كام هـ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9
+- `use46-2-umayyad-capital` - عاصمة الدولة الأموية كانت مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9
+- `use46-3-abbasid-5-centuries` - الدولة العباسية حكمت فعليًا في بغداد أكتر من كام قرن؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use46-4-abbasid-1258` - انتهى الحكم العباسي الفعلي سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use46-5-badr-year-2` - غزوة بدر وقعت في العام الكام من الهجرة؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D8%AF%D8%B1
+- `use46-6-badr-624` - غزوة بدر وافقت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D8%AF%D8%B1
+- `use46-7-mecca-year-8` - فتح مكة كان في العام الكام من الهجرة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D9%85%D9%83%D8%A9
+- `use46-8-mecca-630` - فتح مكة وافق سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D9%85%D9%83%D8%A9
+- `use46-9-hattin-1187` - معركة حطين وقعت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AD%D8%B7%D9%8A%D9%86
+- `use46-10-saladin-1193` - صلاح الدين الأيوبي اتوفى سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use46-11-fatimid-262` - الدولة الفاطمية استمرت كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use46-12-azhar-972` - إنشاء الجامع الأزهر كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81
+- `use46-13-azhar-1961` - قانون تنظيم الأزهر رقم 103 صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81
+- `use46-14-cairo-pop-2021` - عدد سكان القاهرة الكبرى حسب إحصائيات 2021 حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use46-15-baghdad-2016` - عدد سكان بغداد سنة 2016 حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use46-16-ibnsina-980` - ابن سينا اتولد سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use46-17-ibnkhaldun-1332` - ابن خلدون اتولد سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AE%D9%84%D8%AF%D9%88%D9%86
+- `use46-18-khwarizmi-781` - الخوارزمي اتولد حوالي سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use46-19-umar-634` - عمر بن الخطاب اتولى الخلافة سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8
+- `use46-20-uthman-656` - عثمان بن عفان اتوفى سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D9%81%D8%A7%D9%86
+- `use46-21-ali-661` - علي بن أبي طالب اتوفى سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%8A_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B7%D8%A7%D9%84%D8%A8
+- `use46-22-hijra-first-muhajir` - أول من قدم إلى يثرب من المهاجرين كان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9
+- `use46-23-prophet-571` - النبي محمد اتولد سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF
+
+## Batch use47 (19 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use47-1-lion-250` - وزن ذكور الأسد الكبيرة ممكن يتعدى كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use47-2-lion-second-after-tiger` - الأسد تاني أكبر السنوريات في العالم بعد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use47-3-bluewhale-30` - طول الحوت الأزرق بيوصل لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use47-4-bluewhale-170` - وزن الحوت الأزرق بيوصل لـ كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use47-5-elephant-gestation-645` - مدة الحمل عند الفيل كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84
+- `use47-6-giraffe-largest-ruminant` - الزرافة هي أضخم ... على الإطلاق؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D8%A9
+- `use47-7-ostrich-70` - النعامة بتجري بسرعة كام كم في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%A7%D9%85%D8%A9
+- `use47-8-ostrich-heaviest` - أثقل الطيور الحية هي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%A7%D9%85%D8%A9
+- `use47-9-falcon-40` - جنس الصقر بيضم حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use47-10-owl-200` - رتبة البوم بتضم أكتر من كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%85%D9%8A%D8%A7%D8%AA
+- `use47-11-snake-2700` - عدد أنواع الثعابين على الأرض كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use47-12-crocodile-12` - عدد أنواع التماسيح كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use47-14-dolphin-forty` - عدد أنواع الدلافين تقريباً كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use47-15-dolphin-17-genera` - الدلافين بتتوزع على كام جنس؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use47-16-kangaroo-90` - عدد أنواع الكناغر في أستراليا حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use47-17-wolf-300k` - الذئاب الرمادية عاشت على الأرض منذ حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D8%A6%D8%A8_%D8%B1%D9%85%D8%A7%D8%AF%D9%8A
+- `use47-18-camel-hump-fat` - سنام الجمل عبارة عن كتلة من؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use47-19-polarbear-680` - وزن ذكر الدب القطبي البالغ ممكن يوصل لـ كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A
+- `use47-20-vulture-largest-raptors` - النسور هي أكبر الطيور؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%B1
