@@ -5376,3 +5376,80 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%A7%D9%86_%D8%B5%D9%8A%D9%86%D9%8A
 - `use110-22-cad-2012` - الدولار الكندي احتل المرتبة السادسة بين العملات الأكثر تداولاً من سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%84%D8%A7%D8%B1_%D9%83%D9%86%D8%AF%D9%8A
+
+## معلومات مفيدة (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use111-1-dead-lowest` - منسوب شاطئ البحر الميت وصل لحوالي كام متر تحت سطح البحر حسب سجلات 2013؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use111-3-dead-width` - أقصى عرض للبحر الميت بيوصل لكام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use111-7-chad-shrink` - بحيرة تشاد تقلصت بنسبة تصل لكام في المية بين 1963 و1998؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%AA%D8%B4%D8%A7%D8%AF
+- `use111-8-chad-people` - بحيرة تشاد بتوفر المياه لأكتر من كام مليون شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%AA%D8%B4%D8%A7%D8%AF
+- `use111-9-tanga-states` - بحيرة تنجانيقا مقسمة بين كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%AA%D9%86%D8%AC%D8%A7%D9%86%D9%8A%D9%82%D8%A7
+- `use111-13-suez-concession` - الشركة الفرنسية خدت امتياز حفر وتشغيل قناة السويس لمدة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use111-15-panama-year` - شق قناة بنما خلص سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use111-16-panama-cost` - بناء قناة بنما كلف حوالي كام مليون دولار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use111-17-panama-distance` - بعد شق قناة بنما بقت المسافة بين نيويورك وسان فرانسيسكو أقل من كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use111-18-panama-ships` - عدد السفن اللي عدت قناة بنما سنة 2008 كان كام سفينة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use111-19-kiel-length` - طول قناة كيل كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%83%D9%8A%D9%84
+- `use111-20-kiel-shortcut` - قناة كيل بتختصر مسافة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%83%D9%8A%D9%84
+- `use111-21-kiel-1784` - أول قناة كيل خلصت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%83%D9%8A%D9%84
+- `use111-23-gib-depth` - عمق المياه في مضيق جبل طارق حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use111-25-dover-width` - أقصر مسافة عبر مضيق دوفر حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AF%D9%88%D9%81%D8%B1
+- `use111-26-malacca-length` - طول مضيق ملقا حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D9%85%D9%84%D9%82%D8%A7
+- `use111-27-malacca-width` - عرض مضيق ملقا بيتراوح بين 50 و كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D9%85%D9%84%D9%82%D8%A7
+- `use111-28-hormuz-length` - طول مضيق هرمز حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D9%87%D8%B1%D9%85%D8%B2
+- `use111-29-hormuz-gas` - قد إيه من الغاز الطبيعي المسال في العالم بيمر عبر مضيق هرمز؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D9%87%D8%B1%D9%85%D8%B2
+- `use111-30-dard-length` - طول مضيق الدردنيل كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D9%86%D9%8A%D9%84
+- `use111-31-dard-depth` - أقصى عمق لمضيق الدردنيل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D9%86%D9%8A%D9%84
+- `use111-32-baikal-depth` - عمق بحيرة بيقال كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D9%8A%D9%82%D8%A7%D9%84
+- `use111-33-baikal-age` - بحيرة بيقال تكونت قبل حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D9%8A%D9%82%D8%A7%D9%84
+- `use111-37-vict-states` - كام دولة بتطل على بحيرة فكتوريا؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use111-38-vict-islands` - بحيرة فكتوريا فيها حوالي كام جزيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use111-39-corinth-length` - طول قناة كورنثوس كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%82%D9%88%D8%B1%D9%86%D8%AB%D9%88%D8%B3
+- `use111-40-corinth-year` - قناة كورنثوس خلصت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D9%82%D9%88%D8%B1%D9%86%D8%AB%D9%88%D8%B3
+- `use111-41-bosph-length` - طول مضيق البوسفور كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%A7%D9%84%D8%A8%D8%B3%D9%81%D9%88%D8%B1
+- `use111-42-bosph-ships` - عدد السفن العابرة لمضيق البوسفور سنة 2003 كان كام سفينة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%A7%D9%84%D8%A8%D8%B3%D9%81%D9%88%D8%B1
+- `use111-43-bering-1648` - أول من اكتشف مضيق بيرنغ كان بحار روسي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%A8%D9%8A%D8%B1%D9%86%D8%BA
+- `use111-44-bering-depth` - عمق مضيق بيرنغ بيوصل لحوالي كام قدم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%A8%D9%8A%D8%B1%D9%86%D8%BA
+- `use111-45-taiwan-length` - طول مضيق تايوان كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86
+- `use111-46-taiwan-width` - عرض أضيق جزء من مضيق تايوان كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86
+- `use111-47-sicily-width` - عرض مضيق صقلية في أضيق جزء كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%B5%D9%82%D9%84%D9%8A%D8%A9
+- `use111-48-ghor-year` - قناة الملك عبدالله (الغور الشرقية) أنشئت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%BA%D9%88%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9
+- `use111-49-ghor-length` - قناة الغور الشرقية بتمتد حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%BA%D9%88%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9
