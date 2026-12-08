@@ -974,3 +974,90 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
 - `use22-38-sound-hearing` - الإنسان بيسمع ترددات من كام لكام؟  
   https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
+
+## Batch use23 (41 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use23-1-lion-weight` - كتلة ذكور الأسد الكبيرة بتفوق كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use23-2-lion-second` - الأسد تاني أكبر السنوريات في العالم بعد أنهي حيوان؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use23-3-lion-lifespan` - اللبؤات في مناطق محمية زي منتزه كروغر بتوصل لكام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use23-4-penguin-emperor` - طول البطريق الإمبراطوري البالغ كام ووزنه كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%B1%D9%8A%D9%82
+- `use23-5-croc-species` - كام نوع من التماسيح موجود في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use23-6-snake-species` - كام نوع من الثعابين موجود على الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use23-7-snake-anaconda` - طول الأناكوندا ممكن يوصل لكام؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use23-8-camel-arabian` - الجمل العربي (ذو السنام الواحد) بيشكل كام من أعداد الجمال في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use23-9-whale-length` - طول الحوت الأزرق البالغ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use23-10-whale-weight` - وزن الحوت الأزرق البالغ كام طن أو أكثر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use23-11-whale-protection` - سنة كام المجتمع الدولي بدأ يحمي الحيتان الزرقاء؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use23-12-polar-weight` - وزن ذكر الدب القطبي البالغ بيتراوح بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A
+- `use23-13-dolphin-species` - كام نوع من الدلافين موجود تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use23-14-falcon-vision` - حدة بصر الصقر بتعادل كام مرة بصر الإنسان العادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use23-15-ostrich-speed` - سرعة جري النعامة كام، وهي أسرع طيور الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%A7%D9%85%D8%A9
+- `use23-16-cat-breeds` - كام سلالة قطط اتحددت لحد الآن؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use23-17-horse-chromosomes` - كام زوج من الكروموسومات عند الفرس؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3
+- `use23-18-brazil-area` - مساحة البرازيل كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use23-19-brazil-pop` - عدد سكان البرازيل أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use23-20-saudi-regions` - السعودية بتتألف من كام منطقة إدارية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9
+- `use23-21-saudi-oil` - السعودية عندها رقم كام أكبر احتياطي بترول في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9
+- `use23-22-sudan-area` - مساحة السودان كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86
+- `use23-23-sudan-pop` - عدد سكان السودان تقدير 2024 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86
+- `use23-24-china-provinces` - الصين بتتألف من كام مقاطعة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use23-25-china-area` - مساحة الصين كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use23-26-india-pop` - عدد سكان الهند أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use23-27-russia-area` - مساحة روسيا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7
+- `use23-28-russia-timezones` - روسيا بتغطي كام منطقة زمنية؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7
+- `use23-29-morocco-pop` - عدد سكان المغرب كام تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8
+- `use23-30-morocco-independence` - المغرب استعاد استقلاله سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8
+- `use23-31-turkey-malazgird` - معركة ملاذكرد بين السلاجقة والبيزنطيين كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7
+- `use23-32-eiffel-height` - ارتفاع برج إيفل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use23-33-eiffel-built` - بناء برج إيفل استمر كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use23-34-eiffel-visitors` - برج إيفل بيزوره كام زائر في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use23-35-wall-length` - طول سور الصين العظيم كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use23-36-wall-2007` - سنة كام اتختار سور الصين العظيم من عجائب الدنيا السبع الجديدة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use23-37-lentil-13000` - العدس من أوائل النباتات اللي استئنسها الإنسان، وكان ذلك قبل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D8%B3
+- `use23-38-cocoa-height` - شجرة الكاكاو بتوصل لارتفاع كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
+- `use23-39-apple-fruit` - قطر ثمرة التفاح بيتراوح بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%A7%D8%AD
+- `use23-40-apple-height` - طول شجرة التفاح بيتراوح بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%A7%D8%AD
+- `use23-41-grape-2440` - أقدم النقوش عن العنب بترجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8
