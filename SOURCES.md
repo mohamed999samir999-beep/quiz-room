@@ -4910,3 +4910,38 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
 - `use100-32-hermitage-3` - متحف أرميتاج بيحوي كام مليون تحفة فنية؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A3%D8%B1%D9%85%D9%8A%D8%AA%D8%A7%D8%AC
+
+## معلومات مفيدة (15 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use101-1-gunpowder-75` - نسبة ملح البارود في مكونات البارود كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%88%D8%AF
+- `use101-2-compass-90` - الشرق في البوصلة بيقابل كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B5%D9%84%D8%A9
+- `use101-4-bicycle-1817` - كارل فون دريس طور آلة الجري اللي بقت أساس الدراجة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9_%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9
+- `use101-5-car-1769` - جوزيف نيكولاس كونيو صنع أول نموذج سيارة بمحرك سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use101-6-car-590` - عدد سيارات الركاب في العالم سنة 2002 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use101-7-car-140` - عدد سيارات الركاب في أمريكا سنة 2002 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use101-8-jet-1928` - نظرية فرانك ويتل للطائرة النفاثة اتنوقشت في أغسطس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9_%D9%86%D9%81%D8%A7%D8%AB%D8%A9
+- `use101-12-bulb-40` - أول مصباح كهربائي عملي استمر في الإضاءة لمدة كام ساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use101-13-phone-2002` - مجلس النواب الأمريكي اعترف بأنطونيو ميوتشي مخترع الهاتف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81
+- `use101-14-sat-1957` - سبوتنيك 1 أول قمر صناعي اتأطلق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use101-16-sat-63` - نسبة الأقمار الصناعية اللي بتعمل في مدار أرضي منخفض كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use101-17-sat-36000` - المدار الجغرافي الثابت بيقع عند كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use101-18-submarine-1996` - إحصاءات سنة كام قالت إن أكتر من 50 غواصة خاصة بتستخدم للسياحة؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%A7%D8%B5%D8%A9
+- `use101-19-rocket-saturn` - الصاروخ اللي استُعمل في استكشاف القمر خلال مشروع أبولو اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A7%D8%B1%D9%88%D8%AE
+- `use101-20-print-12` - أختام كرمة بيرجع تاريخها للأسر المصرية من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
