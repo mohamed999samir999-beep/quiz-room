@@ -4855,3 +4855,58 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF
 - `use99-25-rasmohammed-12` - محمية رأس محمد على بعد كام كيلومتر من شرم الشيخ؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%B1%D8%A3%D8%B3_%D9%85%D8%AD%D9%85%D8%AF
+
+## معلومات مفيدة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use100-1-worldbank-25` - عدد المديرين التنفيذيين اللي بيديروا البنك الدولي كام مدير؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use100-2-worldbank-2000` - الأهداف الإنمائية للألفية اتوافق عليها من الأمم المتحدة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use100-4-auc-50` - طلاب الجامعة الأمريكية بالقاهرة بيتوافدوا من أكتر من كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use100-5-icrc-1863` - اللجنة الدولية للصليب الأحمر اتأسست سنة كام في جنيف؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9_%D9%84%D9%84%D8%B5%D9%84%D9%8A%D8%A8_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use100-6-icrc-12000` - عدد موظفي اللجنة الدولية للصليب الأحمر بيتجاوز كام موظف؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9_%D9%84%D9%84%D8%B5%D9%84%D9%8A%D8%A8_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use100-8-britishmuseum-1759` - المتحف البريطاني افتتح للجمهور أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use100-9-gem-100000` - المتحف المصري الكبير بيضم أكتر من كام قطعة أثرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1
+- `use100-10-gem-2025` - المتحف المصري الكبير افتتح رسمياً في 1 نوفمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1
+- `use100-11-alexuniv-1938` - تاريخ إنشاء جامعة الإسكندرية بيرجع لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use100-12-ainshams-1950` - جامعة عين شمس اتأسست في يوليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B9%D9%8A%D9%86_%D8%B4%D9%85%D8%B3
+- `use100-13-nato-32` - عدد الدول الأعضاء في حلف الناتو كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use100-15-nato-1955` - حلف وارسو اتشكل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use100-16-imf-190` - عدد الدول الأعضاء في صندوق النقد الدولي كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use100-18-imf-477` - حقوق السحب الخاصة عند صندوق النقد سنة 2016 كانت بكام مليار؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use100-20-plane-1799` - جورج كايلي وضع مفهوم الطائرة الحديثة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use100-21-loco-1803` - ريتشارد تريفيثيك اتعمل له طلب يصنع قاطرة بخارية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%B7%D8%B1%D8%A9_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%D8%A9
+- `use100-22-loco-20` - أول تجربة لقاطرة ساوث ويلز جرت وراها حمولة تزن كام طن؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%B7%D8%B1%D8%A9_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%D8%A9
+- `use100-23-smithsonian-1846` - مؤسسة سميثسونيان اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9_%D8%B3%D9%85%D9%8A%D8%AB%D8%B3%D9%88%D9%86%D9%8A%D8%A7%D9%86
+- `use100-24-smithsonian-142` - مؤسسة سميثسونيان عندها أكتر من كام مليون قطعة في مقتنياتها؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9_%D8%B3%D9%85%D9%8A%D8%AB%D8%B3%D9%88%D9%86%D9%8A%D8%A7%D9%86
+- `use100-25-louvre-1190` - قلعة اللوفر بناها فيليب أوغوست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use100-26-louvre-100` - الأكاديميتان ظلتا تشغل مبنى اللوفر كام عام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use100-27-wto-1995` - منظمة التجارة العالمية بدأت عملياتها رسمياً سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use100-28-wto-164` - عدد الدول الأعضاء في منظمة التجارة العالمية كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use100-29-wto-600` - الأمانة العامة لمنظمة التجارة العالمية بتضم أكتر من كام موظف؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use100-32-hermitage-3` - متحف أرميتاج بيحوي كام مليون تحفة فنية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A3%D8%B1%D9%85%D9%8A%D8%AA%D8%A7%D8%AC
