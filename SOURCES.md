@@ -4631,3 +4631,115 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B7%D8%A8_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A
 - `use95-30-northpole-73` - القطب المغناطيسي الشمالي بيقع عند خط عرض كام درجة شمالاً؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B7%D8%A8_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A
+
+## معلومات مفيدة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use96-1-wc-4y` - بطولة كأس العالم بتتقام كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use96-2-wc-48` - عدد المنتخبات المشاركة في نظام البطولة الحالي من 2026 كام منتخب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use96-6-un-1945` - منظمة الأمم المتحدة اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use96-7-un-193` - عدد الدول الأعضاء في الأمم المتحدة بقى كام دولة بعد انضمام جنوب السودان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use96-8-fifa-1904` - الفيفا اتأسست سنة كام في باريس؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use96-9-fifa-211` - عدد الاتحادات الوطنية الأعضاء في الفيفا كام اتحاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use96-10-pyramid-2560` - بناء الهرم الأكبر بيرجع لنحو سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use96-13-eiffel-1887` - بناء برج إيفل بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use96-14-eiffel-7m` - عدد زوار برج إيفل سنوياً كام مليون زائر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use96-15-bitcoin-2008` - البيتكوين اختُرع سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86
+- `use96-16-bitcoin-2021` - السلفادور اعتمدت البيتكوين عملة قانونية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA%D9%83%D9%88%D9%8A%D9%86
+- `use96-17-taj-1630` - تاج محل اتبنى في الفترة اللي بدأت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use96-19-liberty-1886` - فرنسا أهدت تمثال الحرية لأمريكا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use96-22-afcon-1957` - أول بطولة لكأس الأمم الإفريقية اتقامت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9
+- `use96-23-afcon-1968` - كأس الأمم الإفريقية بقت بتتنظم كل سنتين من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9
+- `use96-24-marathon-42195` - مسافة سباق الماراثون كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use96-25-marathon-1984` - فئة الإناث دخلت سباق الماراثون الأولمبي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use96-26-nasa-1958` - وكالة ناسا اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B3%D8%A7
+- `use96-28-euro-343` - عدد مواطني منطقة اليورو حوالي كام مليون حسب إحصاءات 2019؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%88
+- `use96-29-unesco-195` - كام دولة بتتبع منظمة اليونسكو؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+- `use96-30-unesco-55` - خالد العناني كسب كام صوت في انتخابات رئاسة اليونسكو سنة 2025؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+- `use96-32-pisa-294` - عدد درجات السلم جوه برج بيزا كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use96-33-bigben-1859` - ساعة بيغ بن بدأت عملها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86
+- `use96-34-bigben-2012` - البرج اتسمى رسمياً برج إليزابيث سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%BA_%D8%A8%D9%86
+- `use96-35-colosseum-50000` - سعة مدرجات الكولوسيوم كانت بتبدأ من كام شخص؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3%D9%8A%D9%88%D9%85
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use97-2-suez-1859` - بناء قناة السويس بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use97-3-suez-120k` - أكتر من كام عامل مصري ماتوا أثناء حفر قناة السويس؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use97-4-highdam-1960` - تشييد السد العالي بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use97-5-highdam-3600` - طول السد العالي نحو كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use97-7-nasser-83` - بحيرة ناصر جوه مصر بتمثل كام في المية من المساحة الكلية للبحيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%86%D8%A7%D8%B5%D8%B1
+- `use97-8-nasser-1970` - إنشاء السد العالي استمر لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%86%D8%A7%D8%B5%D8%B1
+- `use97-10-delta-160` - طول دلتا النيل من الشمال للجنوب حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use97-12-sinai-6` - سيناء بتمثل كام في المية من مساحة مصر الإجمالية؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B3%D9%8A%D9%86%D8%A7%D8%A1
+- `use97-13-sphinx-73` - طول تمثال أبو الهول من المخلب للذيل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use97-14-sphinx-20` - ارتفاع تمثال أبو الهول من القاعدة لأعلى الرأس كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use97-16-karnak-1979` - الكرنك اتدرج في قائمة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use97-17-karnak-25` - قرية الكرنك الحديثة على بعد نحو كام كيلومتر شمال الأقصر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use97-18-luxor-temple-1400` - معبد الأقصر اتأسس سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use97-19-kings-63` - عدد المقابر المكتشفة في وادي الملوك لحد دلوقتي كام مقبرة؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
+- `use97-20-kings-500` - وادي الملوك استُخدم لبناء المقابر على مدار كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
+- `use97-21-luxor-pop` - عدد سكان الأقصر بحسب تقديرات 2024 كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use97-23-hurghada-40` - الغردقة بتشغل مساحة كام كيلومتر من الشريط الساحلي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9
+- `use97-24-sharm-480` - مساحة شرم الشيخ كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%85_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE
+- `use97-25-sharm-35` - عدد سكان شرم الشيخ كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%85_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE
+- `use97-26-matrouh-240` - مرسى مطروح على بعد كام كيلومتر غرب الإسكندرية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD
+- `use97-27-fayoum-100` - الفيوم على بعد كام كيلومتر جنوب غرب القاهرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85
+- `use97-28-tanta-93` - طنطا على بعد كام كيلومتر شمال القاهرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%86%D8%B7%D8%A7
+- `use97-29-alamein-10922` - عدد سكان العلمين قرابة كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86
+- `use97-30-aswan-2005` - أسوان اتسجلت في قائمة اليونسكو للمدن المبدعة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%88%D8%A7%D9%86
+- `use97-31-med-25` - مساحة البحر الأبيض المتوسط بتقارب كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use97-32-med-14` - عرض مضيق جبل طارق كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
