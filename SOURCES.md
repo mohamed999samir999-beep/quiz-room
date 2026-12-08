@@ -1927,3 +1927,93 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D9%82%D8%B1%D8%B7%D8%A8%D8%A9_%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D9%87%D8%A7
 - `use33-32-cathedral-1236` - قرطبة رجعت للحكم المسيحي سنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D9%82%D8%B1%D8%B7%D8%A8%D8%A9_%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D9%87%D8%A7
+
+## Batch use34 (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use34-1-volcano-500` - عدد البراكين النشطة في العالم حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86
+- `use34-2-volcano-aconcagua-7000` - أعلى الجبال النشطة في القارة الأمريكية هو جبل أكونكاغوا بارتفاع حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86
+- `use34-3-soil-density` - كثافة معظم أنواع التربة بتتراوح بين كام جرام/سنتيمتر مكعب؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%A9
+- `use34-4-tsunami-2004` - تسونامي المحيط الهندي الكبير كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A
+- `use34-5-tsunami-deaths-230k` - تسونامي المحيط الهندي قتل أو فقد على الأقل كام ألف شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A
+- `use34-6-cloud-droplets` - قطر جزيئات السحابة بيتراوح بين كام ميكرون؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AD%D8%A7%D8%A8
+- `use34-7-cloud-types-3` - السحب بتتقسم حسب ارتفاعها لكام قسم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AD%D8%A7%D8%A8
+- `use34-8-reef-area-660` - مساحة المرجان في العالم كام ألف كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D8%A7%D8%A8_%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%D8%A9
+- `use34-9-reef-percent-02` - مساحة المرجان بتعادل كام % من مساحة المحيطات والبحار؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D8%A7%D8%A8_%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%D8%A9
+- `use34-10-reef-depth-50` - الشعاب المرجانية بتتكاثر في مياه عمقها ما يزيدش عن كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D8%A7%D8%A8_%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%D8%A9
+- `use34-11-niagara-56` - أعلى ارتفاع للشلالات في الجانب الأمريكي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use34-12-niagara-flow` - أكتر من كام متر مكعب ماء بيتدفق فوق الشلالات كل دقيقة في ساعات الذروة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use34-13-mississippi-length-3766` - طول نهر المسيسيبي حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use34-14-mississippi-states-32` - حوض نهر المسيسيبي بينقل المياه من أجزاء من كام ولاية أمريكية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use34-15-mississippi-basin` - مساحة حوض صرف نهر المسيسيبي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use34-16-euphrates-length-2940` - طول نهر الفرات من منبعه في تركيا لمصبه حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA
+- `use34-17-euphrates-iraq-1160` - طول نهر الفرات داخل العراق كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA
+- `use34-18-baikal-depth-1642` - أعمق بحيرة مياه عذبة في العالم عمقها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D9%8A%D9%82%D8%A7%D9%84
+- `use34-19-baikal-age-25m` - بحيرة بيقال اتكونت قبل حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D9%8A%D9%82%D8%A7%D9%84
+- `use34-20-baikal-rivers-336` - كام نهر بيصب في بحيرة بيقال؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D9%8A%D9%82%D8%A7%D9%84
+- `use34-21-baikal-unesco-1996` - بحيرة بيقال مدرجة على لائحة التراث العالمي منذ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A8%D9%8A%D9%82%D8%A7%D9%84
+- `use34-22-tigris-length-1718` - طول مجرى نهر دجلة حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D8%A9
+- `use34-23-tigris-iraq-1400` - طول مجرى دجلة داخل العراق حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D8%A9
+- `use34-24-sumer-3500` - حضارة سومر نشأت سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D8%A9
+
+## Batch use35 (16 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use35-1-ibnnafis-dates` - ابن النفيس عاش من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3
+- `use35-2-skin-largest` - أكبر أعضاء جسم الإنسان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%AF
+- `use35-3-skin-weight` - جلد إنسان وزنه 6-8 كجم بيغطي مساحة نحو كام متر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%AF
+- `use35-5-blood-temp-37` - درجة حرارة الدم الطبيعية كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85
+- `use35-6-blood-percent-8` - الدم بيشكل كام % من كتلة الجسم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85
+- `use35-7-blood-5liters` - شخص كتلته 60 كجم عنده كام لتر دم تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85
+- `use35-8-vaccine-25` - اللقاحات المرخصة بتقي أو بتساهم في الوقاية من كام مرض معد؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%82%D8%A7%D8%AD
+- `use35-9-vaccine-1798` - جينر استخدم اللقاح ضد الجدري في بحثه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%82%D8%A7%D8%AD
+- `use35-10-vaccine-pasteur-1881` - باستور اقترح توسيع مصطلح اللقاح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%82%D8%A7%D8%AD
+- `use35-12-insulin-1921` - أول من عزل الأنسولين من بنكرياس الكلاب كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%B3%D9%88%D9%84%D9%8A%D9%86
+- `use35-13-kidney-length-12` - طول الكلية البشرية نحو كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D8%A9
+- `use35-14-kidney-nephrons` - كل كلية بشرية فيها حوالي كام نيفرون؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D8%A9
+- `use35-16-antibiotic-deaths-2019` - الوفيات العالمية المنسوبة لمقاومة البكتيريا للمضادات الحيوية سنة 2019 كانت حوالي كام مليون  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D8%A7%D8%AF_%D8%AD%D9%8A%D9%88%D9%8A
+- `use35-17-fleming-nobel-1945` - ألكسندر فلمنج خد نوبل في الطب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D9%81%D9%84%D9%85%D9%86%D8%AC
+- `use35-18-hospital-1681` - مستشفى رويال تشيلسي اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89
+- `use35-19-bloodtype-o-china` - في الصين عدد حاملي فئة الدم O Rh السلبي واحد من كام فرد؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A6%D8%A7%D8%AA_%D8%A7%D9%84%D8%AF%D9%85
