@@ -4523,3 +4523,60 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
 - `use93-18-netherlands-21` - كام في المية من سكان هولندا بيعيشوا في منطقة تحت مستوى سطح البحر؟  
   https://ar.wikipedia.org/wiki/%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use94-1-cairo-rank` - منطقة القاهرة الكبرى بتحتل أنهي ترتيب عالمي من حيث عدد السكان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use94-2-cairo-641` - عمرو بن العاص بنى مدينة الفسطاط سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use94-3-alex-331` - الإسكندرية بدأ إنشاؤها على يد الإسكندر الأكبر سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use94-4-alex-port` - ميناء الإسكندرية بيمر بيه كام في المية من إجمالي واردات وصادرات مصر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use94-5-khartoum-pop` - عدد سكان مدينة الخرطوم كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85
+- `use94-6-doha-1971` - الدوحة اتعلنت رسمياً عاصمة لقطر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9
+- `use94-7-doha-80` - أكتر من كام في المية من سكان قطر بيعيشوا في الدوحة أو الضواحي حواليها؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9
+- `use94-8-rabat-pop` - عدد سكان الرباط حسب إحصاء 2024 كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7
+- `use94-9-rabat-2012` - الرباط اتدرجت في قائمة التراث العالمي لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7
+- `use94-11-baghdad-1258` - المغول غزوا بغداد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use94-12-jakarta-pop` - عدد سكان جاكرتا سنة 2023 كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%83%D8%B1%D8%AA%D8%A7
+- `use94-13-dhaka-pop` - عدد سكان دكا بيبلغ نحو كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%83%D8%A7
+- `use94-15-sanaa-2300` - صنعاء بترتفع عن سطح البحر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%B9%D8%A7%D8%A1
+- `use94-16-sanaa-10` - أمانة العاصمة صنعاء بتتقسم إدارياً لكام مديرية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%B9%D8%A7%D8%A1
+- `use94-17-tehran-32` - طهران بقت العاصمة رقم كام لإيران بعد شيراز؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87%D8%B1%D8%A7%D9%86
+- `use94-18-tehran-9` - عدد سكان طهران حوالي كام مليون نسمة حسب إحصاء 2022؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87%D8%B1%D8%A7%D9%86
+- `use94-19-karachi-14` - عدد سكان كراتشي بيقارب كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A7%D8%AA%D8%B4%D9%8A
+- `use94-20-lahore-1739` - قوات نادر شاه الأفشاري استولت على لاهور سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%87%D9%88%D8%B1
+- `use94-21-lahore-1947` - لاهور بقت عاصمة مقاطعة البنجاب الباكستانية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%87%D9%88%D8%B1
+- `use94-22-muscat-pop` - عدد سكان محافظة مسقط اعتباراً من سبتمبر 2015 كام شخص؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D9%82%D8%B7
+- `use94-23-muscat-area` - مساحة منطقة العاصمة مسقط حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D9%82%D8%B7
+- `use94-24-kuwait-1934` - النفط اتكتشف في الكويت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA
+- `use94-25-kuwait-1979` - المبنى اللي اتبنى سنة 1975 افتتح رسمياً في 1 مارس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA
+- `use94-26-tripoli-pop` - عدد سكان طرابلس سنة 2021 بلغ كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3
+- `use94-27-manila-14` - المنطقة العمرانية حوالي مانيلا بيسكنها نحو كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%86%D9%8A%D9%84%D8%A7
+- `use94-28-istanbul-330` - قسطنطين الكبير جعل المدينة عاصمة للإمبراطورية الرومانية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
