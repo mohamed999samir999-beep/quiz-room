@@ -5098,3 +5098,36 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A5%D9%83%D8%B3_%28%D9%85%D9%86%D8%B5%D8%A9_%D8%AA%D9%88%D8%A7%D8%B5%D9%84%29
 - `use104-28-gas-6000` - الطبقات الرسوبية اللي بتنتج بترول وغاز بتقع على أعماق بين 1000 و كام متر؟  
   https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%B2_%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A
+
+## معلومات مفيدة (14 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use105-1-camel-94` - الجمل العربي بيشكل كام في المية من أعداد الجمال في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use105-4-whale-170` - وزن الحوت الأزرق كام طن أو أكتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use105-5-whale-1966` - المجتمع الدولي حمى الحيتان الزرقاء سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use105-7-dolphin-17` - أنواع الدلافين بتتوزع على كام جنس؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use105-9-falcon-65` - طول أكبر صقر (السنقر) بيوصل لكام سم؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use105-10-gorilla-99` - نسبة التشابه بين الحمض النووي للغوريلا والإنسان من 95 لـ كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use105-13-cheetah-3` - الفهد بيوصل لسرعة 103 كيلومتر من الصفر خلال كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF
+- `use105-14-shark-6` - فيه قروش بيضاء كبيرة وصل طولها لـ كام متر أو أكتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use105-15-shark-2268` - وزن أكبر قرش أبيض كبير اتسجل وصل لكام كيلوغرام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use105-16-kangaroo-428` - الحكومة الأسترالية قدّرت عدد الكنغر في مناطق الصيد سنة 2019 بكام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use105-18-tiger-58` - النمر بيتنقل بسرعة تصل لـ كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D8%B1
+- `use105-20-ant-13800` - تم تصنيف أكتر من كام نوع من النمل؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use105-21-horse-32` - الفرس عنده كام زوج من الصبغيات؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3
+- `use105-22-elephant-2004` - الفيل الإفريقي اتدرج في قائمة الأنواع الضعيفة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
