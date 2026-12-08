@@ -2113,3 +2113,131 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A
 - `use37-17-sculpture-4500` - فن النحت معروف من حوالي كام سنة قبل الميلاد؟  
   https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%AA
+
+## Batch use38 (33 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use38-1-london-pop-84` - عدد اللي عايشين في مدينة لندن حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use38-2-london-metro-2012` - عدد سكان لندن مع ضواحيها سنة 2012 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use38-3-london-1965` - التقسيم الإداري الحالي للندن اتشكل في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use38-4-madrid-pop-32` - عدد سكان مدريد سنة 2011 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use38-5-madrid-area-607` - مساحة مدريد كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use38-6-madrid-universities-6` - كام جامعة حكومية في مدريد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use38-7-moscow-pop-13` - عدد سكان موسكو داخل حدود المدينة أكتر من كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use38-8-moscow-metro-191` - عدد سكان المنطقة الحضرية لموسكو أكتر من كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use38-10-tokyo-pop-14` - عدد سكان طوكيو تعدى كام مليون سنة 2023؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use38-11-tokyo-metro-41` - عدد سكان طوكيو الكبرى سنة 2024 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use38-12-tokyo-wards-23` - المنطقة الحضرية لطوكيو بتتشكل من كام حي؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use38-13-capetown-1652` - كيب تاون اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D8%A8_%D8%AA%D8%A7%D9%88%D9%86
+- `use38-14-capetown-2014` - كيب تاون اتسمت أفضل مكان للزيارة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D8%A8_%D8%AA%D8%A7%D9%88%D9%86
+- `use38-15-capetown-pop-13` - عدد سكان كيب تاون حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D8%A8_%D8%AA%D8%A7%D9%88%D9%86
+- `use38-16-la-area-1290` - مساحة لوس أنجلوس كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3
+- `use38-17-la-1850` - لوس أنجلوس انضمت لكاليفورنيا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3
+- `use38-18-la-olympics` - لوس أنجلوس استضافت الأولمبياد في كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3
+- `use38-19-la-worldcup-1994` - لوس أنجلوس استضافت نهائي كأس العالم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3
+- `use38-20-mexico-pop-2008` - عدد سكان مدينة مكسيكو سنة 2008 كان حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%85%D9%83%D8%B3%D9%8A%D9%83%D9%88
+- `use38-21-mexico-altitude-2420` - مدينة مكسيكو موجودة على ارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%85%D9%83%D8%B3%D9%8A%D9%83%D9%88
+- `use38-22-mexico-aztec-1325` - الآزتيك بنوا مدينة مكسيكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D9%85%D9%83%D8%B3%D9%8A%D9%83%D9%88
+- `use38-23-newdelhi-1911` - حجر الأساس لنيودلهي اتحط سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88_%D8%AF%D9%84%D9%87%D9%8A
+- `use38-24-newdelhi-1931` - العاصمة الجديدة نيودلهي اتفتحت رسمياً في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88_%D8%AF%D9%84%D9%87%D9%8A
+- `use38-25-nyc-1624` - جذور مدينة نيويورك بترجع للعام الكام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use38-26-nyc-1664` - نيويورك خضعت للسيطرة الإنجليزية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use38-27-nyc-capital-1785` - نيويورك كانت عاصمة أمريكا من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use38-28-singapore-42` - كام % من سكان سنغافورة أجانب وافدين؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use38-29-singapore-2006` - سنغافورة اتسمت المدينة الأكثر عولمة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use38-30-nairobi-1899` - نيروبي اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B1%D9%88%D8%A8%D9%8A
+- `use38-31-nairobi-1963` - نيروبي بقت عاصمة كينيا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B1%D9%88%D8%A8%D9%8A
+- `use38-32-nairobi-pop-2019` - عدد سكان نيروبي حسب إحصاء 2019 حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B1%D9%88%D8%A8%D9%8A
+- `use38-33-rio-1565` - ريو دي جانيرو اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D9%88_%D8%AF%D9%8A_%D8%AC%D8%A7%D9%86%D9%8A%D8%B1%D9%88
+- `use38-34-rio-1763` - ريو دي جانيرو بقت عاصمة ولاية البرازيل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D9%88_%D8%AF%D9%8A_%D8%AC%D8%A7%D9%86%D9%8A%D8%B1%D9%88
+
+## Batch use39 (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use39-2-nasa-apollo-1968` - مهمات برنامج أبولو كانت بين كام وكام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B3%D8%A7
+- `use39-3-esa-1975` - وكالة الفضاء الأوروبية اتأسست في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9
+- `use39-4-esa-22` - وكالة الفضاء الأوروبية بتضم كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9
+- `use39-5-esa-staff-2200` - عدد العاملين في وكالة الفضاء الأوروبية حسب إحصاء 2018 كام؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9
+- `use39-6-iss-altitude-400` - محطة الفضاء الدولية بتحافظ على مدار ارتفاعه كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use39-7-iss-93min` - محطة الفضاء الدولية بتلف حول الأرض في حوالي كام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use39-8-iss-155` - محطة الفضاء الدولية بتكمل كام دورة في اليوم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use39-9-iss-freedom-1984` - اقتراح محطة سبيس ستيشن فريدم كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use39-10-iss-mir2-1976` - مشروع مير 2 السوفيتي-الروسي اتقترح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use39-11-shuttle-2011` - المكوك الفضائي اتسحب من الخدمة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D9%88%D9%83_%D9%81%D8%B6%D8%A7%D8%A1
+- `use39-12-shuttle-135` - عدد عمليات إقلاع المكوك الفضائي كان كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D9%88%D9%83_%D9%81%D8%B6%D8%A7%D8%A1
+- `use39-13-shuttle-32t` - المكوك الفضائي بينقل حمولة تصل لـ كام طن؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D9%88%D9%83_%D9%81%D8%B6%D8%A7%D8%A1
+- `use39-14-sputnik-1957` - سبوتنك 1 اتطلق في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use39-15-sputnik-3weeks` - سبوتنك 1 فضل شغال كام أسبوع لحد ما بطارياته خلصت؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use39-16-gagarine-1961` - يوري جاجارين طار للفضاء في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%8A_%D8%AC%D8%A7%D8%AC%D8%A7%D8%B1%D9%8A%D9%86
+- `use39-17-laika-1957` - الكلبة لايكا انطلقت في مركبة سبوتنك 2 في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%8A%D9%83%D8%A7
+- `use39-18-laika-2002` - سبب وموعد وفاة لايكا اتعلن عنهما سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%8A%D9%83%D8%A7
+- `use39-19-armstrong-2012` - نيل أرمسترونغ اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%84_%D8%A2%D8%B1%D9%85%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%BA
+- `use39-20-armstrong-1971` - أرمسترونغ بقى أستاذ هندسة الفضاء سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%84_%D8%A2%D8%B1%D9%85%D8%B3%D8%AA%D8%B1%D9%88%D9%86%D8%BA
+- `use39-21-galaxy-stars` - درب التبانة بتحوي بين كام نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use39-22-galaxy-diameter` - قطر درب التبانة حوالي كام سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use39-23-galaxy-sun-distance` - المجموعة الشمسية بتبعد عن مركز المجرة نحو كام ألف سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use39-24-supernova-600m` - حرارة مركز النجم في المستعر الأعظم بترتفع نحو كام مليون درجة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D8%B9%D8%B1_%D8%A3%D8%B9%D8%B8%D9%85
+- `use39-25-supernova-8` - النجم الضخم اللي كتلته أكتر من كام كتلة شمسية بينتهي كمستعر أعظم من النمط الثاني؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D8%B9%D8%B1_%D8%A3%D8%B9%D8%B8%D9%85
+- `use39-26-soyuz-2018` - مركبات سويوز لسه بتستخدم في الرحلات الفضائية حتى سنة كام حسب الصفحة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%8A%D9%88%D8%B2_%28%D8%B9%D8%A7%D8%A6%D9%84%D8%A9_%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9%29
+- `use39-27-probe-accuracy-1m` - دقة تعيين مكان المسبار الفضائي بتوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%A8%D8%A7%D8%B1_%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
