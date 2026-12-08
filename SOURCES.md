@@ -4447,3 +4447,79 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
 - `use91-50-canada-1867` - كندا اتشكلت كفدرالية سنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
+
+## معلومات مفيدة (15 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use92-1-jordan-1921` - الأمير عبد الله بن الحسين أسس إمارة شرق الأردن سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86
+- `use92-2-algeria-58` - الجزائر بتتقسم إدارياً لكام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1
+- `use92-3-saudi-1902` - عبد العزيز آل سعود استرد إمارة الرياض سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9
+- `use92-4-sudan-2011` - جنوب السودان انفصل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86
+- `use92-5-iraq-46m` - عدد سكان العراق سنة 2024 قُدِر بنحو كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82
+- `use92-6-iraq-arabs` - نسبة العرب من الشعب العراقي بتتراوح بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82
+- `use92-7-morocco-37` - عدد سكان المغرب نحو كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8
+- `use92-8-morocco-300k` - استيطان الإنسان لبلاد المغرب الأقصى بيرجع لأكتر من كام ألف عام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8
+- `use92-9-yemen-43` - عدد سكان اليمن كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%85%D9%86
+- `use92-10-tunisia-coast` - طول الساحل التونسي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3
+- `use92-11-syria-1920` - استقلال سوريا اتعلن في 8 مارس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7
+- `use92-12-lebanon-7000` - أقدم دليل على استيطان الإنسان في لبنان بيرجع لأكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%86%D8%A7%D9%86
+- `use92-13-libya-95` - الصحراء بتشكل كام في المية من مساحة ليبيا؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7
+- `use92-14-egypt-120m` - عدد سكان مصر قُدِّر بأكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1
+- `use92-16-egypt-inhabited` - المساحة المأهولة في مصر كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1
+
+## معلومات مفيدة (18 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use93-1-spain-second` - إسبانيا تاني أكبر بلد في أوروبا الغربية من حيث المساحة بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7
+- `use93-2-italy-pop` - عدد سكان إيطاليا كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7
+- `use93-3-portugal-1143` - المملكة البرتغالية اتعترف بتأسيسها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84
+- `use93-4-portugal-oldest` - أنهي دولة بتدعي إنها أقدم دولة قومية أوروبية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84
+- `use93-5-sweden-area` - مساحة السويد كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF
+- `use93-6-sweden-pop` - عدد سكان السويد نحو كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF
+- `use93-7-uk-70m` - عدد سكان المملكة المتحدة تجاوز كام مليون نسمة أواخر 2026؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use93-8-uk-1800` - المملكة المتحدة اتأسست بموجب قانون الاتحاد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use93-9-norway-area` - مساحة النرويج الكلية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%B1%D9%88%D9%8A%D8%AC
+- `use93-10-norway-pop` - عدد سكان النرويج حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%B1%D9%88%D9%8A%D8%AC
+- `use93-11-greece-2021` - عدد سكان اليونان حسب تعداد 2021 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86
+- `use93-12-greece-unesco` - اليونان فيها كام موقع في قائمة اليونسكو للتراث العالمي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86
+- `use93-13-belgium-area` - مساحة بلجيكا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7
+- `use93-14-belgium-pop` - عدد سكان بلجيكا حوالي كام مليون حسب إحصاء 2025؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7
+- `use93-15-swiss-area` - مساحة سويسرا حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D8%A7
+- `use93-16-korea-pop` - عدد سكان كوريا الجنوبية يفوق كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use93-17-korea-2333` - تأسيس غوجوسون كان سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use93-18-netherlands-21` - كام في المية من سكان هولندا بيعيشوا في منطقة تحت مستوى سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7
