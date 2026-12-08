@@ -5047,3 +5047,54 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
 - `use103-26-greece-600` - العصور القديمة الكلاسيكية انتهت نحو سنة كام ميلادية؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+
+## معلومات مفيدة (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use104-1-amazon-1994` - شركة أمازون اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86_%28%D8%B4%D8%B1%D9%83%D8%A9%29
+- `use104-2-toyota-364` - عدد موظفي تويوتا حول العالم سنة 2017 كان كام موظف؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7
+- `use104-3-toyota-10m` - تويوتا أول شركة سيارات بتنتج أكتر من كام مليون سيارة سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7
+- `use104-4-toyota-2012` - تويوتا أعلنت إن إنتاجها الكلي بلغ 200 مليون سيارة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%8A%D9%88%D8%AA%D8%A7
+- `use104-5-google-1998` - شركة جوجل اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84
+- `use104-6-google-20164` - عدد موظفي جوجل بدوام كامل في 31 مارس 2009 كان كام موظف؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84
+- `use104-7-google-56` - لاري بايج وسيرجي برين بيسيطروا على كام في المية من قوة تصويت المساهمين؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84
+- `use104-9-iron-321` - الحديد بيجي في المرتبة الأولى في وفرة العناصر في الأرض بنسبة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use104-10-iron-1500` - استخراج الحديد بيحتاج درجات حرارة تصل لـ كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use104-12-gold-186700` - كمية الذهب في العالم وفق بيانات 2015 كانت حوالي كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use104-14-samsung-1938` - سامسونج اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC
+- `use104-15-samsung-1987` - إي بيونغ تشول مات سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC
+- `use104-16-facebook-2004` - فيسبوك اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83
+- `use104-17-facebook-307` - عدد مستخدمي فيسبوك النشطين شهرياً بحلول ديسمبر 2023 كان كام مليار؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83
+- `use104-18-microsoft-1974` - شركة مايكروسوفت اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA
+- `use104-20-nokia-97798` - عدد موظفي نوكيا كام موظف؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%88%D9%83%D9%8A%D8%A7
+- `use104-21-nokia-225` - حصة نوكيا من سوق الهواتف النقالة في الربع الأول 2012 كانت كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%88%D9%83%D9%8A%D8%A7
+- `use104-22-nissan-1932` - شركة نيسان موتورز اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B3%D8%A7%D9%86_%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B2
+- `use104-23-nissan-1999` - نيسان كانت على شفا الإفلاس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B3%D8%A7%D9%86_%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B2
+- `use104-24-x-280` - كل تغريدة على منصة إكس بتقتصر على كام حرف كحد أقصى؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%83%D8%B3_%28%D9%85%D9%86%D8%B5%D8%A9_%D8%AA%D9%88%D8%A7%D8%B5%D9%84%29
+- `use104-25-x-2006` - موقع إكس (تويتر) اتطلق أول مرة في يوليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%83%D8%B3_%28%D9%85%D9%86%D8%B5%D8%A9_%D8%AA%D9%88%D8%A7%D8%B5%D9%84%29
+- `use104-26-x-340` - بحلول 2012 كان بيتنشر على إكس أكتر من كام مليون تغريدة يومياً؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%83%D8%B3_%28%D9%85%D9%86%D8%B5%D8%A9_%D8%AA%D9%88%D8%A7%D8%B5%D9%84%29
+- `use104-28-gas-6000` - الطبقات الرسوبية اللي بتنتج بترول وغاز بتقع على أعماق بين 1000 و كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%B2_%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A
