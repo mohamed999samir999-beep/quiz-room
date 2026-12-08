@@ -2339,3 +2339,66 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%AF%D9%8A%D9%84_%D8%A8%D8%AD%D8%B1
 - `use41-23-jellyfish-age-500m` - قنديل البحر موجود على الأرض منذ أكتر من كام مليون سنة؟  
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%AF%D9%8A%D9%84_%D8%A8%D8%AD%D8%B1
+
+## Batch use42 (29 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use42-2-sun-mass-share` - الشمس بتشكل كام % من كتلة المجموعة الشمسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use42-3-sun-earth-mass` - كتلة الشمس تعادل كام ضعف كتلة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use42-4-sun-light-8min` - ضوء الشمس بيوصل الأرض في حوالي كام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use42-5-sun-stars-200b` - مجرتنا بتحوي تقريباً نحو كام مليار نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use42-6-moon-radius-quarter` - قطر القمر بيوصل لـ كام قطر الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use42-7-moon-mass-81` - كتلة القمر تصل لـ 1 على كام من كتلة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use42-8-mars-diameter` - قطر المريخ حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use42-9-mars-distance` - المريخ بيبعد عن الشمس حوالي كام مليون كلم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use42-10-jupiter-fifth` - المشتري هو الكوكب رقم كام بعدًا عن الشمس؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use42-11-jupiter-mass-third` - كتلة المشتري بتساوي كام كتلة باقي كواكب المجموعة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use42-12-saturn-density` - كثافة زحل بتوصل لـ كام كثافة الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use42-13-mercury-diameter` - قطر عطارد حوالي كام كلم؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use42-16-neptune-year` - نبتون بيدور حول الشمس مرة كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use42-17-uranus-1781` - أورانوس اتكتشف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use42-18-uranus-first-telescope` - أول كوكب اتكتشف من خلال التلسكوب هو؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use42-19-pluto-1930` - بلوتو اتكتشف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88
+- `use42-20-pluto-charon` - أكبر أقمار بلوتو اسمه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88
+- `use42-21-milkyway-thickness` - سمك درب التبانة حوالي كام سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use42-22-milkyway-stars-400` - درب التبانة بتحوي ما بين 200 لـ كام مليار نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use42-23-solar-center-27k` - المجموعة الشمسية بتبعد عن مركز المجرة حوالي كام ألف سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use42-24-lightyear-minute-18m` - الضوء بيقطع في الدقيقة كام مليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use42-25-lightyear-alpha` - أقرب نظام نجوم إلينا بيبعد عننا حوالي كام سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use42-26-meteor-height-100` - معظم الشهب بتحترق على ارتفاع ما بين 75 و كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%87%D8%A7%D8%A8
+- `use42-27-meteor-duration` - معظم الشهب مدة توهجها حوالي؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%87%D8%A7%D8%A8
+- `use42-28-bigbang-age` - عمر الكون بيقدر بحوالي كام مليار سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use42-29-blackhole-4m` - كتلة الثقب الأسود في مركز مجرتنا أكبر من كتلة الشمس بـ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D8%B1%D8%A9
+- `use42-30-supernova-600` - حرارة مركز النجم قبل المستعر الأعظم بتوصل لـ كام مليون درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D8%B9%D8%B1_%D8%A3%D8%B9%D8%B8%D9%85
+- `use42-31-asteroid-1801` - العلماء عرفوا حزام الكويكبات سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use42-32-nearest-star-sun` - أقرب نجم للأرض هو؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85
