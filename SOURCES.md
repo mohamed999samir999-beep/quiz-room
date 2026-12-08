@@ -5131,3 +5131,44 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3
 - `use105-22-elephant-2004` - الفيل الإفريقي اتدرج في قائمة الأنواع الضعيفة سنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+
+## معلومات مفيدة (18 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use106-5-nabawi-622` - المسجد النبوي اتبنى بعد الهجرة سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use106-6-nabawi-1994` - أكبر توسعة للمسجد النبوي كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use106-7-nabawi-1909` - المسجد النبوي أول مكان في الجزيرة العربية اتضاء بالمصابيح الكهربائية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use106-8-khalid-592` - خالد بن الوليد اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF
+- `use106-9-khalid-638` - عمر بن الخطاب عزل خالد بن الوليد من قيادة الجيوش سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF
+- `use106-10-tariq-711` - طارق بن زياد بدأ الفتح الإسلامي لشبه الجزيرة الأيبيرية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%B1%D9%82_%D8%A8%D9%86_%D8%B2%D9%8A%D8%A7%D8%AF
+- `use106-11-tariq-8` - شبه الجزيرة الأيبيرية فضلت تحت حكم المسلمين قرابة كام قرن؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%B1%D9%82_%D8%A8%D9%86_%D8%B2%D9%8A%D8%A7%D8%AF
+- `use106-12-umar-634` - عمر بن الخطاب تولى الخلافة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8
+- `use106-13-mecca-630` - فتح مكة كان سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D9%85%D9%83%D8%A9
+- `use106-15-dome-685` - عبد الملك بن مروان بدأ بناء قبة الصخرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9
+- `use106-16-dome-691` - بناء قبة الصخرة انتهى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9
+- `use106-17-fatih-1453` - السلطان محمد الفاتح حاصر القسطنطينية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD
+- `use106-18-harun-786` - هارون الرشيد بويع خليفةً سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%B1%D9%88%D9%86_%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF
+- `use106-19-harun-809` - حكم هارون الرشيد انتهى بوفاته سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%B1%D9%88%D9%86_%D8%A7%D9%84%D8%B1%D8%B4%D9%8A%D8%AF
+- `use106-20-hujra-13` - أبو بكر الصديق اتدفن سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9_%28%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%29
+- `use106-21-hujra-24` - عمر بن الخطاب اتدفن سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A9_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9_%28%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%29
+- `use106-22-badr-624` - غزوة بدر وقعت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D8%AF%D8%B1
+- `use106-23-badr-13march` - غزوة بدر وقعت في 17 رمضان الموافق يوم كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D8%AF%D8%B1
