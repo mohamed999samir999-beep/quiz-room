@@ -1,0 +1,210 @@
+[
+ {
+  "id": "use59-1-whaleshark-188",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "طول أكبر قرش حوتي معروف حوالي كام متر؟",
+  "options": [
+   "18.8",
+   "8.18",
+   "28.8",
+   "12"
+  ],
+  "answer": 0,
+  "why": "يبلغُ طول أكبر فردٍ معروفٍ منه حوالي 18.8 مترًا (62 قدمًا)",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%AD%D9%88%D8%AA%D9%8A"
+ },
+ {
+  "id": "use59-2-shrimp-2000",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الروبيان بيتنوع لحوالي كام نوع؟",
+  "options": [
+   "ألفي",
+   "ألف",
+   "ثلاثة آلاف",
+   "خمسمائة"
+  ],
+  "answer": 0,
+  "why": "يتنوع إلى حوالي ألفي نوع",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%8A%D8%A7%D9%86"
+ },
+ {
+  "id": "use59-3-octopus-8-arms",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الأخطبوط عنده كام مجس طويل؟",
+  "options": [
+   "ثمانية",
+   "ستة",
+   "عشرة",
+   "أربعة"
+  ],
+  "answer": 0,
+  "why": "له ثمانية مجسات طويلة تتخذ هيئة لوامس مليئة بالماصات",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AE%D8%B7%D8%A8%D9%88%D8%B7%D9%8A%D8%A7%D8%AA"
+ },
+ {
+  "id": "use59-4-starfish-no-brain",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "نجم البحر بيفتقر لوجود؟",
+  "options": [
+   "دماغ",
+   "أذرع",
+   "جلد",
+   "فم"
+  ],
+  "answer": 0,
+  "why": "كما يفتقر إلى وجود دماغ، لكنه يحتوي على جهاز عصبي مستقل",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1"
+ },
+ {
+  "id": "use59-5-urchin-spines",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "قنفذ البحر بيغطي جسمه عدد كبير من؟",
+  "options": [
+   "الأشواك",
+   "القشور",
+   "الريش",
+   "الصدف"
+  ],
+  "answer": 0,
+  "why": "يكسو جسمه عدد كبير من الأشواك",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D9%81%D8%B0_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1"
+ },
+ {
+  "id": "use59-6-coral-calcium",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "المرجان بيفرز كربونات الكالسيوم لتكوين هيكل؟",
+  "options": [
+   "عظمي صلب",
+   "رقيق",
+   "شفاف",
+   "مرن"
+  ],
+  "answer": 0,
+  "why": "وتفرز كربونات الكالسيوم لتكوين هيكل عظمي صلب",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%AC%D8%A7%D9%86"
+ },
+ {
+  "id": "use59-7-oyster-rocks",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "المحار بيعيش بلصق صدفاته على؟",
+  "options": [
+   "صخور البحر",
+   "الرمال",
+   "الطحالب",
+   "الأصداف"
+  ],
+  "answer": 0,
+  "why": "يعيش المَحَارُ بلصق صدفاته على صخور البحر، أو أي جسم صُلْب آخرَ في قيعان المحيطات والبحار",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D8%B1"
+ },
+ {
+  "id": "use59-8-squid-pen",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الحبار عنده صدفة كلسية داخلية اسمها؟",
+  "options": [
+   "لسان البحر",
+   "اللسان الأزرق",
+   "الصدفة الظهرية",
+   "المحارة"
+  ],
+  "answer": 0,
+  "why": "للحبابير صدفة كلسية داخلية تسمى بلسان البحر",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%A7%D8%B1"
+ },
+ {
+  "id": "use59-9-algae-photosynthesis",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "الطحالب بتاخد طاقة الضوء عن طريق؟",
+  "options": [
+   "التخليق الضوئي",
+   "التنفس",
+   "الهضم",
+   "التبخر"
+  ],
+  "answer": 0,
+  "why": "مجموعة من المتعضيات الحية القادرة على التقاط طاقة الضوء من خلال عملية التخليق الضوئي",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B7%D8%AD%D8%A7%D9%84%D8%A8"
+ },
+ {
+  "id": "use59-10-crab-sideways",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "السرطانات بتتميز بالقدرة على الجري؟",
+  "options": [
+   "جانبيًا",
+   "للأمام",
+   "للخلف",
+   "بشكل دائري"
+  ],
+  "answer": 0,
+  "why": "والقدرة على الجري جانبيًا، وعادةً الاختباء في الشقوق الصخرية",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B7%D8%A7%D9%86_%28%D8%AD%D9%8A%D9%88%D8%A7%D9%86%29"
+ },
+ {
+  "id": "use59-11-sealion-mane",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "أسد البحر اتسمى كده لوجود عرف حول رقبة الذكور يشبه؟",
+  "options": [
+   "لبدة الأسد",
+   "ذيل الحصان",
+   "ريش الطاووس",
+   "قرن الوعل"
+  ],
+  "answer": 0,
+  "why": "سمي أسد البحر لوجود عرف حول رقبة الذكور يشبه لبدة الأسد",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1"
+ },
+ {
+  "id": "use59-12-moonfish-livebearing",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "سمكة القمر اسمها العلمي Xiphophorus maculatus ومن الأسماك؟",
+  "options": [
+   "الولودة",
+   "البيوضة",
+   "المفترسة",
+   "المهاجرة"
+  ],
+  "answer": 0,
+  "why": "من الاسماك الولودة الجميلة حيث تتميز بعدة ألوان",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D9%83%D8%A9_%D8%A7%D9%84%D9%82%D9%85%D8%B1"
+ },
+ {
+  "id": "use59-13-salmon-family",
+  "category": "معلومات مفيدة",
+  "difficulty": "medium",
+  "q": "سمك السلمون بينتمي لعائلة؟",
+  "options": [
+   "السلمونيات",
+   "القرشيات",
+   "السلوريات",
+   "البلطيات"
+  ],
+  "answer": 0,
+  "why": "من عائلة السلمونيات (Salmonidae)",
+  "source": "ويكيبيديا العربية",
+  "sourceUrl": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%88%D9%86"
+ }
+]

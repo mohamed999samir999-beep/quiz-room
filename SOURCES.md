@@ -2999,3 +2999,69 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%B1%D9%87%D9%86%D8%A9_%D9%81%D9%8A%D8%AB%D8%A7%D8%BA%D9%88%D8%B1%D8%B3
 - `use55-19-euclid-elements` - إقليدس وضع أسس الهندسة في كتابه؟  
   https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A5%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9
+
+## معلومات مفيدة (15 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use58-1-prophetmosque-622` - المسجد النبوي بناه النبي محمد بعد هجرته سنة 1 هـ الموافق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use58-2-tajmahal-1648` - تاج محل شيده شاه جهان في الفترة من 1630 لـ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use58-3-tajmahal-white-marble` - تاج محل ضريح من الرخام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use58-4-alhambra-1238` - بناء قصر الحمراء بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use58-5-alhambra-1273` - بناء قصر الحمراء انتهى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use58-6-minaret-first-16` - أول مئذنة في الإسلام اتبنت عام كام للهجرة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%B0%D9%86%D8%A9
+- `use58-7-minaret-14-centuries` - مئذنة مسجد عمر بن الخطاب محافظة على شكلها لأكتر من كام قرن؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%B0%D9%86%D8%A9
+- `use58-8-ibntulun-877` - مسجد ابن طولون أمر ببنائه أحمد بن طولون سنة 877 ميلادية اللي توافق كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D8%A8%D9%86_%D8%B7%D9%88%D9%84%D9%88%D9%86
+- `use58-9-zayed-6th-area` - جامع الشيخ زايد سادس أكبر مسجد في العالم من حيث؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B2%D8%A7%D9%8A%D8%AF
+- `use58-10-dome-hemisphere` - القبة بأبسط أشكالها عبارة عن نصف؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9
+- `use58-11-aqsa-first-qibla` - المسجد الأقصى هو أول القبلتين في؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89
+- `use58-12-haram-greatest` - أعظم مسجد في الإسلام هو؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85
+- `use58-13-prophetmosque-second` - المسجد النبوي هو ثاني أقدس موقع في الإسلام بعد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A
+- `use58-14-sultanhassan-1356` - بناء مسجد السلطان حسن بدأ سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86
+- `use58-15-domeofrock-oldest` - قبة الصخرة بتُعتبر أقدم بناء إسلامي بقي محافظًا على؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9_%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D8%A9
+
+## معلومات مفيدة (13 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use59-1-whaleshark-188` - طول أكبر قرش حوتي معروف حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%AD%D9%88%D8%AA%D9%8A
+- `use59-2-shrimp-2000` - الروبيان بيتنوع لحوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%8A%D8%A7%D9%86
+- `use59-3-octopus-8-arms` - الأخطبوط عنده كام مجس طويل؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AE%D8%B7%D8%A8%D9%88%D8%B7%D9%8A%D8%A7%D8%AA
+- `use59-4-starfish-no-brain` - نجم البحر بيفتقر لوجود؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1
+- `use59-5-urchin-spines` - قنفذ البحر بيغطي جسمه عدد كبير من؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D9%81%D8%B0_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1
+- `use59-6-coral-calcium` - المرجان بيفرز كربونات الكالسيوم لتكوين هيكل؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use59-7-oyster-rocks` - المحار بيعيش بلصق صدفاته على؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D8%B1
+- `use59-8-squid-pen` - الحبار عنده صدفة كلسية داخلية اسمها؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%A7%D8%B1
+- `use59-9-algae-photosynthesis` - الطحالب بتاخد طاقة الضوء عن طريق؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%AD%D8%A7%D9%84%D8%A8
+- `use59-10-crab-sideways` - السرطانات بتتميز بالقدرة على الجري؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B7%D8%A7%D9%86_%28%D8%AD%D9%8A%D9%88%D8%A7%D9%86%29
+- `use59-11-sealion-mane` - أسد البحر اتسمى كده لوجود عرف حول رقبة الذكور يشبه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1
+- `use59-12-moonfish-livebearing` - سمكة القمر اسمها العلمي Xiphophorus maculatus ومن الأسماك؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D9%83%D8%A9_%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use59-13-salmon-family` - سمك السلمون بينتمي لعائلة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%88%D9%86
