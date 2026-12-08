@@ -1643,3 +1643,88 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86
 - `use29-64-iraq-pop-2024` - عدد سكان العراق سنة 2024 كان حوالي كام مليون نسمة؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82
+
+## Batch use30 (40 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use30-2-oxy-air-2094` - غاز الأكسجين بيشكل كام % من تركيب الغلاف الجوي للأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use30-3-oxy-ozone` - صيغة غاز الأوزون إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AC%D9%8A%D9%86
+- `use30-4-molecule-1811` - مصطلح الجزيء استخدم أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%A1
+- `use30-6-light-speed-km` - سرعة الضوء بتساوي حوالي كام كيلومتر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%B9%D8%A9_%D8%A7%D9%84%D8%B6%D9%88%D8%A1
+- `use30-7-sound-speed-343` - سرعة الصوت في الهواء العادي حوالي كام متر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
+- `use30-8-sound-hearing-20` - الإنسان بيسمع ترددات من حوالي كام هيرتز؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
+- `use30-9-atm-nitrogen-78` - نسبة النيتروجين في الغلاف الجوي كام %؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%BA%D8%B7_%D8%AC%D9%88%D9%8A
+- `use30-10-atm-sea-level` - الضغط الجوي عند مستوى سطح البحر كام بار؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%BA%D8%B7_%D8%AC%D9%88%D9%8A
+- `use30-11-light-wavelength-400` - الطول الموجي للضوء المرئي بيبدأ من حوالي كام نانومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D8%A1
+- `use30-12-energy-1905` - أينشتاين كتب تكافؤ المادة والطاقة في النسبية الخاصة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9
+- `use30-13-energy-hiroshima-1945` - القنبلة الذرية اللي ألقيت على هيروشيما كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9
+- `use30-14-nuclear-13` - نسبة الكهرباء المنتجة من الطاقة النووية في 2009 كانت حوالي كام %؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9_%D9%86%D9%88%D9%88%D9%8A%D8%A9
+- `use30-15-nuclear-subs-150` - أكتر من كام غواصة بتعمل بالطاقة النووية؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9_%D9%86%D9%88%D9%88%D9%8A%D8%A9
+- `use30-16-bulb-1879` - إديسون ابتكر أول مصباح كهربائي عملي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use30-17-bulb-40hours` - أول مصباح لإديسون فضل شغال كام ساعة متواصلة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use30-18-phone-2002` - مجلس النواب الأمريكي اعترف بميوتشي كمخترع للهاتف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81
+- `use30-19-h-atomic-1` - العدد الذري للهيدروجين كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use30-20-h-proteum` - إيه اسم أكثر نظائر الهيدروجين وفرةً؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use30-21-periodic-1869` - مندلييف نشر أول جدول دوري معروف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+- `use30-22-periodic-118` - العناصر المكتشفة أو المركبة بتوصل لحد العدد الذري كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A
+- `use30-23-battery-thales` - طاليس عاش في الفترة من حوالي كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9
+- `use30-24-battery-baghdad-1940` - فيلهلم كونج أشار سنة كام إن الجرة الفخارية قد تكون أول بطارية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9
+- `use30-25-archimedes-dates` - أرخميدس عاش حوالي كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%AE%D9%85%D9%8A%D8%AF%D8%B3
+- `use30-26-archimedes-1906` - أعمال أرخميدس المفقودة اتلقت في طرسية أرخميدس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%AE%D9%85%D9%8A%D8%AF%D8%B3
+- `use30-27-einstein-born-1879` - أينشتاين اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%A8%D8%B1%D8%AA_%D8%A3%D9%8A%D9%86%D8%B4%D8%AA%D8%A7%D9%8A%D9%86
+- `use30-28-einstein-gr-1915` - أينشتاين طرح النسبية العامة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%A8%D8%B1%D8%AA_%D8%A3%D9%8A%D9%86%D8%B4%D8%AA%D8%A7%D9%8A%D9%86
+- `use30-29-newton-principia-1687` - كتاب نيوتن الأصول الرياضية اتنشر أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%AD%D8%A7%D9%82_%D9%86%D9%8A%D9%88%D8%AA%D9%86
+- `use30-31-edison-1093` - إديسون عنده كام براءة اختراع أمريكية؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D8%A5%D8%AF%D9%8A%D8%B3%D9%88%D9%86
+- `use30-32-edison-menlo-1876` - مختبر مينلو بارك اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D8%A5%D8%AF%D9%8A%D8%B3%D9%88%D9%86
+- `use30-33-car-1769` - أول نموذج لسيارة بمحرك عمله كونيو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use30-34-car-2002` - عدد سيارات الركاب في العالم سنة 2002 كان حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use30-36-train-1789` - إنجلترا استخدمت السكك الحديدية أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use30-37-train-500` - سرعة القطارات الكهربائية بتوصل لأكتر من كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use30-38-tesla-1884` - تسلا هاجر لأمريكا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%83%D9%88%D9%84%D8%A7_%D8%AA%D8%B3%D9%84%D8%A7
+- `use30-39-tesla-citizen-1891` - تسلا حصل على المواطنة الأمريكية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%83%D9%88%D9%84%D8%A7_%D8%AA%D8%B3%D9%84%D8%A7
+- `use30-40-bell-1876` - غراهام بل حصل على أول براءة أمريكية لجهاز الهاتف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D8%BA%D8%B1%D8%A7%D9%87%D8%A7%D9%85_%D8%A8%D9%84
+- `use30-41-steam-86` - كام % من الطاقة الكهربائية في العالم بتتولد بالتوربينات البخارية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use30-42-watt-dates` - جيمس واط عاش من سنة كام لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use30-43-hp-0746` - 1 كيلوواط بيساوي كام حصان؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use30-44-galileo-died-1642` - غاليليو اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D9%84%D9%8A%D9%84%D9%8A%D9%88_%D8%BA%D8%A7%D9%84%D9%8A%D9%84%D9%8A
