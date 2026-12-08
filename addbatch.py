@@ -80,6 +80,8 @@ def main():
             problems.append(f'{where}: bad difficulty {q["difficulty"]}')
         if not str(q['why']).strip():
             problems.append(f'{where}: no source in why')
+        if str(q['why']).startswith('http') or (q.get('sourceUrl') and not str(q['sourceUrl']).startswith('http')):
+            problems.append(f'{where}: why and sourceUrl are swapped - why must be the sentence from the page, sourceUrl the link')
         if not isinstance(q['options'], list) or len(q['options']) != 4:
             problems.append(f'{where}: needs exactly 4 options')
         elif not (isinstance(q['answer'], int) and 0 <= q['answer'] < 4):

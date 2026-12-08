@@ -735,3 +735,76 @@ Fixes applied after a check of every useful-info batch added since use10:
 - Medical advice removed: the tetanus question telling a vaccinated person when to get a booster within 24 hours of a wound was dropped as advice, not a fact. The CPR questions were rephrased to attribute the numbers to the resuscitation guidelines instead of reading as instructions.
 - Missing date added where the number only means something with it: tooth decay 3.6 billion people and 620 million children are now marked as 2016, and TB deaths as 2021.
 - Field bug fixed: 348 questions from use10-use19 had the explanation and the source URL swapped, so the site showed a raw URL as the explanation and the source link pointed at prose. Both fields were corrected on every affected question.
+
+## Batch use20 (34 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use20-1-bicarb-formula` - الصيغة الكيميائية لبيكربونات الصوديوم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%83%D8%B1%D8%A8%D9%88%D9%86%D8%A7%D8%AA_%D8%A7%D9%84%D8%B5%D9%88%D8%AF%D9%8A%D9%88%D9%85
+- `use20-2-canning-1804` - مين اكتشف سنة 1804 إن السوائل ممكن تتحفظ في عبوات زجاجية مغلقة في ماء مغلي؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D9%84%D9%8A%D8%A8
+- `use20-3-vinegar-formula` - الصيغة الكيميائية للخل (حمض الخليك) إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84
+- `use20-4-sugar-2011` - إنتاج السكر في العالم سنة 2011 كان كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%B1
+- `use20-5-sugar-per-person` - الشخص العادي بيستهلك كام كيلوجرام سكر في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%B1
+- `use20-6-sugar-calories` - استهلاك السكر بيعادل أكتر من كام سعرة حرارية للشخص في اليوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%B1
+- `use20-7-sucrose-parts` - السكروز بيتكون من اتحاد وحدتين من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%B1%D9%88%D8%B2
+- `use20-8-shampoo-water` - الماء بيشكل كام في المية من الشامبو؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%85%D8%A8%D9%88
+- `use20-9-shampoo-perfume` - نسبة المواد المعطرة والحافظة في الشامبو كام تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%85%D8%A8%D9%88
+- `use20-10-caffeine-receptor` - الكافيين بيعمل إيه عشان ينشط؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%81%D9%8A%D9%8A%D9%86
+- `use20-11-toothpaste-1900` - بحلول سنة 1900 إيه اللي اتضاف لصودا الخبيز في معجون الأسنان؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%AC%D9%88%D9%86_%D8%A3%D8%B3%D9%86%D8%A7%D9%86
+- `use20-12-starch-formula` - الصيغة الكيميائية للنشا إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B4%D8%A7
+- `use20-13-starch-glucose` - النشا بيتكون من تكاثف أكتر من كام وحدة من الألفا جلوكوز؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B4%D8%A7
+- `use20-14-starch-calories` - القيمة الحرارية للنشا كام سعرة لكل 100 جرام جافة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B4%D8%A7
+- `use20-15-aspartame-sweet` - الأسبرتام أحلى من السكر بكام مرة تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%A8%D8%B1%D8%AA%D8%A7%D9%85
+- `use20-16-aspartame-code` - الرمز الأوروبي للمحلي الصناعي الأسبرتام إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%A8%D8%B1%D8%AA%D8%A7%D9%85
+- `use20-17-aspartame-iarc` - في يوليو 2023 الوكالة الدولية لبحوث السرطان حطت الأسبرتام في أي مجموعة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%A8%D8%B1%D8%AA%D8%A7%D9%85
+- `use20-18-acetone-boil` - درجة غليان الأسيتون كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D8%AA%D9%88%D9%86
+- `use20-19-acetone-2009` - إنتاج الأسيتون في العالم سنة 2009 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D8%AA%D9%88%D9%86
+- `use20-20-ammonia-formula` - الصيغة الكيميائية للأمونيا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D9%88%D9%86%D9%8A%D8%A7
+- `use20-21-ethanol-formula` - الصيغة الكيميائية للإيثانول إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%AB%D8%A7%D9%86%D9%88%D9%84
+- `use20-22-potassium-atomic` - العدد الذري للبوتاسيوم كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%AA%D8%A7%D8%B3%D9%8A%D9%88%D9%85
+- `use20-23-potassium-isotopes` - البوتاسيوم ليه كام نظير طبيعي؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%AA%D8%A7%D8%B3%D9%8A%D9%88%D9%85
+- `use20-24-sodium-atomic` - العدد الذري للصوديوم كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AF%D9%8A%D9%88%D9%85
+- `use20-25-toothbrush-1498` - أول فرشاة أسنان اتصنعت سنة كام وكانت فين؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9_%D8%A3%D8%B3%D9%86%D8%A7%D9%86
+- `use20-26-toothbrush-1938` - شعر الحيوانات في فرشاة الأسنان اتستبدل بمواد صناعية (نايلون) سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9_%D8%A3%D8%B3%D9%86%D8%A7%D9%86
+- `use20-27-chlorine-atomic` - العدد الذري للكلور كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%88%D8%B1
+- `use20-28-chlorine-1774` - مين أول من وصف غاز الكلور سنة 1774؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%88%D8%B1
+- `use20-29-sun-diameter` - قطر الشمس كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use20-30-sun-mass-share` - كتلة الشمس بتشكل كام في المية من كتلة المجموعة الشمسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use20-31-sun-hydrogen` - الهيدروجين بيشكل كام من مكونات الكتلة الشمسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use20-32-sun-galaxy-stars` - مجرتنا درب التبانة فيها حوالي كام نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use20-33-calorie-def` - السعرة الحرارية بتعرّف بأنها كمية الحرارة اللازمة لرفع حرارة كام جرام ماء درجة واحدة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%B1%D8%A9
+- `use20-34-nutrition-temp` - التغذية بتثبت درجة حرارة الجسم عند كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9
