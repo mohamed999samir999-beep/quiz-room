@@ -893,3 +893,84 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
 - `use21-40-cb-c14` - أنهي نظير للكربون بيستخدم في التأريخ الإشعاعي؟  
   https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A8%D9%88%D9%86
+
+## Batch use22 (38 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use22-1-earth-age` - عمر الأرض حوالي كام مليار سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%B6
+- `use22-2-earth-people` - كام شخص بيعيش على الأرض دلوقتي تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%B6
+- `use22-3-earth-countries` - البشر موزعين على حوالي كام دولة مستقلة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%B6
+- `use22-4-moon-mass-share` - كتلة القمر بالنسبة لكتلة الأرض كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use22-5-moon-apollo11` - أنهي رحلة كانت أول بعثة بشرية توصل القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use22-6-mars-distance` - المريخ بيدور حول الشمس على بعد كام من الشمس؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use22-7-mars-moons` - أسماء قمري المريخ إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use22-8-mars-temp` - أعلى درجة حرارة على سطح المريخ كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use22-9-jupiter-moons` - كام قمر بيدور حول المشتري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use22-10-jupiter-galileo` - أقمار المشتري الكبيرة الأربعة اكتشفها مين وسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use22-11-saturn-winds` - سرعة الرياح على سطح زحل بتقارب كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use22-12-saturn-moons` - كام قمر معروف بيدور حول زحل (من غير القميرات الصغيرة)؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use22-13-mercury-diameter` - قطر عطارد كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use22-14-mercury-year` - سنة عطارد (دورته حول الشمس) كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use22-15-mercury-mariner` - أول مسبار زار عطارد رسم خرائط لحوالي كام من سطحه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use22-16-venus-distance` - الزهرة بتبعد عن الشمس كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A9
+- `use22-17-venus-transit` - عبور الزهرة اتشوف سنة 2012، والعبور اللي قبله كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A9
+- `use22-18-pacific-area` - مساحة المحيط الهادئ كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use22-19-pacific-mariana` - أعمق نقطة في العالم (خندق ماريانا) عمقها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use22-20-pacific-balboa` - مين أول أوروبي شاف المحيط الهادئ وسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use22-21-redsea-area` - مساحة البحر الأحمر كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use22-22-redsea-depth` - أقصى عمق في البحر الأحمر كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use22-23-redsea-coral` - البحر الأحمر موطن لحوالي كام نوع من الشعب المرجانية الصلبة واللينة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use22-24-med-area` - مساحة البحر الأبيض المتوسط كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use22-25-med-gibraltar` - عرض مضيق جبل طارق اللي بيوصل المتوسط بالأطلسي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use22-26-alex-founded` - الإسكندرية بدأ إنشاؤها على يد الإسكندر الأكبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use22-27-alex-pop` - عدد سكان الإسكندرية في 1 يوليو 2024 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use22-28-alex-lighthouse` - ارتفاع فنار الإسكندرية القديم كان حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use22-29-cairo-founded` - بناء القاهرة (العاصمة الفاطمية) بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use22-30-cairo-pop` - عدد سكان القاهرة الكبرى حسب إحصائيات 2021 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use22-31-egypt-area` - مساحة مصر كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1
+- `use22-32-egypt-pop` - عدد سكان مصر اتقدر بأكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1
+- `use22-33-japan-islands` - اليابان بتتكون من حوالي كام جزيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use22-34-japan-prefectures` - اليابان بتتألف من كام محافظة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use22-35-pyramid-height` - الارتفاع الأصلي للهرم الأكبر كان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use22-36-pyramid-years` - بناء الهرم الأكبر استمر كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use22-37-sound-speed` - سرعة الصوت في الهواء العادي كام متر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
+- `use22-38-sound-hearing` - الإنسان بيسمع ترددات من كام لكام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
