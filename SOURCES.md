@@ -2017,3 +2017,99 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89
 - `use35-19-bloodtype-o-china` - في الصين عدد حاملي فئة الدم O Rh السلبي واحد من كام فرد؟  
   https://ar.wikipedia.org/wiki/%D9%81%D8%A6%D8%A7%D8%AA_%D8%A7%D9%84%D8%AF%D9%85
+
+## Batch use36 (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use36-1-chess-pieces-16` - كل لاعب في الشطرنج بيبدأ المباراة بكام قطعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use36-2-chess-modern-15` - الشطرنج الحديث نتج في أواخر القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use36-3-f1-speed-320` - سرعة سيارات الفورمولا واحد ممكن تتخطى كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D8%B1%D9%85%D9%88%D9%84%D8%A7_1
+- `use36-4-f1-rpm-22000` - دورات محرك الفورمولا 1 بتوصل لـ كام دورة في الدقيقة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D8%B1%D9%85%D9%88%D9%84%D8%A7_1
+- `use36-5-f1-1999` - ظهور حلبات في البحرين والصين وماليزيا بدأ من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D8%B1%D9%85%D9%88%D9%84%D8%A7_1
+- `use36-6-afcon-1957` - أول بطولة لكأس الأمم الإفريقية اتعملت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9
+- `use36-7-afcon-1968` - كأس الأمم الإفريقية بقت بتتنظم كل كام سنة من 1968؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9
+- `use36-8-wc-1930` - كأس العالم بتتقام كل 4 سنين من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use36-9-wc-48` - عدد المنتخبات في كأس العالم من 2026 كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use36-10-wc-brazil-5` - البرازيل كسبت كأس العالم كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
+- `use36-11-basketball-3m` - ارتفاع السلة في كرة السلة كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9
+- `use36-12-football-250m` - كام مليون لاعب بيلعبوا كرة القدم في أكتر من مائتي دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use36-13-football-1863` - قوانين كرة القدم اتحطت سنة كام في إنجلترا؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use36-14-handball-7` - فريق كرة اليد فيه كام لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%8A%D8%AF
+- `use36-15-handball-30` - شوط كرة اليد مدته كام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%8A%D8%AF
+- `use36-17-marathon-1896` - الماراثون دخل الأولمبياد للرجال سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use36-18-marathon-1984` - ماراثون الإناث دخل الأولمبياد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use36-19-boxing-rounds` - الجولات في الملاكمة بتتراوح من كام لكام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D9%83%D9%85%D8%A9
+- `use36-20-brazil-fifa-1923` - منتخب البرازيل عضو في الفيفا من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AA%D8%AE%D8%A8_%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use36-21-ahly-1907` - النادي الأهلي اتأسس في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A_%28%D9%85%D8%B5%D8%B1%29
+- `use36-22-ahly-25-african` - الأهلي كسب كام بطولة إفريقية قارية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A_%28%D9%85%D8%B5%D8%B1%29
+- `use36-23-ahly-league-45` - الأهلي كسب درع الدوري المصري كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A_%28%D9%85%D8%B5%D8%B1%29
+- `use36-24-campnou-1957` - ملعب كامب نو اتفتح في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%85%D8%A8_%D9%86%D9%88
+- `use36-25-campnou-99354` - كامب نو بيتسع لحضور حوالي كام متفرج؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%85%D8%A8_%D9%86%D9%88
+- `use36-26-tennis-1961` - لحد سنة كام كان لازم اللاعب يضع قدم على الأرض في كل أوقات المباراة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B6%D8%B1%D8%A8
+- `use36-27-tennis-tiebreak` - في أي عقد اتعتمد الشوط الفاصل (تاي بريك) في التنس؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B6%D8%B1%D8%A8
+
+## Batch use37 (17 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use37-1-opera-1600` - الأوبرا نشأت في إيطاليا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D8%B1%D8%A7
+- `use37-2-british-museum-1753` - المتحف البريطاني اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use37-3-british-museum-1759` - المتحف البريطاني اتفتح للجمهور أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use37-4-british-museum-1881` - أول مؤسسة فرعية للمتحف البريطاني كانت متحف التاريخ الطبيعي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use37-5-piano-1700` - البيانو اخترعه بارتولوميو كريستوفوري حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D9%88
+- `use37-6-oscar-1929` - أول حفل لجوائز الأوسكار كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%83%D8%A7%D8%B1
+- `use37-7-oscar-radio-1930` - الأوسكار اتبث على الراديو أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%83%D8%A7%D8%B1
+- `use37-8-oscar-tv-1953` - الأوسكار اتبث على التلفاز أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%83%D8%A7%D8%B1
+- `use37-9-oscar-92nd` - حفل الأوسكار رقم 92 اتعمل في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D9%83%D8%A7%D8%B1
+- `use37-10-oud-strings` - آلة العود فيها كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use37-11-oud-unesco-2022` - صناعة الأعواد اتحطت على قائمة اليونسكو للتراث غير المادي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use37-12-guitar-frets-20` - ذراع الجيتار المعهود بيتقسم لكام موضع؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use37-13-louvre-1190` - متحف اللوفر كان بالأصل قلعة بناها فيليب أوغوست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use37-14-louvre-1692` - المبنى شغلته أكاديميتان للتمثيل والنحت والرسم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use37-15-louvre-100years` - الأكاديميتان فضلت في مبنى اللوفر كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use37-16-cannes-1946` - تأسيس مهرجان كان السينمائي بيرجع لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A
+- `use37-17-sculpture-4500` - فن النحت معروف من حوالي كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%AA
