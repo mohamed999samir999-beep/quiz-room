@@ -3403,3 +3403,104 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA
 - `use67-18-light-700` - الطول الموجي للضوء المرئي بيوصل لـ كام نانومتر؟  
   https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D8%A1
+
+## معلومات مفيدة (19 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use68-1-aswan-unesco-2005` - أسوان اتسجلت في قائمة اليونسكو للحرف والفنون منذ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%88%D8%A7%D9%86
+- `use68-2-luxor-416` - مساحة الأقصر حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use68-3-luxor-670` - الأقصر تبعد عن القاهرة حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use68-4-alex-331bc` - الإسكندرية بدأ إنشاؤها على يد الإسكندر الأكبر سنة كام ق.م؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use68-5-alex-55km` - طول الإسكندرية بيُقدر بحوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use68-6-alex-lighthouse-120` - ارتفاع فنار الإسكندرية كان حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use68-7-alex-oldlibrary-700000` - مكتبة الإسكندرية القديمة كانت بتضم أكتر من كام مجلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use68-8-alex-newlibrary-8m` - مكتبة الإسكندرية الجديدة بتحتوي على أكتر من كام مليون كتاب؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use68-9-highdam-1960` - السد العالي بدأ تشييده سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use68-13-nasser-83` - بحيرة ناصر بتمثل كام من المساحة الكلية للبحيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%86%D8%A7%D8%B5%D8%B1
+- `use68-16-suez-1869` - قناة السويس اتفتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use68-17-suez-99` - امتياز حفر وتشغيل قناة السويس كان لمدة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use68-18-suez-120k` - أكتر من كام ألف عامل مصري ماتوا أثناء حفر قناة السويس؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use68-19-egypt-1010408` - مساحة مصر نحو كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1
+- `use68-20-egypt-27` - مصر إداريًا بتنقسم لـ كام محافظة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1
+- `use68-22-sinai-1967` - حرب يونيو كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B3%D9%8A%D9%86%D8%A7%D8%A1
+- `use68-23-cairo-21322750` - عدد سكان القاهرة الكبرى سنة 2021 كان حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use68-24-cairo-969` - جوهر الصقلي بدأ بناء القاهرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use68-25-portsaid-1859` - العمل على إنشاء بورسعيد بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF
+
+## معلومات مفيدة (13 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use69-2-apollo-1972` - مهمات برنامج أبولو استمرت لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B3%D8%A7
+- `use69-3-voyager1-1977` - مسبار فوياجر 1 أُطلق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use69-4-voyager1-722` - وزن مسبار فوياجر 1 كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use69-5-voyager1-2013` - فوياجر 1 بقى أول مركبة أرضية تغادر النظام الشمسي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use69-7-iss-93` - محطة الفضاء الدولية بتدور حول الأرض في حوالي كام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use69-10-shuttle-32` - المكوك الفضائي يقدر ينقل حمولة تصل لـ كام طن؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D9%88%D9%83_%D9%81%D8%B6%D8%A7%D8%A1
+- `use69-12-sputnik-3weeks` - سبوتنك 1 فضل يعمل كام أسبوع لحد ما بطارياته خلصت؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use69-13-curiosity-2011` - مختبر علوم المريخ أُطلق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%AA%D8%A8%D8%B1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use69-14-curiosity-2012` - مختبر علوم المريخ هبط على سطح المريخ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%AA%D8%A8%D8%B1_%D8%B9%D9%84%D9%88%D9%85_%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use69-15-webb-2021` - تلسكوب جيمس ويب أُطلق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use69-16-webb-18` - المرآة الأساسية لتلسكوب جيمس ويب بتتكون من كام قطعة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use69-17-webb-15m` - تلسكوب جيمس ويب بيتموضع على بعد كام مليون كيلومتر خلف الأرض والشمس؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use69-19-gagarin-1961` - يوري جاجارين طار للفضاء سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%8A_%D8%AC%D8%A7%D8%AC%D8%A7%D8%B1%D9%8A%D9%86
+
+## معلومات مفيدة (11 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use70-1-salamander-550` - السمندر اسم شائع لأكتر من كام فصيلة حية من البرمائيات المذنبة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%86%D8%AF%D8%B1
+- `use70-2-salamander-164m` - أقدم حفريات السمندر بترجع لأكتر من كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%86%D8%AF%D8%B1
+- `use70-4-falcon-65` - طول أكبر صقر بيوصل لـ كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use70-5-falcon-20` - قياس أصغر أنواع الصقور كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use70-6-scorpion-2000` - يوجد من العقارب في العالم حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D8%B1%D8%A8
+- `use70-7-ostrich-70` - النعامة بتجري بسرعة كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%A7%D9%85%D8%A9
+- `use70-8-ant-99m` - النمل اتطور من أسلاف أشباه الدبابير قبل حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use70-9-ant-13800` - اتصنف أكتر من كام نوع من النمل من إجمالي 22,000 نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use70-10-owl-200` - رتبة البوميات بتضم أكتر من كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%85%D9%8A%D8%A7%D8%AA
+- `use70-11-bat-50m` - الخفافيش كانت بتتنقل في السماء المظلمة منذ كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%A7%D8%B4%D9%8A%D8%A7%D8%AA
+- `use70-12-crow-200` - الفايكنج استخدموا الغراب في الإبحار لأنه بيتجه لليابسة لو لقاها أقرب من كام ميل؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D8%A7%D8%A8
