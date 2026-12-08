@@ -3975,3 +3975,81 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
 - `use81-18-salt-8000` - معالجة الملح بترجع لـ كام سنة؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+
+## معلومات مفيدة (9 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use82-1-car-1769` - مين صنع أول نموذج لسيارة بمحرك سنة 1769؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use82-2-car-590` - سنة 2002 كان في العالم كام مليون سيارة ركاب؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use82-3-car-140` - عدد سيارات الركاب في الولايات المتحدة سنة 2002 كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use82-6-plane-1952` - أول طائرة ركاب نفاثة دخلت الخدمة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use82-7-plane-1799` - مين وضع مفهوم الطائرة الحديثة سنة 1799؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use82-8-plane-1891` - محاولات مين للطيران سنة 1891 كانت بداية الطيران المأهول؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use82-12-tv-4k` - من دقات العرض اللي بتقدمها أجهزة التلفاز المسطحة الحديثة غير 720p و1080p؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%A7%D8%B2
+- `use82-13-tv-timex` - الجيل الأول من الحواسيب المنزلية اللي استخدم التلفاز كشاشة اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%A7%D8%B2
+- `use82-15-bulb-40` - مصباح إديسون الأول فضل منور لمدة كام ساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+
+## معلومات مفيدة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use83-2-sphinx-khafre` - أبو الهول اتبنى في عهد الفرعون مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use83-3-sphinx-1798` - حملة نابليون على مصر كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use83-4-alex-331` - الإسكندرية اتبنت سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use83-5-alex-60pct` - ميناء الإسكندرية بيمر بيه كام في المية من واردات وصادرات مصر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use83-6-alex-area` - مساحة الإسكندرية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use83-10-dam-43m` - جسم السد العالي فيه حوالي كام مليون متر مكعب خرسانة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-11-dam-25000` - كام مهندس وعامل مصري شاركوا في بناء السد العالي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-12-dam-12gen` - السد العالي فيه كام مولد كهربائي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-13-dam-500` - بحيرة ناصر بتمتد لمسافة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-14-dam-heytham` - مين أول من طرح فكرة سد ضخم على النيل؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-15-dam-1967` - توليد الكهرباء من السد العالي بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-16-dam-1898` - البريطانيون بدأوا بناء أول سد على النيل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use83-18-museum-180k` - المتحف المصري بيضم أكتر من كام ألف قطعة أثرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A
+- `use83-19-pyramid-2560` - الهرم الأكبر اتبنى حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use83-21-pyramid-3800` - الهرم الأكبر فضل أعلى بناء على الأرض لمدة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use83-22-rosetta-196` - حجر رشيد نُقش بمرسوم صدر سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%B1%D8%B4%D9%8A%D8%AF
+- `use83-23-rosetta-1799` - حجر رشيد اتلاقى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%B1%D8%B4%D9%8A%D8%AF
+- `use83-24-rosetta-1822` - شامبليون نشر ترجمته للنصوص المصرية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%B1%D8%B4%D9%8A%D8%AF
+- `use83-25-qaitbay-882` - السلطان قايتباي بدأ بناء القلعة سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A
+- `use83-26-valley-63` - عدد المقابر المكتشفة في وادي الملوك حتى الآن كام؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
+- `use83-27-valley-1979` - وادي الملوك اعتُمد موقع تراث عالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
+- `use83-28-absimbal-290` - أبو سمبل بيقع على بعد كام كيلومتر جنوب غرب أسوان؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B3%D9%85%D8%A8%D9%84
+- `use83-29-karnak-1979` - الكرنك أُدرج ضمن قائمة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use83-30-karnak-25` - الكرنك على بعد كام كيلومتر شمال مدينة الأقصر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use83-31-civilization-335` - المتحف القومي للحضارة المصرية على مساحة كام فدان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9
