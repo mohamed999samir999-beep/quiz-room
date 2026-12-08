@@ -1524,3 +1524,122 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%A7%D8%B4%D9%8A%D8%A7%D8%AA
 - `use28-56-elephant-iucn-2004` - من سنة كام والفيل الإفريقي مدرج في القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة كنوع ضعيف؟  
   https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+
+## Batch use29 (57 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use29-1-sphinx-length-73` - طول تمثال أبو الهول كام متر من المخلب للذيل؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use29-2-sphinx-height-20` - ارتفاع أبو الهول كام متر من القاعدة لأعلى الرأس؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use29-3-luxor-area-416` - مساحة الأقصر حوالي كام كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use29-4-luxor-pop-289` - عدد سكان الأقصر حوالي كام نسمة حسب تقديرات 2024؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use29-5-redsea-area-438` - مساحة البحر الأحمر حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use29-6-redsea-length-1900` - طول البحر الأحمر حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use29-7-deadsea-depth-400` - منسوب شاطئ البحر الميت حوالي كام متر تحت سطح البحر حسب سجلات 2013؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use29-8-deadsea-salt-34` - نسبة الأملاح في البحر الميت حوالي كام %؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use29-10-dam-1960` - بناء السد العالي بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use29-11-dam-length-3600` - طول السد العالي حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use29-13-dam-cost-1b` - التكلفة الإجمالية لمشروع السد العالي بلغت كام مليار دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use29-14-dam-1971` - السد العالي اتفتتح رسمياً في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use29-15-museum-180k` - المتحف المصري بيضم أكتر من كام قطعة أثرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A
+- `use29-16-museum-1835` - تاريخ إنشاء المتحف المصري بيرجع لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A
+- `use29-17-valley-kings-63` - عدد المقابر المكتشفة في وادي الملوك وصل لكام مقبرة؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
+- `use29-18-valley-kings-1979` - وادي الملوك اتعتمد موقع للتراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%83
+- `use29-19-karnak-1979` - الكرنك أُدرج ضمن قائمة التراث العالمي لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use29-20-karnak-senusret` - بناء مجمع الكرنك بدأ في عهد مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use29-22-eiffel-1887` - بناء برج إيفل بدأ في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use29-23-eiffel-7m` - عدد زوار برج إيفل حوالي كام مليون زائر سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use29-25-taj-minaret-37` - طول مآذن تاج محل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use29-26-stonehenge-built` - علماء الآثار بيعتقدوا إن ستونهنج اتبنى بين كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+- `use29-27-stonehenge-25t` - وزن الحجر الواحد في حلقة ستونهنج الخارجية حوالي كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+- `use29-28-wall-21196` - طول سور الصين العظيم حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use29-29-wall-2007` - سور الصين العظيم اتختار من عجائب الدنيا السبع الجديدة في استطلاع سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use29-30-machu-2340` - ماتشو بيتشو موجودة على ارتفاع كام متر فوق سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AA%D8%B4%D9%88_%D8%A8%D9%8A%D8%AA%D8%B4%D9%88
+- `use29-31-machu-1983` - اليونسكو صنفت ماتشو بيتشو تراث عالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AA%D8%B4%D9%88_%D8%A8%D9%8A%D8%AA%D8%B4%D9%88
+- `use29-32-jordan-river-251` - طول نهر الأردن حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86
+- `use29-33-jordan-river-basin` - المساحة الإجمالية لحوض نهر الأردن حوالي كام كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86
+- `use29-34-pisa-1173` - بناء برج بيزا بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use29-35-pisa-199years` - بناء برج بيزا دام كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use29-37-sinai-area-60088` - مساحة شبه جزيرة سيناء حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B3%D9%8A%D9%86%D8%A7%D8%A1
+- `use29-38-bahrain-786` - مساحة البحرين كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86
+- `use29-39-bahrain-pop-1577` - عدد سكان البحرين حسب الإحصائية الرسمية 2023 كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86
+- `use29-40-algeria-area` - مساحة الجزائر حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1
+- `use29-41-algeria-wilayas-58` - الجزائر مقسمة إدارياً لكام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1
+- `use29-43-saudi-diriyah-1727` - إمارة الدرعية أسسها محمد بن سعود سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9
+- `use29-44-kuwait-area-17818` - مساحة الكويت كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA
+- `use29-45-kuwait-1613` - مدينة الكويت اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA
+- `use29-46-morocco-37m` - عدد سكان المغرب حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8
+- `use29-47-morocco-idrisid-788` - الدولة الإسلامية الأولى في المغرب اتأسست مع بداية حكم الأدارسة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8
+- `use29-48-yemen-area-555` - مساحة اليمن حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%85%D9%86
+- `use29-49-yemen-south-1967` - استقلال جنوب اليمن عن بريطانيا كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%85%D9%86
+- `use29-50-tunisia-area-163610` - مساحة تونس كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3
+- `use29-51-tunisia-president-2019` - قيس سعيد بقى رئيس تونس من تاريخ كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3
+- `use29-52-djibouti-area-23200` - مساحة جيبوتي حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A
+- `use29-53-djibouti-yemen-20` - سواحل اليمن بتبعد عن جيبوتي عبر البحر الأحمر حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A
+- `use29-54-qatar-1971` - قطر استقلت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%B1
+- `use29-55-qatar-pop-2022` - عدد سكان قطر سنة 2022 كان كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%B1
+- `use29-56-qatar-worldcup-2022` - قطر استضافت كأس العالم لكرة القدم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%B1
+- `use29-57-libya-area-18` - مساحة ليبيا حوالي كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7
+- `use29-58-libya-desert-95` - الصحراء بتشكل كام % من مساحة ليبيا؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7
+- `use29-59-libya-kingdom-1951` - ليبيا بقت مملكة مستقلة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7
+- `use29-60-mauritania-1960` - موريتانيا استقلت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7
+- `use29-61-mauritania-desert-90` - كام % من أراضي موريتانيا في الصحراء؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7
+- `use29-63-jordan-indep-1946` - الأردن استقل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86
+- `use29-64-iraq-pop-2024` - عدد سكان العراق سنة 2024 كان حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82
