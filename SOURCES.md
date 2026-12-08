@@ -1322,3 +1322,94 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%AA%D8%AF%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9_%D9%82%D8%B1%D8%B7%D8%A8%D8%A9_%D9%88%D8%AC%D8%A7%D9%85%D8%B9%D9%87%D8%A7
 - `use26-42-colosseum-century` - الكولوسيوم في روما اتبنى في القرن الكام ميلادي؟  
   https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3%D9%8A%D9%88%D9%85
+
+## Batch use27 (43 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use27-1-sina-born-980` - ابن سينا اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use27-2-sina-died-1037` - ابن سينا اتوفى سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use27-3-sina-books-200` - ابن سينا ألّف حوالي كام كتاب؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use27-4-haytham-dates` - ابن الهيثم عاش في الفترة من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85
+- `use27-5-alexander-born-356` - الإسكندر الأكبر اتولد سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use27-6-alexander-reign-336` - الإسكندر قعد على عرش مقدونيا سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use27-7-alexander-campaign-334` - حملة الإسكندر على بلاد فارس بدأت سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use27-8-byzantium-fell-1453` - الإمبراطورية البيزنطية سقطت بيد الدولة العثمانية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%B2%D9%86%D8%B7%D9%8A%D8%A9
+- `use27-9-byzantium-division-395` - الإمبراطورية الرومانية اتقسمت نهائياً سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A8%D9%8A%D8%B2%D9%86%D8%B7%D9%8A%D8%A9
+- `use27-10-rome-nominal-476` - روما فضلت العاصمة الاسمية للإمبراطورية لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9
+- `use27-11-caesar-killed-44` - يوليوس قيصر اتاغتال سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9
+- `use27-12-industrial-hobsbawm` - إريك هوبسباوم شاف إن الثورة الصناعية بدأت في بريطانيا في أنهي عقد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9
+- `use27-13-industrial-ashton` - تي إس أشتون قال إن الثورة الصناعية حدثت بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9
+- `use27-14-ww1-dates` - الحرب العالمية الأولى بدأت وانتهت في كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use27-15-ww1-soldiers` - اتجمع للحرب العالمية الأولى أكتر من كام عسكري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use27-16-ww1-dead` - الحرب العالمية الأولى مات فيها كام مقاتل وكام مدني؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use27-17-ww1-flu-1918` - الإنفلونزا الإسبانية اللي ارتبطت بالحرب العالمية الأولى كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89
+- `use27-18-ww2-dates` - الحرب العالمية الثانية بدأت وانتهت في كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use27-19-ww2-participants` - الحرب العالمية الثانية شارك فيها أكتر من كام شخص ومن كام بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use27-20-ww2-dead` - عدد قتلى الحرب العالمية الثانية كان بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use27-21-ww2-bombing` - القصف الاستراتيجي للمراكز السكنية في الحرب العالمية الثانية أودى بحياة حوالي كام شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9
+- `use27-22-umayyad-dates` - الدولة الأموية حكمت من سنة كام لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9
+- `use27-23-umayyad-capital` - عاصمة الدولة الأموية كانت فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9
+- `use27-24-abbasid-dates` - الدولة العباسية الفعلية استمرت من سنة كام لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use27-25-abbasid-revolution-747` - الثورة اللي قامت عليها الدولة العباسية انطلقت من خراسان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use27-26-july23-1952` - ثورة 23 يوليو قامت في 23 يوليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A9_23_%D9%8A%D9%88%D9%84%D9%8A%D9%88
+- `use27-27-britain-occupied-1882` - بريطانيا احتلت مصر من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A9_23_%D9%8A%D9%88%D9%84%D9%8A%D9%88
+- `use27-28-indus-dates` - حضارة وادي السند استمرت من كام لكام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use27-29-indus-peak` - حضارة وادي السند وصلت تمام نموها بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use27-30-indus-city-pop` - المدن الكبيرة في موهينجو دارو وهارابا وصلت لتعداد بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use27-31-indus-total-pop` - حضارة وادي السند في أوجها ضمت بين كام من الأفراد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use27-32-saladin-dates` - صلاح الدين الأيوبي عاش في الفترة من كام لكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A
+- `use27-33-cleopatra-queen-51` - كليوباترا حكمت مصر من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7
+- `use27-34-cleopatra-father-58` - والد كليوباترا اتنفى لروما سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7
+- `use27-35-khwarizmi-born-781` - الخوارزمي اتولد حوالي سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use27-36-khwarizmi-latin-1145` - كتاب الجبر للخوارزمي اترجم للاتينية حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use27-37-mali-ruled-1805` - محمد علي باشا اعتلى عرش مصر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A8%D8%A7%D8%B4%D8%A7
+- `use27-38-mali-dynasty-ended-1953` - دولة محمد علي انتهت بإلغاء الملكية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A8%D8%A7%D8%B4%D8%A7
+- `use27-39-egypt-unification-3200` - توحيد مصر العليا والسفلى حصل حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use27-40-egypt-ptolemaic-30bc` - حكم البطالمة لمصر انتهى سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use27-41-napoleon-empire-1815` - إمبراطورية نابليون سقطت واتفككت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%A8%D9%84%D9%8A%D9%88%D9%86_%D8%A8%D9%88%D9%86%D8%A7%D8%A8%D8%B1%D8%AA
+- `use27-42-caesar-born-100` - يوليوس قيصر اتولد سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D9%82%D9%8A%D8%B5%D8%B1
+- `use27-43-caesar-ruler-49` - يوليوس قيصر حكم روما من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D9%82%D9%8A%D8%B5%D8%B1
