@@ -1061,3 +1061,86 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%A7%D8%AD
 - `use23-41-grape-2440` - أقدم النقوش عن العنب بترجع لسنة كام قبل الميلاد؟  
   https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8
+
+## Batch use24 (39 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use24-1-car-first-1769` - أول نموذج لسيارة تعمل بمحرك صنعه جوزيف نيكولاس كونيو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use24-2-car-2002-world` - عدد سيارات الركاب في العالم سنة 2002 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use24-3-car-2002-us` - كام سيارة ركاب كانت في أمريكا سنة 2002؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9
+- `use24-4-plane-passengers` - الطيران التجاري بينقل أكتر من كام راكب في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use24-5-train-1789` - أول استخدام للسكك الحديدية في التاريخ كان في إنجلترا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use24-6-train-speed` - القطارات الكهربائية بتوصل لسرعات تفوق كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use24-7-satellite-first` - أول قمر صناعي في العالم (سبوتنيك 1) اتحط في المدار سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use24-8-satellite-count` - عدد الأقمار الصناعية اللي اتحطت في المدار وصل لحوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use24-9-satellite-orbit-2018` - حسب تقديرات 2018، كام قمر كان لسه في المدار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use24-10-satellite-geo` - الأقمار في المدار الجغرافي الثابت بتكون على ارتفاع كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%B1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A
+- `use24-11-bulb-hours` - أول مصباح إديسون العملي فضل منور لمدة كام ساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use24-12-battery-thales` - أول تجارب الكهرباء عند طاليس كانت منذ أكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9
+- `use24-13-battery-baghdad-1940` - سنة كام أشار فيلهلم كونج إن جرة بغداد قد تكون أول بطارية في التاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B1%D9%8A%D8%A9
+- `use24-14-gas-depth` - البترول والغاز الطبيعي بيتكونوا في أعماق بين كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%B2_%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A
+- `use24-15-istanbul-pop` - عدد سكان إسطنبول كام، وبيشكلوا كام من سكان تركيا؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use24-16-istanbul-330` - سنة كام قسطنطين الكبير خلى المدينة عاصمة للإمبراطورية؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use24-17-blacksea-area` - مساحة البحر الأسود كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
+- `use24-18-blacksea-depth` - أقصى عمق في البحر الأسود كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
+- `use24-19-blacksea-countries` - كام دولة عندها سواحل على البحر الأسود؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
+- `use24-20-deadsea-level` - منسوب شاطئ البحر الميت تحت مستوى سطح البحر بكام متر حسب سجلات 2013؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use24-21-deadsea-salt` - نسبة الأملاح في البحر الميت كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use24-22-deadsea-length` - طول البحر الميت حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use24-23-paris-pop-2010` - عدد سكان باريس في حدودها الإدارية سنة 2010 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use24-24-paris-gdp-2011` - الناتج المحلي الإجمالي لباريس سنة 2011 كان كام يورو؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use24-25-caspian-area` - بحر قزوين أكبر بحر مغلق في العالم بمساحة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use24-26-caspian-depth` - أقصى عمق في بحر قزوين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use24-27-berlin-pop` - عدد سكان برلين كام تقريباً؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
+- `use24-28-berlin-wall-1961` - جدار برلين اتبنى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
+- `use24-29-berlin-wall-1989` - جدار برلين سقط سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
+- `use24-30-rome-area` - مساحة روما كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7
+- `use24-31-tokyo-capital-1868` - طوكيو بقت عاصمة اليابان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use24-32-tokyo-pop-2023` - عدد سكان طوكيو سنة 2023 تجاوز كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use24-33-tokyo-metro-2024` - عدد سكان طوكيو الكبرى سنة 2024 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use24-34-london-pop` - عدد سكان لندن كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use24-35-moscow-pop` - عدد سكان موسكو داخل حدود المدينة أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use24-36-congo-length` - طول نهر الكونغو كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88
+- `use24-37-danube-length` - طول نهر الدانوب كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D9%88%D8%A8
+- `use24-38-gobi-area` - مساحة صحراء جوبي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%AC%D9%88%D8%A8%D9%8A
+- `use24-39-volga-length` - طول نهر الفولغا كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%BA%D8%A7
