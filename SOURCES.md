@@ -4295,3 +4295,155 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
 - `use89-9-cocoa-75` - شجرة الكاكاو بتوصل لارتفاع كام متر؟  
   https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use90-2-istanbul-19` - إسطنبول بتمثل كام في المية من سكان تركيا؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use90-3-istanbul-330` - قسطنطين الكبير خلى المدينة عاصمة للإمبراطورية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use90-4-istanbul-1923` - أنقرة بقت عاصمة تركيا بدل إسطنبول سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use90-5-istanbul-1930` - اسم المدينة اتغير رسميًا لإسطنبول سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use90-6-istanbul-2010` - إسطنبول كانت عاصمة مشتركة للثقافة الأوربية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use90-7-istanbul-1897` - عدد الزوار الأجانب لإسطنبول سنة 2025 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use90-8-paris-2243` - عدد سكان باريس في نطاقها الإداري سنة 2010 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use90-9-paris-607` - الناتج المحلي الإجمالي لباريس سنة 2011 كان كام مليار يورو؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use90-10-paris-1998` - ملعب فرنسا اتبنى لاستضافة كأس العالم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use90-11-paris-metro` - مترو باريس افتتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use90-12-berlin-1989` - سقوط جدار برلين كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
+- `use90-13-berlin-200k` - عدد طلاب برلين حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
+- `use90-15-beijing-2022` - بكين استضافت الأولمبياد الشتوية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D9%8A%D9%86
+- `use90-16-beijing-175` - بكين فيها كام سفارة أجنبية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D9%8A%D9%86
+- `use90-17-beijing-metro` - مترو بكين كان تاني أطول مترو أنفاق في العالم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D9%8A%D9%86
+- `use90-19-tokyo-14` - عدد سكان طوكيو سنة 2023 تجاوز كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use90-20-tokyo-41` - عدد سكان منطقة طوكيو الكبرى سنة 2024 كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use90-21-tokyo-600` - مساحة المنطقة الحضرية لطوكيو كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use90-22-lagos-21` - عدد سكان لاغوس أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D8%BA%D9%88%D8%B3
+- `use90-23-lagos-1991` - أبوجا بقت عاصمة نيجيريا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D8%BA%D9%88%D8%B3
+- `use90-24-london-15010295` - عدد سكان لندن مع ضواحيها سنة 2012 كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use90-25-london-1965` - لندن الكبرى اتأسست في أول أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use90-27-mumbai-bombay` - اسم مومباي القديم كان إيه لحد سنة 1995؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D9%85%D8%A8%D8%A7%D9%8A
+- `use90-28-mumbai-23` - عدد سكان منطقة مومباي الحضرية أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D9%85%D8%A8%D8%A7%D9%8A
+- `use90-29-nyc-1624` - نيويورك اتأسست كمركز تجاري سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use90-30-nyc-1785` - نيويورك كانت عاصمة أمريكا من سنة كام لـ 1790؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+
+## معلومات مفيدة (45 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use91-2-russia-40` - روسيا بتمتد على كام في المية من أوروبا؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7
+- `use91-4-russia-988` - كييف روس اعتنقت المسيحية الأرثوذكسية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7
+- `use91-6-china-23` - الصين بتتكون من كام مقاطعة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use91-7-china-96` - مساحة الصين كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use91-8-china-coast` - طول الساحل الشرقي للصين كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use91-9-china-221` - أسرة تشين وحّدت الصين سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use91-10-china-1949` - جمهورية الصين الشعبية اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use91-11-china-1978` - الصين بدأت إصلاحات اقتصادية قائمة على السوق سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86
+- `use91-12-india-1410` - عدد سكان الهند سنة 2023 فاق كام مليار إنسان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use91-13-india-1950` - الهند بقت جمهورية فيدرالية من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use91-14-india-1858` - حكم التاج البريطاني للهند بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use91-15-india-1947` - الهند اتقسمت سنة كام لدومينيونين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use91-16-india-361` - عدد سكان الهند سنة 1951 كان كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use91-17-india-forest` - نسبة الغطاء الحرجي في الهند كام في المية من مساحتها؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use91-18-us-jamestown` - مدينة جيمستاون اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use91-19-us-1776` - إعلان استقلال أمريكا صدر في 4 يوليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use91-20-us-1787` - الدستور الأمريكي اعتُمد في 17 سبتمبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use91-21-us-1791` - وثيقة الحقوق الأمريكية اتصدق عليها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use91-22-us-1870` - أمريكا بقت أكبر اقتصاد في العالم بحلول سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use91-24-japan-1947` - الدستور الياباني اتعمل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use91-25-japan-47` - اليابان بتتكون من كام محافظة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use91-26-japan-123` - عدد سكان اليابان سنة 2024 كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use91-27-japan-70` - المناطق الجبلية في اليابان بتمثل أكتر من كام في المية من أرضها؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use91-28-japan-area` - مساحة اليابان كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use91-29-japan-shinkansen` - سرعة قطارات الشينكانسن بين كام و300 كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use91-31-brazil-coast` - طول الساحل البرازيلي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use91-32-brazil-1889` - البرازيل بقت جمهورية رئاسية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use91-33-brazil-1988` - دستور البرازيل الحالي صيغ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84
+- `use91-34-mexico-area` - مساحة المكسيك حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use91-35-mexico-130` - عدد سكان المكسيك أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use91-36-mexico-1821` - استقلال المكسيك اتعرف بيه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use91-37-nigeria-36` - نيجيريا بتتكون من كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use91-38-nigeria-1960` - نيجيريا استقلت في أول أكتوبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use91-39-nigeria-206` - عدد سكان نيجيريا حسب تقديرات 2019 كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use91-40-australia-1901` - أستراليا بقت اتحاد فيدرالي في أول يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7
+- `use91-41-australia-1788` - أول استحواذ رسمي كامل على أستراليا كان في 26 يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7
+- `use91-42-germany-16` - ألمانيا بتتكون من كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use91-43-germany-9` - ألمانيا بتشارك حدود برية مع كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use91-44-germany-1871` - الإمبراطورية الألمانية اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use91-45-germany-1990` - إعادة توحيد ألمانيا كان في 3 أكتوبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7
+- `use91-46-indonesia-17000` - إندونيسيا بتضم أكتر من كام جزيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7
+- `use91-47-indonesia-1945` - إندونيسيا أعلنت استقلالها في 17 أغسطس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7
+- `use91-48-canada-10` - كندا بتتألف من كام مقاطعة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
+- `use91-49-canada-oil` - كندا بتنتج كام برميل نفط خام يوميًا؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
+- `use91-50-canada-1867` - كندا اتشكلت كفدرالية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7
