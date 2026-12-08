@@ -1728,3 +1728,80 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
 - `use30-44-galileo-died-1642` - غاليليو اتوفى سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D9%84%D9%8A%D9%84%D9%8A%D9%88_%D8%BA%D8%A7%D9%84%D9%8A%D9%84%D9%8A
+
+## Batch use31 (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use31-1-orange-2019-79` - كام مليون طن برتقال اتزرعوا في العالم سنة 2019؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84
+- `use31-2-orange-brazil-22` - البرازيل بتنتج كام % من إجمالي البرتقال في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84
+- `use31-3-bread-279` - كل مية جرام خبز بتدي كام كالوري؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D8%B2
+- `use31-4-sugar-2011-168` - العالم أنتج حوالي كام مليون طن سكر سنة 2011؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%B1
+- `use31-5-sugar-24kg` - الشخص العادي بيستهلك حوالي كام كجم سكر في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%B1
+- `use31-6-tea-9m` - شجرة الشاي في موطنها بتوصل لارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A
+- `use31-8-salt-35` - لتر مياه المحيط فيه حوالي كام جرام ملح؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use31-9-salt-8000` - معالجة الملح بترجع لحوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use31-10-salt-6` - الإنسان بيستهلك كام % من الإنتاج السنوي للملح؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use31-11-palm-30m` - ارتفاع شجرة النخيل بيوصل لـ كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use31-12-palm-100years` - شجرة النخيل ممكن عمرها يعدي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use31-13-honey-8000` - أقدم الدلائل على إنتاج العسل بترجع لـ كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B3%D9%84
+- `use31-14-honey-46` - ملعقة عسل قياسية (15 مل) بتدي كام سعرة حرارية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B3%D9%84
+- `use31-15-lion-250` - كتلة ذكور الأسد الكبيرة بتعدي كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use31-16-lion-8years` - ذكور الأسود نادراً بتعدي كام سنة في حياتها؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use31-17-parrot-398` - عدد أنواع الببغاوات كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A8%D8%BA%D8%A7%D8%A1
+- `use31-18-parrot-50m` - عدد الببغاوات اللي بتعيش في الأسر حوالي كام مليون سنة 2021؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A8%D8%BA%D8%A7%D8%A1
+- `use31-19-croc-12` - أنواع التماسيح كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use31-20-croc-3years` - التماسيح ممكن تعيش كام سنة بدون طعام في الحالات القصوى؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use31-21-snake-2700` - أنواع الثعابين على الأرض كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use31-22-snake-695` - الأناكوندا ممكن يوصل طولها لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use31-23-fox-27` - أنواع الثعالب حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D9%84%D8%A8
+- `use31-24-camel-94` - الجمل العربي بيشكل كام % من أعداد الجمال في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use31-26-bear-680` - وزن ذكر الدب القطبي البالغ بيوصل لحد كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A
+- `use31-27-bear-100years` - الباحثون بيقولوا الدب القطبي ممكن ينقرض خلال كام سنة لو الحرارة استمرت في الارتفاع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A
+- `use31-28-chicken-8000` - الدجاج اتدجن أول مرة من حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D8%A7%D8%AC
+- `use31-29-chicken-265` - عدد الدجاج في العالم سنة 2023 بيعدي كام مليار طائر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D8%A7%D8%AC
+- `use31-30-chicken-300eggs` - الدجاجة المخصصة للبيض ممكن تحط أكتر من كام بيضة في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D8%A7%D8%AC
+- `use31-31-frog-5000` - أنواع الضفادع المسجلة أكتر من كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%81%D8%AF%D8%B9
+- `use31-32-cheetah-120` - سرعة الفهد بتتراوح بين 112 و كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF
+- `use31-33-cheetah-460` - الفهد بيجري المسافات القصيرة لحد كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF
+- `use31-34-cheetah-103` - الفهد بيوصل لسرعة 103 كم/س من الصفر خلال كام ثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%87%D8%AF
+- `use31-35-kangaroo-90` - أنواع الكناغر في أستراليا حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use31-36-kangaroo-428` - الحكومة الأسترالية قدرت عدد الكناغر سنة 2019 بحوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use31-37-tiger-58` - النمر بيقدر يتنقل بسرعة كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D8%B1
+- `use31-38-wolf-300000` - الذئاب الرمادية عاشت على الأرض من حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D8%A6%D8%A8_%D8%B1%D9%85%D8%A7%D8%AF%D9%8A
