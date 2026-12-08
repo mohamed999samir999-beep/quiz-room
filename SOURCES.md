@@ -4743,3 +4743,62 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
 - `use97-32-med-14` - عرض مضيق جبل طارق كام كيلومتر؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+
+## معلومات مفيدة (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use98-2-madrid-ucl15` - ريال مدريد حصد كام بطولة في دوري أبطال أوروبا؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use98-3-madrid-36` - ريال مدريد كسب الدوري الإسباني كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use98-4-barca-1899` - نادي برشلونة اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9
+- `use98-5-barca-32` - برشلونة عنده كام لقب في كأس إسبانيا؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9
+- `use98-6-campnou-1957` - ملعب كامب نو افتتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%85%D8%A8_%D9%86%D9%88
+- `use98-7-campnou-99354` - ملعب كامب نو بيتسع لحضور كام متفرج؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%85%D8%A8_%D9%86%D9%88
+- `use98-8-wembley-2007` - ملعب ويمبلي الجديد افتتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%88%D9%8A%D9%85%D8%A8%D9%84%D9%8A
+- `use98-9-wembley-90000` - ملعب ويمبلي بيتسع كام متفرج؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D9%88%D9%8A%D9%85%D8%A8%D9%84%D9%8A
+- `use98-10-bernabeu-78297` - ملعب سانتياغو برنابيو بيتسع كام مقعد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D8%A8%D8%B1%D9%86%D8%A7%D8%A8%D9%8A%D9%88
+- `use98-11-bernabeu-1947` - البرنابيو بقى الملعب الرئيسي لريال مدريد من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%B9%D8%A8_%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D8%A8%D8%B1%D9%86%D8%A7%D8%A8%D9%8A%D9%88
+- `use98-12-football-1863` - الاتحاد الإنجليزي لكرة القدم وضع قوانين اللعبة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use98-13-football-250m` - عدد اللي بيلعبوا كرة القدم في العالم كام مليون لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use98-14-salah-1992` - محمد صلاح من مواليد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD
+- `use98-15-salah-2017` - محمد صلاح كسب جايزة أفضل لاعب في إنجلترا موسم كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B5%D9%84%D8%A7%D8%AD
+- `use98-17-messi-1987` - ميسي من مواليد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%84_%D9%85%D9%8A%D8%B3%D9%8A
+- `use98-18-ronaldo-1985` - كريستيانو رونالدو من مواليد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88_%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88
+- `use98-19-ronaldo-35` - رونالدو أحرز كام بطولة رسمية في مسيرته؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88_%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88
+- `use98-20-maradona-1960` - مارادونا اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%8A%D8%BA%D9%88_%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7
+- `use98-21-maradona-165` - طول مارادونا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%8A%D8%BA%D9%88_%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7
+- `use98-23-ahly-45` - الأهلي كسب درع الدوري المصري الممتاز كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A_%28%D9%85%D8%B5%D8%B1%29
+- `use98-24-ahly-25` - الأهلي حصل على كام بطولة إفريقية قارية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A_%28%D9%85%D8%B5%D8%B1%29
+- `use98-26-zamalek-1913` - الزمالك حقق أول ألقابه سنة كام بكأس بولانكي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83
+- `use98-27-wwc-4` - كأس العالم للسيدات بيتنظم كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA
+- `use98-28-wwc-32` - عدد المنتخبات اللي بتلعب في كأس العالم للسيدات كام منتخب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA
+- `use98-29-copa-1975` - كوبا أمريكا كانت معروفة لحد سنة كام باسم كأس أمريكا الجنوبية؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7
+- `use98-30-copa-12` - نظام كوبا أمريكا الحالي بيضم كام منتخب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7_%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7
+- `use98-31-ucl-1992` - البطولة بقت تسمى رسمياً دوري أبطال أوروبا من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%B1%D9%8A_%D8%A3%D8%A8%D8%B7%D8%A7%D9%84_%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7
