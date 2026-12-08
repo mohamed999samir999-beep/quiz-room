@@ -3504,3 +3504,98 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%A7%D8%B4%D9%8A%D8%A7%D8%AA
 - `use70-12-crow-200` - الفايكنج استخدموا الغراب في الإبحار لأنه بيتجه لليابسة لو لقاها أقرب من كام ميل؟  
   https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D8%A7%D8%A8
+
+## معلومات مفيدة (15 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use71-1-arableague-13953041` - المساحة الكلية للدول الأعضاء في جامعة الدول العربية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use71-2-arableague-437m` - عدد سكان الوطن العربي سنة 2021 كان حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use71-3-imf-190` - صندوق النقد الدولي بيتألف أعضاؤه من كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use71-6-g20-2008` - مجموعة العشرين وسعت جدول أعمالها منذ عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%8A%D9%86
+- `use71-7-fao-1945` - منظمة الأغذية والزراعة اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%A3%D8%BA%D8%B0%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9
+- `use71-8-fao-1951` - مقر منظمة الأغذية والزراعة اتنقل لروما سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%A3%D8%BA%D8%B0%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9
+- `use71-9-wto-1995` - منظمة التجارة العالمية بدأت عملياتها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use71-10-wto-164` - منظمة التجارة العالمية بتضم كام دولة عضو؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use71-12-who-150` - منظمة الصحة العالمية عندها كام مكتب ميداني في العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use71-14-au-2002` - الاتحاد الأفريقي اتدشن سنة كام في ديربان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use71-15-au-1963` - منظمة الوحدة الأفريقية اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use71-16-nato-32` - الناتو بيتكون من كام بلد عضو؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use71-17-nato-1949` - حلف شمال الأطلسي اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%81_%D8%B4%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use71-19-interpol-195` - عدد الدول الأعضاء في الإنتربول كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use71-21-unesco-195` - اليونسكو بيتبعها كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88
+
+## معلومات مفيدة (9 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use72-2-arabic-27` - كام دولة بتعترف باللغة العربية كلغة رسمية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use72-3-arabic-day-18` - اليوم العالمي للغة العربية بيتحتفل بيه في كام ديسمبر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use72-5-gibran-1923` - كتاب النبي لجبران خليل جبران صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86
+- `use72-6-gibran-110` - كتاب النبي اترجم لما يصل لـ كام لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86
+- `use72-7-taha-1908` - طه حسين التحق بالجامعة الأهلية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use72-9-mahfouz-nobel` - نجيب محفوظ كان أول أديب عربي يفوز بجائزة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use72-13-khmer-74` - أطول ألفبائية هي النظام الخميري في كمبوديا وبيتكون من كام حرف؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9
+- `use72-14-shakespeare-39` - أعمال شكسبير بتتكون من كام مسرحية؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D9%84%D9%8A%D9%85_%D8%B4%D9%83%D8%B3%D8%A8%D9%8A%D8%B1
+- `use72-15-shakespeare-1613` - شكسبير تقاعد حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D9%84%D9%8A%D9%85_%D8%B4%D9%83%D8%B3%D8%A8%D9%8A%D8%B1
+
+## معلومات مفيدة (16 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use73-1-med-1500` - متوسط عمق البحر الأبيض المتوسط كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use73-2-med-5267` - أعمق نقطة مسجلة في البحر الأبيض المتوسط كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7
+- `use73-3-redsea-438000` - مساحة البحر الأحمر تقريبًا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use73-4-redsea-355` - أوسع نقطة في البحر الأحمر تبلغ كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use73-5-gulf-965` - طول الخليج العربي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use73-6-gulf-233100` - مساحة الخليج العربي نحو كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use73-7-antarctica-14200000` - مساحة القارة القطبية الجنوبية حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use73-8-antarctica-98` - الجليد بيغطي كام من القارة القطبية الجنوبية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%B7%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9
+- `use73-10-atlantic-20` - المحيط الأطلسي بيغطي تقريبًا كام من مساحة الكرة الأرضية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A
+- `use73-11-pacific-1692` - مساحة المحيط الهادئ كام مليون كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use73-13-pacific-balboa-1513` - فاسكو نوانيز دي بالبوا شاف المحيط الهادئ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6
+- `use73-14-indian-20` - المحيط الهندي بيغطي حوالي كام من المياه على سطح الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A
+- `use73-15-madagascar-400` - مدغشقر بتبعد نحو كام كيلومتر عن ساحل شرق إفريقيا؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1
+- `use73-16-madagascar-88m` - مدغشقر انشقت عن شبه القارة الهندية منذ نحو كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%BA%D8%B4%D9%82%D8%B1
+- `use73-17-africa-302` - مساحة إفريقيا كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
+- `use73-19-africa-54` - القارة الإفريقية بتضم كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
