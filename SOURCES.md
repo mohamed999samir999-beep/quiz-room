@@ -4945,3 +4945,54 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B5%D8%A7%D8%B1%D9%88%D8%AE
 - `use101-20-print-12` - أختام كرمة بيرجع تاريخها للأسر المصرية من كام؟  
   https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+
+## معلومات مفيدة (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use102-2-moon-1959` - برنامج لونا السوفيتي وصل لسطح القمر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use102-3-moon-380` - رحلات أبولو جابت كام كيلوغرام من الصخور القمرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use102-4-solar-150` - عدد الأقمار الطبيعية المعروفة في النظام الشمسي أكتر من كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9
+- `use102-5-solar-999` - كتلة الشمس بتمثل كام في المية من كتلة النظام الشمسي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9
+- `use102-6-solar-46` - النظام الشمسي اتولد قبل كام مليار سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9
+- `use102-8-mars-228` - المريخ بيدور حول الشمس على بعد كام مليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use102-9-jupiter-67` - عدد الأقمار اللي بتدور حول المشتري كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use102-10-jupiter-1610` - غاليليو اكتشف أقمار المشتري سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use102-11-pluto-1930` - كلايد تومبو اكتشف بلوتو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88
+- `use102-12-pluto-49` - مدار بلوتو بيمتد في نطاق من 30 لـ كام وحدة فلكية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%88%D8%AA%D9%88
+- `use102-13-belt-1801` - العلماء عرفوا بوجود الكويكبات سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use102-14-belt-4` - كتلة حزام الكويكبات الإجمالية حوالي كام في المية من كتلة القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B2%D8%A7%D9%85_%D8%A7%D9%84%D9%83%D9%88%D9%8A%D9%83%D8%A8%D8%A7%D8%AA
+- `use102-15-milky-400` - درب التبانة بتحوي ما بين 200 إلى كام مليار نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use102-16-milky-185` - قطر درب التبانة حوالي كام ألف سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use102-17-milky-27` - المجموعة الشمسية تبعد عن مركز المجرة نحو كام ألف سنة ضوئية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use102-18-saturn-1800` - سرعة الرياح على سطح زحل بتقارب كام كم في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use102-19-saturn-61` - عدد الأقمار المعروفة اللي بتدور حول زحل كام قمر؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use102-20-saturn-1610` - أول من رصد كوكب زحل بالمقراب كان غاليليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use102-22-lightyear-9461` - السنة الضوئية بتساوي كام تريليون كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use102-25-iss-400` - ارتفاع مدار محطة الفضاء الدولية كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use102-27-iss-1984` - اقتراح ناسا لمحطة الفضاء (Space Station Freedom) كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use102-29-neptune-1846` - كوكب نبتون اتكتشف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use102-32-gagarin-12` - جاجارين طار على متن فوستوك 1 في يوم كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D9%8A_%D8%AC%D8%A7%D8%AC%D8%A7%D8%B1%D9%8A%D9%86
