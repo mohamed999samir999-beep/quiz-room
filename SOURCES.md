@@ -5219,3 +5219,60 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%87%D8%AF_%D9%85%D8%A7%D8%B3%D8%A7%D8%AA%D8%B4%D9%88%D8%B3%D8%AA%D8%B3_%D9%84%D9%84%D8%AA%D9%82%D8%A7%D9%86%D8%A9
 - `use107-22-mit-1916` - معهد ماساتشوستس للتقانة انتقل من بوسطن لكامبريدج سنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%87%D8%AF_%D9%85%D8%A7%D8%B3%D8%A7%D8%AA%D8%B4%D9%88%D8%B3%D8%AA%D8%B3_%D9%84%D9%84%D8%AA%D9%82%D8%A7%D9%86%D8%A9
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use108-1-india-1410` - عدد سكان الهند سنة 2023 كان كام مليار؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use108-2-india-55k` - الإنسان الحديث وصل لشبه القارة الهندية منذ حوالي كام ألف سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use108-3-india-9000` - الحياة المستقرة ظهرت في شبه القارة الهندية قبل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF
+- `use108-5-japan-1947` - الدستور الياباني اتعتمد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86
+- `use108-7-pakistan-241` - عدد سكان باكستان أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86
+- `use108-8-pakistan-1046` - طول الساحل الباكستاني كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86
+- `use108-9-bangladesh-1947` - الحدود الحالية لبنغلاديش اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4
+- `use108-10-bangladesh-1971` - حرب استقلال بنغلاديش كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4
+- `use108-11-thailand-75` - تايلاند بتتقسم إدارياً لكام محافظة؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D9%84%D8%A7%D9%86%D8%AF
+- `use108-12-thailand-513120` - مساحة تايلاند كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D9%84%D8%A7%D9%86%D8%AF
+- `use108-13-thailand-65` - عدد سكان تايلاند حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D9%84%D8%A7%D9%86%D8%AF
+- `use108-14-tanzania-62` - عدد سكان تنزانيا وفق تعداد 2022 كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%B2%D8%A7%D9%86%D9%8A%D8%A7
+- `use108-15-tanzania-31` - تنزانيا بتتكون من كام إقليم (ميكوا)؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%B2%D8%A7%D9%86%D9%8A%D8%A7
+- `use108-16-rsa-80` - نسبة السود من سكان جنوب إفريقيا نحو كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D9%88%D8%A8_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
+- `use108-17-rsa-12` - دستور جنوب إفريقيا بيعترف بكام لغة رسمية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D9%88%D8%A8_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
+- `use108-18-ghana-1957` - غانا استقلت عن بريطانيا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D9%86%D8%A7
+- `use108-19-ghana-238535` - مساحة غانا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D9%86%D8%A7
+- `use108-20-kenya-476` - عدد سكان كينيا في تعداد 2019 كان أكتر من كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%86%D9%8A%D8%A7
+- `use108-21-kenya-1907` - مومباسا كانت أول عاصمة لكينيا لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%86%D9%8A%D8%A7
+- `use108-22-malaysia-13` - ماليزيا بتتكون من كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7
+- `use108-23-malaysia-1963` - ماليزيا اتحدت كدولة حديثة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A%D8%A7
+- `use108-24-nigeria-36` - نيجيريا بتضم كام ولاية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use108-25-nigeria-1914` - محميتي نيجيريا الجنوبية والشمالية اتدمجوا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use108-26-nigeria-1960` - نيجيريا نالت استقلالها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7
+- `use108-27-nz-600` - نيوزيلندا بتتألف من جزيرتين رئيسيتين وحوالي كام جزيرة صغيرة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D8%B2%D9%8A%D9%84%D9%86%D8%AF%D8%A7
+- `use108-28-nz-1500` - نيوزيلندا على بعد حوالي كام كيلومتر جنوب شرق أستراليا؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D8%B2%D9%8A%D9%84%D9%86%D8%AF%D8%A7
