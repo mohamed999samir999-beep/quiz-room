@@ -6421,3 +6421,86 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
 - `use125-37-wto-98` - الدول الأعضاء في منظمة التجارة العالمية بتمثل أكتر من كام في المية من التجارة العالمية؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+
+## معلومات مفيدة (39 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use126-1-aswan-1960` - تشييد السد العالي بدأ عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use126-5-aswan-top` - عرض قمة السد العالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use126-7-aswan-flow` - السد العالي بيقدر يمرر تدفقات مائية تصل لـ كام متر مكعب في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A
+- `use126-8-ata-h` - ارتفاع سد أتاتورك كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-9-ata-len` - طول سد أتاتورك كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-10-ata-start` - تشييد سد أتاتورك بدأ عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-11-ata-end` - سد أتاتورك اتنجز عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-12-ata-lake` - مساحة البحيرة الصناعية لسد أتاتورك كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-13-ata-vol` - حجم المياه المجمعة في سد أتاتورك حوالي كام مليار متر مكعب؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-14-ata-turb` - كام توربين لتوليد الكهرباء على سد أتاتورك؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-15-ata-mw` - قدرة توربينات سد أتاتورك كام ميغاواط؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A3%D8%AA%D8%A7%D8%AA%D9%88%D8%B1%D9%83
+- `use126-16-itaipu-energy` - سد إيتايبو بينتج طاقة بمقدار كام مليار كيلو واط؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A5%D9%8A%D8%AA%D8%A7%D9%8A%D8%A8%D9%88
+- `use126-17-itaipu-motors` - عدد المحركات اللي بتولد الكهرباء في سد إيتايبو كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A5%D9%8A%D8%AA%D8%A7%D9%8A%D8%A8%D9%88
+- `use126-18-itaipu-py` - سد إيتايبو بيسد احتياج الباراغواي من الطاقة بنسبة كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A5%D9%8A%D8%AA%D8%A7%D9%8A%D8%A8%D9%88
+- `use126-19-itaipu-br` - سد إيتايبو بيغذي البرازيل بـ كام في المية من طاقتها؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A5%D9%8A%D8%AA%D8%A7%D9%8A%D8%A8%D9%88
+- `use126-20-itaipu-cap` - قدرة سد إيتايبو حوالي كام ميجاوات؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A5%D9%8A%D8%AA%D8%A7%D9%8A%D8%A8%D9%88
+- `use126-21-three-len` - طول جدار سد الممرات الثلاثة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A9
+- `use126-22-three-h` - ارتفاع سد الممرات الثلاثة عن قعر النهر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A9
+- `use126-23-three-2006` - جدار سد الممرات الثلاثة اكتمل بناؤه عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A9
+- `use126-24-dokan-dist` - سد دوكان بيبعد كام كيلومتر شمال غرب السليمانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%AF%D9%88%D9%83%D8%A7%D9%86
+- `use126-25-dokan-rad` - نصف قطر سد دوكان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%AF%D9%88%D9%83%D8%A7%D9%86
+- `use126-26-dokan-top` - طول قمة سد دوكان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%AF%D9%88%D9%83%D8%A7%D9%86
+- `use126-27-dokan-1959` - بناء سد دوكان اتنجز عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D8%AF%D9%88%D9%83%D8%A7%D9%86
+- `use126-28-kariba-h` - ارتفاع سد كاريبا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%83%D8%A7%D8%B1%D9%8A%D8%A8%D8%A7
+- `use126-29-kariba-len` - طول سد كاريبا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%83%D8%A7%D8%B1%D9%8A%D8%A8%D8%A7
+- `use126-30-marib-len` - طول السد الترابي في مأرب كان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%A3%D8%B1%D8%A8
+- `use126-31-marib-h` - ارتفاع السد الترابي في مأرب كان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%A3%D8%B1%D8%A8
+- `use126-32-marib-base` - عرض السد الترابي عند قاعدته حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%A3%D8%B1%D8%A8
+- `use126-33-mer-350` - سد مروي بيبعد كام كيلومتر عن الخرطوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%B1%D9%88%D9%8A
+- `use126-34-mer-2009` - بناء سد مروي اكتمل في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%B1%D9%88%D9%8A
+- `use126-35-mer-len` - الطول الإجمالي لسد مروي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%B1%D9%88%D9%8A
+- `use126-36-mer-workers` - فريق العمل في بناء سد مروي اتألف من كام عامل؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%B1%D9%88%D9%8A
+- `use126-37-nurek-h` - ارتفاع سد نورك كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%86%D9%88%D8%B1%D9%83
+- `use126-38-nurek-2012` - سد نورك كان أعلى سد في العالم لحد عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%86%D9%88%D8%B1%D9%83
+- `use126-39-hoover-years` - إنشاء سد هوفر كان بين عامي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%87%D9%88%D9%81%D8%B1
+- `use126-40-hoover-open` - روزفلت افتتح سد هوفر في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%87%D9%88%D9%81%D8%B1
+- `use126-41-aswanold-years` - العمل على خزان أسوان كان في الفترة بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%88%D8%A7%D9%86
+- `use126-42-aswanold-dist` - خزان أسوان بيبعد كام كيلومتر عن قناطر الدلتا؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%88%D8%A7%D9%86
+- `use126-43-aswanold-1926` - التعلية الثانية لخزان أسوان كانت عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%88%D8%A7%D9%86
