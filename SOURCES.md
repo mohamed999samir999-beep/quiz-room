@@ -7337,3 +7337,275 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D9%86%D8%B5
 - `use139-26-arabesque-shape` - الزخرفة العربية (الأرابيسك) بتقوم غالبًا على إيه؟  
   https://ar.wikipedia.org/wiki/%D8%B2%D8%AE%D8%B1%D9%81%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+
+## آلات الفلك والمراصد عند العرب (42 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use140-1-ast-name` - الاسم التاني للأسطرلاب اللي اترجم مباشرة من الأصل اليوناني إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use140-2-ast-model` - الأسطرلاب بيعرض قبة السما على شكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use140-3-ast-watch` - الأسطرلاب كان بالنسبه لعلماء الفلك في القرون الوسطى زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use140-4-ast-360` - الجداول اللي على ظهر الأسطرلاب كان فيها تدريجات لكام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use140-5-ast-big` - بعض الأسطرلابات الضخمة بيوصل قطرها لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use140-6-ulug-born` - ألغ بك اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+- `use140-7-ulug-name` - اسم ألغ بك معناه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+- `use140-8-ulug-capital` - أبوه شاهرخ لما اتوّج سنة 1409 عمل عاصمته في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+- `use140-9-shatir-job` - ابن الشاطر قضى معظم حياته في وظيفة إيه في الجامع الأموي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1
+- `use140-10-shatir-clock` - الساعة الشمسية اللي صنعها ابن الشاطر سماها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1
+- `use140-11-shatir-book` - الكتاب اللي نشر فيه ابن الشاطر تصحيحه لنظرية بطليموس اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1
+- `use140-12-alm-year` - كتاب المجسطي ألفه بطليموس سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D8%B3%D8%B7%D9%8A
+- `use140-13-alm-translator` - مين ترجم كتاب المجسطي للعربية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D8%B3%D8%B7%D9%8A
+- `use140-14-alm-latin` - الاسم اللاتيني Almagest بتاع كتاب المجسطي جاي من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AC%D8%B3%D8%B7%D9%8A
+- `use140-15-halqa-name` - أداة ذات الحلق معروفة كمان باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%84%D9%82
+- `use140-16-halqa-flags` - أداة ذات الحلق بتظهر على علم أنهي دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%84%D9%82
+- `use140-17-halqa-invented` - ذات الحلق اتخترعت بشكل منفصل فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D9%84%D9%82
+- `use140-18-zij-def` - الزيج هو كتاب أو مخطوطة ليه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AC
+- `use140-19-zij-help` - إيه اللي ساعد علماء الفلك المسلمين على عمل أزياج جديدة لمواقع النجوم؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AC
+- `use140-20-islam-name` - علم الفلك في العصر الإسلامي كان اسمه إيه ساعتها؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%81%D9%84%D9%83_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use140-21-islam-ms` - عدد المؤلفات الفلكية الإسلامية اللي فضلت لحد النهارده حوالي كام مخطوطة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%81%D9%84%D9%83_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use140-22-islam-star` - من النجوم اللي لسه محتفظة باسمها العربي زي ما ذكرت الصفحة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%81%D9%84%D9%83_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use140-23-farisi-born` - كمال الدين الفارسي اتولد في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A
+- `use140-24-farisi-teacher` - كمال الدين الفارسي اتلقى العلم على إيد مين؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D8%A7%D9%84_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A
+- `use140-25-ist-sultan` - أنهي سلطان عثماني أمر بإنشاء مرصد إسطنبول؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use140-26-ist-head` - مين كان المسؤول عن مرصد إسطنبول؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use140-27-ist-gold` - بناء مرصد إسطنبول اتصرف عليه كام قطعة ذهبية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use140-28-mar-found` - مين أسس مرصد مراغة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D9%85%D8%B1%D8%A7%D8%BA%D8%A9
+- `use140-29-mar-who` - من العلماء اللي شاركوا في تشييد مرصد مراغة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D9%85%D8%B1%D8%A7%D8%BA%D8%A9
+- `use140-30-rub-name` - الربع المجيب اتسمى كده نسبة لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%B9_%D9%85%D8%AC%D9%8A%D8%A8
+- `use140-31-rub-use` - الربع المجيب كان بيستخدم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%B9_%D9%85%D8%AC%D9%8A%D8%A8
+- `use140-32-rub-invent` - مين اخترع الربع المجيب وفين؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%B9_%D9%85%D8%AC%D9%8A%D8%A8
+- `use140-33-bat-nick` - البتاني اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%B3%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D8%AA%D8%A7%D9%86%D9%8A
+- `use140-34-bat-symbols` - البتاني كان من أوائل العلماء المسلمين اللي استخدموا إيه لتسهيل العمليات الرياضية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%B3%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D8%AA%D8%A7%D9%86%D9%8A
+- `use140-35-bat-lalande` - العالم الفرنسي جيروم لالاند عدّ البتاني من كام فلكي أسهموا في تطوير علم الفلك؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%B3%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D8%AA%D8%A7%D9%86%D9%8A
+- `use140-36-banna-field` - ابن البناء المراكشي برز بصفة خاصة في أنهي علوم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B4%D9%8A
+- `use140-37-banna-school` - ابن البناء المراكشي أسس إيه في المغرب؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B4%D9%8A
+- `use140-38-banna-crater` - اسم ابن البناء المراكشي اتحط على إيه على سطح القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B4%D9%8A
+- `use140-39-uobs-dist` - مرصد ألغ بك يبعد عن مدينة سمرقند بحوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+- `use140-40-uobs-years` - ألغ بك بنى مرصده بين سنتي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+- `use140-41-uobs-diam` - قطر مرصد ألغ بك كان حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+- `use140-42-uobs-radius` - المرصد حسّن دقة الرصد بتكبير سدس فخري لنصف قطر كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B5%D8%AF_%D8%A3%D9%84%D8%BA_%D8%A8%D9%83
+
+## النقود والعملات في الحضارة الإسلامية (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use141-1-dinar-first` - أول دينار إسلامي اتصك بأمر مين؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use141-2-dinar-weight` - الدينار الإسلامي كان بيتصك بوزن كام جرام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use141-3-dinar-oz` - الدينار الإسلامي الواحد بيساوي كام أونصة ذهبية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use141-4-dirham-metal` - الدرهم الإسلامي عملة معدنية مسكوكة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%87%D9%85_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use141-5-dirham-weight` - علماء الفقه حددوا وزن الدرهم بكام جرام فضة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%87%D9%85_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use141-6-darb-def` - الدرهم اسم بيتقال على إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%87%D9%85
+- `use141-8-darb-today` - من أمثلة الدرهم المستخدم النهارده في الدول العربية؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D9%87%D9%85
+- `use141-9-din-byz` - الدينار كان مستعمل في الإمبراطورية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D8%B1
+- `use141-10-mith-weight` - المثقال وحدة وزن بتعادل كام جرام تقريبًا؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AB%D9%82%D8%A7%D9%84
+- `use141-12-fils-metal` - الفلس حسب قاموس المعاني عملة مضروبة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B3_%28%D8%B9%D9%85%D9%84%D8%A9%29
+- `use141-14-fils-bahrain` - الدينار البحريني الواحد بيساوي كام فلس؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B3_%28%D8%B9%D9%85%D9%84%D8%A9%29
+- `use141-16-fils-egypt` - الفلس في مصر كان على كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B3_%28%D8%B9%D9%85%D9%84%D8%A9%29
+- `use141-17-chek-parties` - الصك ورقة تجارية ليها كام طرف؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%83
+- `use141-19-bayt-def` - بيت المال هو المكان اللي بتتحفظ فيه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84
+- `use141-20-bayt-wall` - في صدر الإسلام بيت المال كان بيتبني فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84
+- `use141-21-bayt-guard` - بعد ما اتطورت المدن بقى بيتحط على بيت المال إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84
+- `use141-22-bayt-mawardi` - القاضي الماوردي قال إن بيت المال عبارة عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84
+- `use141-23-bayt-private` - خزائن الأموال الخاصة للخليفة كانت بتتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D9%85%D8%A7%D9%84
+- `use141-24-am-fifth` - عبد الملك بن مروان كان الخليفة الكام من خلفاء بني أمية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%A8%D9%86_%D9%85%D8%B1%D9%88%D8%A7%D9%86
+- `use141-25-am-years` - عبد الملك بن مروان حكم دولة الخلافة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%A8%D9%86_%D9%85%D8%B1%D9%88%D8%A7%D9%86
+- `use141-26-am-born` - عبد الملك بن مروان اتولد فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%A8%D9%86_%D9%85%D8%B1%D9%88%D8%A7%D9%86
+- `use141-27-econ-source` - مبادئ الاقتصاد الإسلامي وردت في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use141-28-bank-def` - المصرف مؤسسة بتقدم خدمات إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1%D9%81
+- `use141-29-bank-murabaha` - المصرف الإسلامي بيعوّض الفايدة بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1%D9%81
+- `use141-30-bank-profit` - البنوك بتكسب أرباحها من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1%D9%81
+- `use141-31-cash-def` - النقود في الاصطلاح العام هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%82%D9%88%D8%AF
+- `use141-32-cur-def` - العملة هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%84%D8%A9
+
+## النواعير والسقاية والمياه في التراث العربي (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use142-1-bir-def` - البئر هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A6%D8%B1
+- `use142-3-bir-oil` - غير آبار المياه فيه كمان آبار لاستخراج إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A6%D8%B1
+- `use142-4-tank-def` - خزان المياه هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D9%85%D9%8A%D8%A7%D9%87
+- `use142-5-tank-roof` - معظم الخزانات المنزلية بتتثبت فين؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D9%85%D9%8A%D8%A7%D9%87
+- `use142-7-marib-loc` - سد مأرب موجود فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%A3%D8%B1%D8%A8
+- `use142-11-marib-quran` - شهرة سد مأرب في الجزيرة قبل الإسلام بترجع كمان لأن إيه أشار لانهياره؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%A3%D8%B1%D8%A8
+- `use142-12-marib-date` - الرأي المستقر النهارده إن معظم البقايا الظاهرة من السد بترجع للقرون إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%85%D8%A3%D8%B1%D8%A8
+- `use142-13-sardab-def` - السرداب هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AF%D8%A7%D8%A8
+- `use142-14-sardab-cool` - الغرض الذكي للسرداب في البيت العربي القديم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AF%D8%A7%D8%A8
+- `use142-15-sardab-farsi` - كلمة سرداب أصلها فارسي ومعناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AF%D8%A7%D8%A8
+- `use142-16-sardab-abbasid` - استخدام السراديب على نطاق واسع بيرجع لعهد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AF%D8%A7%D8%A8
+- `use142-17-falaj-def` - الفلج هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%AC
+- `use142-19-jaish-length` - طول قناة الجيش في بغداد كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%AC%D9%8A%D8%B4
+- `use142-22-water-seas` - مياه البحار والمحيطات بتمثل كام في المية من مياه الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use142-23-water-fresh` - نسبة الماء العذب حوالي كام في المية من مياه الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1
+- `use142-24-stream-def` - المجرى المائي هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D8%B1%D9%89_%D9%85%D8%A7%D8%A6%D9%8A
+- `use142-25-stream-nav` - المجرى المائي لو كان قابل للملاحة بيتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D8%B1%D9%89_%D9%85%D8%A7%D8%A6%D9%8A
+- `use142-26-naoura-def` - الناعورة هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B9%D9%88%D8%B1%D8%A9
+- `use142-28-naoura-first` - أول استخدام للنواعير كان حوالي كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B9%D9%88%D8%B1%D8%A9
+- `use142-29-naoura-mosaic` - أقدم صورة محفوظة للنواعير اتلقت في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B9%D9%88%D8%B1%D8%A9
+- `use142-30-hama-river` - نواعير حماة موجودة على شواطئ نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%A7%D8%B9%D9%8A%D8%B1_%D8%AD%D9%85%D8%A7%D8%A9
+- `use142-31-hama-unesco` - نواعير حماة اتدرجت في القائمة الإرشادية المؤقتة لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%A7%D8%B9%D9%8A%D8%B1_%D8%AD%D9%85%D8%A7%D8%A9
+- `use142-33-hyd-sub` - الهندسة الهيدروليكية تخصص فرعي لهندسة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D9%84%D9%8A%D9%83%D9%8A%D8%A9
+- `use142-34-hyd-gravity` - القوة الدافعة لحركة السوائل في الهندسة الهيدروليكية هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D9%84%D9%8A%D9%83%D9%8A%D8%A9
+
+## المعاجم العربية وأعلام اللغة (33 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use143-1-jinni-nick` - ابن جني اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AC%D9%86%D9%8A
+- `use143-2-jinni-born` - ابن جني اتولد في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AC%D9%86%D9%8A
+- `use143-3-jinni-mutanabbi` - ابن جني كان أول من عمل إيه في شعر المتنبي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AC%D9%86%D9%8A
+- `use143-4-jinni-death` - ابن جني اتوفى سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AC%D9%86%D9%8A
+- `use143-5-durid-school` - ابن دريد كان من أعلام مدرسة أنهي بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AF%D8%B1%D9%8A%D8%AF
+- `use143-6-durid-rank` - جمهرة اللغة بتتعد من حيث الشهرة المرتبة التانية بعد معجم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AF%D8%B1%D9%8A%D8%AF
+- `use143-7-manzur-dates` - ابن منظور عاش في الفترة الهجرية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%85%D9%86%D8%B8%D9%88%D8%B1
+- `use143-8-manzur-book` - أشهر مؤلفات ابن منظور إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%85%D9%86%D8%B8%D9%88%D8%B1
+- `use143-10-khalil-teacher` - الخليل بن أحمد كان أستاذ مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A%D8%AF%D9%8A
+- `use143-11-khalil-dict` - الخليل بن أحمد قدم أول قاموس للغة العربية اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A%D8%AF%D9%8A
+- `use143-12-khalil-students` - من تلاميذ الخليل بن أحمد المذكورين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84_%D8%A8%D9%86_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A%D8%AF%D9%8A
+- `use143-13-qamus-author` - مين ألف القاموس المحيط؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7
+- `use143-14-qamus-fame` - القاموس المحيط بيتعتبر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7
+- `use143-15-mub-death` - المبرد اتوفى سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A8%D8%B1%D8%AF
+- `use143-16-mub-born` - المبرد اتولد فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A8%D8%B1%D8%AF
+- `use143-18-wasit-pub` - المعجم الوسيط من إصدار إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85_%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D8%B7
+- `use143-20-jamhara-author` - مين ألف كتاب الجمهرة في اللغة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A9
+- `use143-21-jamhara-print` - جمهرة اللغة اطُبعت سنة 1926 في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A9
+- `use143-22-jamhara-order` - ابن دريد استعمل في ترتيب الجمهرة أنهي نظام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D9%84%D8%BA%D8%A9
+- `use143-24-sib-imam` - سيبويه بيتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use143-25-sib-teacher` - سيبويه أخد النحو عن مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use143-26-sib-book` - كتاب سيبويه الشهير بيتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use143-27-sib-debate` - المناظرة اللي حصلت بين سيبويه والكسائي في بغداد اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use143-28-lisan-author` - مين ألف معجم لسان العرب؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B3%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8
+- `use143-29-lisan-year` - ابن منظور خلص تأليف لسان العرب سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B3%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8
+- `use143-30-lisan-ali` - الزركلي قال إن ابن منظور جمع في اللسان أمهات كتب اللغة لحد ما كاد يغني عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B3%D8%A7%D9%86_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8
+- `use143-31-khasa-author` - مين ألف كتاب الخصائص؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5
+- `use143-32-khasa-print` - كتاب الخصائص طُبع كامل محققًا على يد مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5
+- `use143-33-khasa-first` - كتاب الخصائص اطُبع لأول مرة في مصر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5
+- `use143-34-ayn-first` - معجم العين هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%AC%D9%85_%D8%A7%D9%84%D8%B9%D9%8A%D9%86
+- `use143-37-lex-def` - علم المعجمات بيهتم بدراسة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85%D8%A7%D8%AA
+- `use143-38-lex-iraqi` - من أشهر المعاصرين العرب في علم المعجمات؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85%D8%A7%D8%AA
+- `use143-39-firuz-dates` - الفيروزآبادي عاش في الفترة الهجرية إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D8%AF_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%8A%D8%B1%D9%88%D8%B2%D8%A7%D8%A8%D8%A7%D8%AF%D9%8A
