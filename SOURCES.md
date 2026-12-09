@@ -5658,3 +5658,72 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%84%D9%88%D8%BA%D8%A7%D9%86
 - `use114-34-logan-1992` - بعثة هيئة المساحة الجيولوجية الكندية تسلقت جبل لوجان سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%84%D9%88%D8%BA%D8%A7%D9%86
+
+## معلومات مفيدة (32 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use115-1-oresund-start` - البدء في إنشاء جسر أوريسند كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A3%D9%88%D8%B1%D9%8A%D8%B3%D9%86%D8%AF
+- `use115-2-oresund-open` - جسر أوريسند اتفتح للمرور في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A3%D9%88%D8%B1%D9%8A%D8%B3%D9%86%D8%AF
+- `use115-3-oresund-parts` - جسر أوريسند بيتكون من كام جزء؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A3%D9%88%D8%B1%D9%8A%D8%B3%D9%86%D8%AF
+- `use115-4-gg-years` - مشروع جسر البوابة الذهبية استغرق كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9
+- `use115-5-gg-1937` - أعمال إنشاء جسر البوابة الذهبية خلصت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9
+- `use115-6-gg-1820` - خدمة العبارات في مضيق البوابة الذهبية ظهرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9
+- `use115-8-bosph-width` - عرض أرضية جسر البوسفور كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B3%D9%81%D9%88%D8%B1
+- `use115-11-fahd-len` - طول جسر الملك فهد حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF
+- `use115-12-fahd-width` - عرض جسر الملك فهد كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF
+- `use115-13-fahd-open` - جسر الملك فهد اتفتح رسمياً في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF
+- `use115-14-fahd-pax` - عدد المسافرين اللي عبروا جسر الملك فهد خلال 32 عاما أكتر من كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF
+- `use115-15-fahd-day` - معدل عبور جسر الملك فهد اليومي حوالي كام مسافر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF
+- `use115-16-fahd-2019` - عدد المسافرين عبر جسر الملك فهد سنة 2019 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF
+- `use115-17-brooklyn-len` - طول جسر بروكلين حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A8%D8%B1%D9%88%D9%83%D9%84%D9%8A%D9%86
+- `use115-18-sfo-1937` - جسر سان فرانسيسكو-أوكلاند اتبني سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D8%A7%D9%86_%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%8A%D8%B3%D9%83%D9%88-%D8%A3%D9%88%D9%83%D9%84%D8%A7%D9%86%D8%AF
+- `use115-19-sfo-quake` - قوة زلزال لوما بريتا سنة 1989 كانت كام درجة على سلم ريختر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D8%A7%D9%86_%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%8A%D8%B3%D9%83%D9%88-%D8%A3%D9%88%D9%83%D9%84%D8%A7%D9%86%D8%AF
+- `use115-20-severn-cost` - بناء جسر سيفرن كلف كام مليون جنيه إسترليني؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D9%8A%D9%81%D8%B1%D9%86
+- `use115-21-severn-open` - الملكة إليزابيث الثانية افتتحت جسر سيفرن في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D9%8A%D9%81%D8%B1%D9%86
+- `use115-22-severn-30` - جسر سيفرن نقل حركة الطريق السريع إم 4 لمدة كام عام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%B3%D9%8A%D9%81%D8%B1%D9%86
+- `use115-23-forth-1890` - جسر فورث اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%81%D9%88%D8%B1%D8%AB
+- `use115-24-forth-dist` - جسر فورث بيبعد عن مركز إدنبرة بحوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%81%D9%88%D8%B1%D8%AB
+- `use115-25-forth-2015` - جسر فورث اتسجل في لائحة التراث العالمي لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%81%D9%88%D8%B1%D8%AB
+- `use115-26-west-1981` - جسر وستمنستر اتصنف كمبنى مهم من الدرجة الثانية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%88%D8%B3%D8%AA%D9%85%D9%86%D8%B3%D8%AA%D8%B1
+- `use115-27-karl-len` - طول جسر كارل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D8%A7%D8%B1%D9%84
+- `use115-28-karl-width` - عرض جسر كارل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D8%A7%D8%B1%D9%84
+- `use115-29-karl-1357` - بناء جسر كارل بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D8%A7%D8%B1%D9%84
+- `use115-30-karl-1400` - العمل في بناء جسر كارل استمر لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%83%D8%A7%D8%B1%D9%84
+- `use115-31-millau-1988` - دراسات جسر مييو بدأت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D9%8A%D9%8A%D9%88
+- `use115-32-millau-2004` - جسر مييو اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D9%8A%D9%8A%D9%88
+- `use115-33-millau-depth` - أقصى عمق لوادي نهر تارن عند جسر مييو كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%85%D9%8A%D9%8A%D9%88
+- `use115-34-humber-dist` - جسر همبر بيبعد عن كينجستون أبون هول كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%87%D9%85%D8%A8%D8%B1
+- `use115-35-humber-1981` - جسر همبر اتفتح أمام حركة المرور سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%87%D9%85%D8%A8%D8%B1
