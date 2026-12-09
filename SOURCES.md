@@ -7125,3 +7125,215 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7
 - `use135-24-narmer-dates` - نعرمر حكم في الفترة بين كام قبل الميلاد؟  
   https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%B1%D9%85%D8%B1
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use136-1-ar-28` - عدد الحروف الهجائية العربية الأساسية كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use136-2-ar-second` - الأبجدية العربية تاني أكتر نظام كتابة استخدامًا بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use136-3-khat-musnad` - فيه رأي قديم عند مؤرخي العرب بيقول إن الخط العربي مشتق من خط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use136-4-khat-figures` - ليه إقبال الخطاطين المسلمين على فن الخط؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use136-5-kufi-city` - الخط الكوفي اسمه مرتبط بمدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use136-6-kufi-waraq` - في أي نوع من الكوفي بتتخذ أطراف الحروف أشكال أوراق؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use136-7-kufi-mashq` - إيه اسم الإطالة الأفقية للحروف اللي بتظهر في بعض نسخ الكوفي؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use136-8-naskh-six` - خط النسخ واحد من الأقلام إيه في الخط العربي؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D9%86%D8%B3%D8%AE
+- `use136-9-thuluth-origin` - خط الثلث من الأقلام الستة وتطور من الخط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%AB%D9%84%D8%AB
+- `use136-10-ruqaa-mumtaz` - مين اللي وضع قواعد خط الرقعة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%B1%D9%82%D8%B9%D8%A9
+- `use136-11-diwani-use` - الخط الديواني استُعمل في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A
+- `use136-12-diwani-jali` - إيه اسم الصيغة الزخرفية من الخط الديواني؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A
+- `use136-13-farsi-century` - خط التعليق المعروف بالخط الفارسي نشأ في بلاد فارس في أي قرن هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%81%D8%A7%D8%B1%D8%B3%D9%8A
+- `use136-14-nastaliq-old` - أقدم مخطوط مكتوب بالنستعليق مؤرخ بسنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use136-15-nastaliq-tabrizi` - مين جوّد خط النستعليق في العصر التيموري؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use136-16-nastaliq-name` - اسم نستعليق جاي من اختصار كلمتي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use136-17-maghribi-kufi` - الخط المغربي بينحدر من أي خط؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A
+- `use136-18-maghribi-fa` - حرف الفاء في الخط المغربي بيتكتب إزاي؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A
+- `use136-19-ijaza-name` - خط الإجازة بيتسمى كمان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9
+- `use136-20-ijaza-use` - خط التوقيع كان بيستخدم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9
+- `use136-21-musnad-origin` - خط المسند تفرع عن أي أبجدية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D9%85%D8%B3%D9%86%D8%AF
+- `use136-22-musnad-geez` - أي حروف اشتقت من المسند العربي الجنوبي وبتستخدم في إثيوبيا وإريتيا لحد اليوم؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D9%85%D8%B3%D9%86%D8%AF
+- `use136-23-nabataean-22` - الأبجدية النبطية مكونة من كام حرف؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9_%D9%86%D8%A8%D8%B7%D9%8A%D8%A9
+- `use136-24-arabic-writing-1928` - اللغة التركية كانت بتتكتب بالخط العربي لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use136-25-arabic-writing-china` - مسلمو الصين كانوا بيستخدموا الخط العربي لكتابة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use136-26-baghdadi-died` - الخطاط هاشم البغدادي اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%B4%D9%85_%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%D9%8A
+
+## معلومات مفيدة (19 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use137-1-nay-reed` - الناي بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use137-2-nay-joints` - الناي بيتكون من كام عقلة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use137-3-nay-shababa` - من فصيلة الناي آلة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use137-4-nay-musabba` - الآلة القصبية اللي بسبعة ثقوب بتتسمى في الموسيقى العربية إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use137-5-oud-strings` - العود فيه كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use137-6-oud-brussels` - أقدم عود سليم لحد الآن موجود في متحف الآلات الموسيقية في أي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use137-7-oud-unesco` - صناعة الأعواد الموسيقية والعزف عليها اتدرجت في قائمة اليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use137-8-oud-lute` - تركيب العود بيتشابه مع آلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use137-9-oud-countries` - ملف إدراج العود في قائمة اليونسكو سنة 2026 قدمته كام دولة عربية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use137-10-santur-strings` - السنطور بيحتوي على كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use137-11-santur-history` - تاريخ صنع وعزف السنطور بيرجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use137-12-santur-play` - العزف على السنطور بيكون بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use137-15-guitar-range` - المجال الصوتي للقيثارة حوالي كام أوكتاف؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use137-16-guitar-frets` - ذراع الجيتار المعتاد بتتقسم لكام موضع؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use137-17-riq-size` - قطر دائرة الرق بين كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82_%28%D8%A2%D9%84%D8%A9%29
+- `use137-18-riq-name` - الرق اكتسب اسمه من أي قرن؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82_%28%D8%A2%D9%84%D8%A9%29
+- `use137-19-riq-cymbals` - إطار الرق الخشبي فيه كام زوج من الصنوج المعدنية الصغيرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82_%28%D8%A2%D9%84%D8%A9%29
+- `use137-21-buzuq-tunbur` - آلة البزق كانت بتتسمى عند العرب قديمًا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B2%D9%82
+- `use137-23-daff-type` - الدف آلة موسيقية من أي نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%81
+
+## معلومات مفيدة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use138-1-battuta-title` - ابن بطوطة اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use138-2-battuta-tangier` - ابن بطوطة خرج من مدينة إيه سنة 725 هـ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use138-3-battuta-book` - ابن بطوطة سمى رحلته إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use138-4-jubayr-born` - ابن جبير الأندلسي اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AC%D8%A8%D9%8A%D8%B1
+- `use138-5-hawqal-born` - ابن حوقل اتولد في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AD%D9%88%D9%82%D9%84
+- `use138-6-hawqal-travel` - ابن حوقل قضى آخر كام سنة من حياته مسافر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AD%D9%88%D9%82%D9%84
+- `use138-7-hawqal-book` - كتاب ابن حوقل كان مراجعة وتطويرًا لكتاب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AD%D9%88%D9%82%D9%84
+- `use138-8-khurradadhbih-life` - ابن خرداذبة عاش بين سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AE%D8%B1%D8%AF%D8%A7%D8%B0%D8%A8%D8%A9
+- `use138-9-khurradadhbih-book` - ابن خرداذبة مؤلف أقدم كتاب عربي عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%AE%D8%B1%D8%AF%D8%A7%D8%B0%D8%A8%D8%A9
+- `use138-10-idrisi-life` - الإدريسي عاش بين سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A
+- `use138-11-idrisi-roger` - الإدريسي ألّف كتاب نزهة المشتاق للملك إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%A7%D9%82_%D9%81%D9%8A_%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82_%D8%A7%D9%84%D8%A2%D9%81%D8%A7%D9%82
+- `use138-12-idrisi-latin` - كتاب نزهة المشتاق معروف في اللاتينية باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%A7%D9%82_%D9%81%D9%8A_%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82_%D8%A7%D9%84%D8%A2%D9%81%D8%A7%D9%82
+- `use138-13-masudi-title` - المسعودي بيتقال عليه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%B9%D9%88%D8%AF%D9%8A
+- `use138-14-maqdisi-born` - المقدسي اتولد في القدس سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%85%D8%B3_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D9%8A
+- `use138-15-maqdisi-book` - إيه اسم كتاب المقدسي في الجغرافيا؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%85%D8%B3_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D9%8A
+- `use138-16-maqdisi-died` - المقدسي اتوفى سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%85%D8%B3_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3%D9%8A
+- `use138-17-polo-born` - ماركو بولو اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%83%D9%88_%D8%A8%D9%88%D9%84%D9%88
+- `use138-18-polo-china` - ماركو بولو قعد في الصين حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%83%D9%88_%D8%A8%D9%88%D9%84%D9%88
+- `use138-19-fadlan-year` - رحلة ابن فضلان مع سفارة العباسيين لملك الصقالبة كانت سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D8%B6%D9%84%D8%A7%D9%86
+- `use138-20-fadlan-manuscript` - مخطوطة رسالة ابن فضلان اتلقت سنة كام في مشهد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D8%B6%D9%84%D8%A7%D9%86
+- `use138-21-fadlan-bulgar` - سفارة ابن فضلان راحت لمدينة إيه عاصمة الصقالبة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%81%D8%B6%D9%84%D8%A7%D9%86
+- `use138-22-bakri-book` - من كتب أبي عبيد البكري في الجغرافيا كتاب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B9%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%8A
+- `use138-23-bakri-moon` - ناسا أطلقت اسم البكري على فوهة قمرية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B9%D8%A8%D9%8A%D8%AF_%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%8A
+- `use138-24-majid-life` - أحمد بن ماجد عاش بين سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D8%A7%D8%AC%D8%AF
+- `use138-25-majid-gama` - رحلة دي غاما الاستكشافية كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D8%A7%D8%AC%D8%AF
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use139-1-pottery-18000` - أقدم الأواني الفخارية المعروفة اتلقت في الصين وبترجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use139-2-pottery-venus` - أقدم القطع الخزفية المعروفة تمثال اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use139-3-pottery-terracotta` - التماثيل المصنوعة من نفس مادة الفخار بتتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use139-4-pottery-jiangxi` - أقدم الأواني الفخارية اتلقت في مقاطعة إيه في الصين؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use139-5-ceramics-sanskrit` - اسم الخزف في اللغة السنسكريتية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81
+- `use139-6-islamic-ceramics` - المسلمين ساهموا في تطوير فن الخزف بشكل أساسي على مستوى إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use139-7-glass-75` - زجاج صودا الجير بيتكون من كام في المية من السيليكا؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use139-8-glass-use` - أكثر أنواع الزجاج شيوعًا بيستخدم في صناعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use139-9-islamic-glass` - الزجاج الإسلامي واحد من صور الفن الإسلامي المتعلق بصناعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A
+- `use139-10-carpet-asal` - قبل خمسمائة سنة كان بيُستعمل إيه بدل السجاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF
+- `use139-11-carpet-famous` - أشهر أنواع السجاد اللي بيتميز بجودته وصناعته اليدوية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF
+- `use139-12-carpet-wool` - السجاد الشرقي بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF
+- `use139-13-iran-carpet-export` - صادرات إيران من السجاد اليدوي وصلت كام دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A
+- `use139-14-iran-carpet-weavers` - عدد النساجين في إيران كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A
+- `use139-15-iran-carpet-countries` - إيران بتصدر السجاد اليدوي لنحو كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A
+- `use139-16-iran-carpet-output` - إيران بتنتج حوالي كام متر مربع سجاد في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A
+- `use139-17-iran-carpet-tabriz` - أي مدينة إيرانية اشتهرت بالسجاد الحريري؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A
+- `use139-18-kilim-wool` - الكليم نسيج من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%85
+- `use139-19-kilim-places` - الكليم بيتصنع في مصر و... إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%85
+- `use139-20-islamic-arch-court` - أي عنصر معماري بينتشر في الشام والعراق والجزيرة العربية واختفى في تركيا؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%A7%D8%B1%D8%A9_%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use139-21-mashrabiya-makkah` - المشربية أصلها من أي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9
+- `use139-22-mashrabiya-century` - المشربية بدأ ظهورها في أي قرن هجري؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9
+- `use139-23-mashrabiya-wood` - المشربية بتتبني من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9
+- `use139-24-muqarnas-shape` - المقرنص الواحد لما يتفصل عن مجموعته بيشبه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D9%86%D8%B5
+- `use139-25-muqarnas-dome` - المقرنصات بتقضي على مناطق الانتقال المفاجئ من مربّع قاعدة القبة للشكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D9%86%D8%B5
+- `use139-26-arabesque-shape` - الزخرفة العربية (الأرابيسك) بتقوم غالبًا على إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AE%D8%B1%D9%81%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
