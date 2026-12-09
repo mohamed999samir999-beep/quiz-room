@@ -5453,3 +5453,72 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%BA%D9%88%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9
 - `use111-49-ghor-length` - قناة الغور الشرقية بتمتد حوالي كام كم؟  
   https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%BA%D9%88%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9
+
+## معلومات مفيدة (32 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use112-2-nile-97` - مصر بتعتمد على نهر النيل في حوالي كام في المية من مياه الري والشرب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use112-3-nile-68` - النيل الأزرق فيه كام في المية من مياه النهر والطمي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use112-6-ural-len` - طول نهر الأورال كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%84
+- `use112-7-ural-basin` - مساحة حوض نهر الأورال كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%84
+- `use112-8-rhine-len` - الطول الإجمالي لنهر الراين حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D9%86
+- `use112-9-rhine-400` - نهر الراين كان الحدود الرئيسية بين بلاد الرومان والقبائل الجرمانية لمدة كام عام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D9%86
+- `use112-10-sind-len` - طول نهر السند كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use112-11-sind-src` - نهر السند بينبع من التبت على ارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use112-12-sind-basin` - مساحة حوض نهر السند كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use112-13-congo-flow` - متوسط تدفق مياه نهر الكونغو بيفوق كام ألف متر مكعب في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88
+- `use112-15-congo-1982` - حكومة الكونغو أنشأت محطتين لتوليد الكهرباء على المجرى السفلي للنهر من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88
+- `use112-18-miss-1` - نسبة حوض صرف نهر المسيسيبي اللي في كندا كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A
+- `use112-19-niger-len` - طول نهر النيجر كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1
+- `use112-20-niger-1600` - القوارب في نهر النيجر بتقدر تبحر مسافة كام كم في مالي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1
+- `use112-21-lena-len` - نهر لينا بينساب لمسافة كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%84%D9%8A%D9%86%D8%A7
+- `use112-22-lena-delta` - عرض دلتا نهر لينا كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%84%D9%8A%D9%86%D8%A7
+- `use112-23-lena-nav` - السفن بتقدر تبحر في نهر لينا لمسافة كام كم تقريبًا؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%84%D9%8A%D9%86%D8%A7
+- `use112-24-mekong-len` - طول نهر الميكونغ من منبعه لمصبه كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%85%D9%8A%D9%83%D9%88%D9%86%D8%BA
+- `use112-25-mekong-basin` - مساحة حوض نهر الميكونغ كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%85%D9%8A%D9%83%D9%88%D9%86%D8%BA
+- `use112-26-mekong-1995` - مفوضية نهر الميكونغ اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%85%D9%8A%D9%83%D9%88%D9%86%D8%BA
+- `use112-28-yangtze-src` - نهر يانغتسي بينبع من جبال تنغولا في التبت على ارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%8A%D8%A7%D9%86%D8%BA%D8%AA%D8%B3%D9%8A
+- `use112-29-yangtze-nav` - نهر يانغتسي صالح للملاحة على مسافة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%8A%D8%A7%D9%86%D8%BA%D8%AA%D8%B3%D9%8A
+- `use112-30-euph-len` - طول نهر الفرات من منبعه في تركيا حتى مصبه في شط العرب حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA
+- `use112-31-euph-tr` - نصيب تركيا من طول نهر الفرات كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA
+- `use112-34-danube-nav` - كام كيلومتر من نهر الدانوب صالح للملاحة اليوم؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D9%88%D8%A8
+- `use112-36-tigris-iq` - طول مجرى نهر دجلة داخل الأراضي العراقية حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D8%A9
+- `use112-37-tigris-sumer` - حضارة سومر نشأت في منطقة دجلة والفرات حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D8%A9
+- `use112-39-volga-basin` - مساحة حوض نهر الفولغا كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%BA%D8%A7
+- `use112-40-volga-830` - الخاقانية الروسية نشأت على طول نهر الفولغا نحو سنة كام بعد الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%BA%D8%A7
+- `use112-41-ganges-len` - طول نهر الكنك (الغانج) كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%86%D9%83
+- `use112-42-zam-len` - طول نهر زمبيزي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%B2%D9%85%D8%A8%D9%8A%D8%B2%D9%8A
+- `use112-43-zam-basin` - مساحة حوض نهر زمبيزي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%B2%D9%85%D8%A8%D9%8A%D8%B2%D9%8A
