@@ -9431,3 +9431,225 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
 - `use169-27-maqam-360` - الموسيقى الشرقية فيها حوالي كام مقام موسيقي؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
+
+## القطارات والنقل العام (30 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use170-1-trn-cars` - القطار بيتألف من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-2-trn-steel` - القطار بيسير على عجلات من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-3-trn-loco-front` - القطار بيتكون من إيه في المقدمة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-4-trn-england-1789` - أول دولة استخدمت السكك الحديدية سنة 1789 كانت إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-5-trn-coal` - القطارات الأولى كانت بتشتغل بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-6-trn-steam` - الفحم كان بيسخن خزان ماء في القاطرة ويتولد منه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-7-loc-no-freight` - القاطرة بتنقل حمولة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%B7%D8%B1%D8%A9
+- `use170-8-loc-push` - على المرتفعات الشديدة الميل القاطرة الأمامية بتتعزز بقاطرة فين؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%B7%D8%B1%D8%A9
+- `use170-9-rail-sleepers` - القضبان الحديدية بتتمد على عوارض من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%82%D9%84_%D8%A8%D8%A7%D9%84%D8%B3%D9%83%D9%83_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9
+- `use170-10-rail-300` - سرعات السكك الحديدية المطورة بتوصل لأكتر من كام كم في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%82%D9%84_%D8%A8%D8%A7%D9%84%D8%B3%D9%83%D9%83_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9
+- `use170-11-rail-paris-rubber` - فين فيه قطارات بتسير على عجلات مطاطية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%82%D9%84_%D8%A8%D8%A7%D9%84%D8%B3%D9%83%D9%83_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9
+- `use170-12-metro-name` - كلمة مترو مشتقة من الفرنسية Métropolitain اللي معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D9%82%D9%84_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use170-13-metro-network` - شبكة المترو بتكون إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D9%82%D9%84_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use170-14-metro-driverless` - المترو حسب التعريف الفرنسي عرباته بتتوجه إزاي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D9%82%D9%84_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use170-15-tram-light` - الترام قطارات خفيفة بتعمل على مسارات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%85
+- `use170-16-tram-electric` - الترام عادةً بيشتغل على طاقة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%85
+- `use170-17-tram-jammaza` - من الأسماء العربية للترام عند بعض المعاجم؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%85
+- `use170-18-tram-lighter` - مركبات الترام عادةً بتكون إيه مقارنة بالقطارات؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%85
+- `use170-19-stn-purpose` - القطارات بتوقف في المحطة عشان إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-20-stn-parts` - محطة القطار فيها مبنى بيقدم خدمات زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D9%82%D8%B7%D8%A7%D8%B1
+- `use170-21-tun-def` - النفق ممر تحت سطح الأرض طوله أكبر من كام ضعف عرضه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82
+- `use170-22-tun-castles` - الأنفاق في العصور الوسطى اتعملت تحت القلاع كإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82
+- `use170-23-tun-mining` - أنفاق التعدين بتستخدم في استخراج إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82
+- `use170-24-lift-vertical` - المصعد وسيلة نقل بتحرك الناس والبضائع في اتجاه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B9%D8%AF
+- `use170-25-lift-rope` - قمرة المصعد بتترفع وتتنزل عن طريق إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B9%D8%AF
+- `use170-26-lift-motors` - المحركات الشائعة في المصاعد حالياً إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B9%D8%AF
+- `use170-27-cable-electric` - التلفريك وسيلة نقل بتعمل بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%B1%D9%8A%D9%83
+- `use170-28-cable-mountains` - التلفريك مهم أكتر في مناطق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D8%B1%D9%8A%D9%83
+- `use170-29-esc-steps` - السلم المتحرك بيتكون من درجات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85_%D9%85%D8%AA%D8%AD%D8%B1%D9%83
+- `use170-30-esc-30000` - سنة 2004 اتقدر إن أمريكا عندها أكتر من كام سلم متحرك؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85_%D9%85%D8%AA%D8%AD%D8%B1%D9%83
+
+## الفلك والظواهر السماوية (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use171-1-star-plasma` - النجم جرم فلكي من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85
+- `use171-2-star-energy` - النجم بيستمد لمعانه من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85
+- `use171-3-star-nearest` - أقرب نجم للأرض إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85
+- `use171-4-star-fusion` - التفاعل اللي بيولد طاقة النجم اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85
+- `use171-6-sun-109` - قطر الشمس بيعادل كام ضعف قطر الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use171-8-sun-8min` - ضوء الشمس بيوصل للأرض في حوالي كام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use171-9-sun-hydrogen` - الهيدروجين بيشكل كام من كتلة الشمس؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use171-10-moon-only` - الأرض عندها كام قمر طبيعي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use171-12-moon-face` - القمر بيوري للأرض إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use171-13-moon-brightest` - أكتر جسم لامع في السما بالليل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%85%D8%B1
+- `use171-14-ly-def` - السنة الضوئية وحدة قياس لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use171-15-ly-speed` - سرعة الضوء حوالي كام ألف كم في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use171-16-ly-alpha` - أقرب نظام نجوم إلينا بيتكون من كام نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use171-18-aurora-poles` - الشفق القطبي بيتشكل فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%81%D9%82_%D9%82%D8%B7%D8%A8%D9%8A
+- `use171-19-eclipse-shadow` - خسوف القمر بيحصل لما إيه يحجب ضوء الشمس عن القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B3%D9%88%D9%81
+- `use171-20-ns-20km` - قطر النجم النيوتروني المتوسط حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85_%D9%86%D9%8A%D9%88%D8%AA%D8%B1%D9%88%D9%86%D9%8A
+- `use171-21-ns-mass` - كتلة النجم النيوتروني بين كام كتلة شمسية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85_%D9%86%D9%8A%D9%88%D8%AA%D8%B1%D9%88%D9%86%D9%8A
+- `use171-22-ns-dense` - النجوم النيوترونية أصغر وأكتر أنواع النجوم المعروفة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%85_%D9%86%D9%8A%D9%88%D8%AA%D8%B1%D9%88%D9%86%D9%8A
+- `use171-23-meteor-rock` - النيزك بيتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B2%D9%83
+- `use171-24-meteor-shahab` - المسار المرئي للنيزك اللي بيدخل الغلاف الجوي اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B2%D9%83
+- `use171-25-meteor-stone` - النيزك اللي بيوصل لسطح الأرض اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B2%D9%83
+- `use171-26-tel-light` - المقراب جهاز بيجمع إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8
+- `use171-27-tel-types` - المقاريب عادة بتكون إما إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8
+
+## الزواحف والبرمائيات والحيتان (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use172-1-rep-ecto` - الزواحف رباعيات أطراف ذات أيض إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%88%D8%A7%D8%AD%D9%81
+- `use172-2-rep-four-orders` - الزواحف التقليدية الحية بتشمل كام رتبة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%88%D8%A7%D8%AD%D9%81
+- `use172-3-rep-12000` - قاعدة بيانات الزواحف فيها حوالي كام نوع حي؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%88%D8%A7%D8%AD%D9%81
+- `use172-4-rep-tuatara` - منقاريات الرأس بتضم كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%88%D8%A7%D8%AD%D9%81
+- `use172-5-amp-name` - اسم البرمائيات في العربية منحوت من كلمتين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%85%D8%A7%D8%A6%D9%8A%D8%A7%D8%AA
+- `use172-6-amp-water` - البرمائيات هي الحيوانات الوحيدة اللي بتبدأ حياتها فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%85%D8%A7%D8%A6%D9%8A%D8%A7%D8%AA
+- `use172-7-amp-tadpole` - صغار البرمائيات اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%85%D8%A7%D8%A6%D9%8A%D8%A7%D8%AA
+- `use172-8-croc-12` - كام نوع من التماسيح؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use172-9-croc-tongue` - من الغرايب في التمساح إنه مش قادر يطلع إيه من فمه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use172-10-croc-3years` - التماسيح ممكن تعيش في الحالات القصوى بدون طعام كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD
+- `use172-11-turtle-shell` - صدفة السلحفاة العظمية بتنمو من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%AD%D9%81%D8%A7%D8%A9
+- `use172-12-turtle-360` - أنواع السلاحف الباقية والمنقرضة حديثاً بتوصل لكام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%AD%D9%81%D8%A7%D8%A9
+- `use172-13-sea-turtle-7` - السلاحف البحرية ليها كام نوع معروف؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%AC%D8%A3%D8%A9
+- `use172-14-sea-turtle-gulf` - في الخليج العربي فيه كام نوع من السلاحف البحرية؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%AC%D8%A3%D8%A9
+- `use172-15-snake-cold` - الثعبان حيوان زاحف من ذوات الدم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use172-16-snake-2700` - أنواع الثعابين على الأرض حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use172-17-snake-nonvenomous` - معظم أنواع الثعابين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use172-18-snake-695` - طول الأناكوندا ممكن يوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%B9%D8%A8%D8%A7%D9%86
+- `use172-19-frog-tailless` - كلمة Anurans اليونانية معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%81%D8%AF%D8%B9
+- `use172-20-frog-tadpole` - يرقة الضفدع اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%81%D8%AF%D8%B9
+- `use172-22-salamander-legs` - السمندر ليه كام رجل؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%86%D8%AF%D8%B1
+- `use172-23-salamander-wet` - جلد السمندر الرطب بيجبره يعيش فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%86%D8%AF%D8%B1
+- `use172-24-salamander-regrow` - السمندر بيتميز بقدرته على إعادة إنتاج إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%85%D9%86%D8%AF%D8%B1
+- `use172-25-whale-marine` - الحوت بينتمي لثدييات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA
+- `use172-26-whale-baleen` - الحيتان البالينية بتتغذى عن طريق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA
+
+## الأنهار والبحار والمسطحات المائية (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use173-2-nile-11` - حوض النيل بيغطي كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use173-3-nile-two-branches` - رافدي النيل الرئيسيين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use173-5-amazon-flow` - الأمازون أكبر أنهار العالم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use173-6-amazon-bridges` - الأمازون مفيش عليه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use173-7-amazon-190` - اتساع أجزاء من الأمازون في موسم الأمطار بيزيد عن كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86
+- `use173-8-dead-lowest` - البحر الميت بيشتهر بأنه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use173-10-dead-salty` - البحر الميت من أعلى المسطحات المائية في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use173-11-dead-70` - طول البحر الميت حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA
+- `use173-12-caspian-largest` - أكبر بحر مغلق في العالم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use173-13-caspian-area` - مساحة بحر قزوين حوالي كام كم مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D9%82%D8%B2%D9%88%D9%8A%D9%86
+- `use173-15-suez-193` - طول قناة السويس حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use173-16-suez-two-seas` - قناة السويس بتوصل بين بحرين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use173-18-suez-15days` - قناة السويس بتوفر حوالي كام يوم من رحلة طريق رأس الرجاء الصالح؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3
+- `use173-19-gibraltar-where` - مضيق جبل طارق بين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use173-20-gibraltar-300` - عمق مياه مضيق جبل طارق حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use173-21-gibraltar-14` - أقصر مسافة بين ضفتي مضيق جبل طارق كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use173-22-gibraltar-tariq` - اسم مضيق جبل طارق بيرجع لقائد اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B6%D9%8A%D9%82_%D8%AC%D8%A8%D9%84_%D8%B7%D8%A7%D8%B1%D9%82
+- `use173-23-niagara-where` - شلالات نياجارا بين مدينتين في دولتين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use173-24-niagara-three` - شلالات نياجارا بتتألف من كام شلال؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%86%D9%8A%D8%A7%D8%AC%D8%A7%D8%B1%D8%A7
+- `use173-27-everest-border` - جبل إفرست على حدود إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use173-29-vic-second` - بحيرة فكتوريا تاني أكبر بحيرة إيه في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use173-32-delta-triangle` - دلتا النهر شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7
+- `use173-33-delta-sediment` - الدلتا بتتكون من ترسيب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7
