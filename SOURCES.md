@@ -6210,3 +6210,70 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A7%D8%AC
 - `use122-34-carth-1985` - موقع قرطاج اتصنف ضمن قائمة التراث العالمي سنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A7%D8%AC
+
+## معلومات مفيدة (31 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use123-1-ice-pop` - عدد سكان آيسلندا كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%B3%D9%84%D9%86%D8%AF%D8%A7
+- `use123-2-ice-area` - مساحة آيسلندا الكلية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%B3%D9%84%D9%86%D8%AF%D8%A7
+- `use123-3-ice-874` - أول من استوطن آيسلندا بشكل دائم كان الزعيم النرويجي انجولفر ارنارسون سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%B3%D9%84%D9%86%D8%AF%D8%A7
+- `use123-4-ice-1918` - آيسلندا كانت جزء من الملكية النرويجية والدانمركية من 1262 لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%8A%D8%B3%D9%84%D9%86%D8%AF%D8%A7
+- `use123-5-borneo-73` - نسبة الأراضي الإندونيسية من جزيرة بورنيو حوالي كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%86%D9%8A%D9%88
+- `use123-6-borneo-26` - ولايتي صباح وساراواك بيمثلوا حوالي كام في المية من جزيرة بورنيو؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%86%D9%8A%D9%88
+- `use123-7-borneo-1` - دولة بروناي بتمثل حوالي كام في المية من مساحة بورنيو؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D9%86%D9%8A%D9%88
+- `use123-8-tw-1912` - جمهورية الصين سيطرت على معظم البر الصيني عند نشأتها عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86
+- `use123-9-java-area` - مساحة جزيرة جاوة كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%88%D8%A9
+- `use123-10-java-pop` - عدد سكان جزيرة جاوة كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%88%D8%A9
+- `use123-11-java-93` - نسبة سكان جاوة اللي ديانتهم الإسلام حوالي كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%88%D8%A9
+- `use123-12-gl-986` - ارتباط جرينلاند بأوروبا بدأ من عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%8A%D9%86%D9%84%D8%A7%D9%86%D8%AF
+- `use123-13-gl-2025` - عدد سكان جرينلاند سنة 2025 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%8A%D9%86%D9%84%D8%A7%D9%86%D8%AF
+- `use123-14-gl-320` - مدينة سيسيميوت بتقع على بعد كام كيلومتر شمال نوك؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%8A%D9%86%D9%84%D8%A7%D9%86%D8%AF
+- `use123-15-bah-area` - مساحة جزر البهاما الإجمالية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D8%B1_%D8%A7%D9%84%D8%A8%D9%87%D8%A7%D9%85%D8%A7
+- `use123-16-bah-pop` - عدد سكان جزر البهاما حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D8%B1_%D8%A7%D9%84%D8%A8%D9%87%D8%A7%D9%85%D8%A7
+- `use123-17-bah-1492` - جزر البهاما كانت أول موطئ قدم لكولومبوس في العالم الجديد عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D8%B1_%D8%A7%D9%84%D8%A8%D9%87%D8%A7%D9%85%D8%A7
+- `use123-18-man-6500` - جزيرة مان مأهولة من قبل سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%85%D8%A7%D9%86
+- `use123-19-man-627` - إدوين ملك نورثمبريا غزا جزيرة مان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%85%D8%A7%D9%86
+- `use123-20-man-1103` - ماغنوس بيرفوت حكم مملكة الجزر لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%85%D8%A7%D9%86
+- `use123-21-lk-1815` - الإمبراطورية البريطانية سيطرت على سريلانكا بكاملها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%8A%D9%84%D8%A7%D9%86%D9%83%D8%A7
+- `use123-22-lk-1948` - سريلانكا استقلت سياسيًا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%8A%D9%84%D8%A7%D9%86%D9%83%D8%A7
+- `use123-23-sum-area` - مساحة جزيرة سومطرة حوالي كام ألف كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%85%D8%B7%D8%B1%D8%A9
+- `use123-24-sey-1500` - فيكتوريا عاصمة سيشل بتبعد كام كيلومتر شرق البر الرئيسي لإفريقيا؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%B4%D9%84
+- `use123-25-sey-2022` - عدد سكان سيشل سنة 2022 حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%B4%D9%84
+- `use123-26-sic-1860` - توحيد إيطاليا اللي حل مملكة الصقليتين كان عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D9%84%D9%8A%D8%A9
+- `use123-27-sic-5` - عدد سكان صقلية حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D9%84%D9%8A%D8%A9
+- `use123-28-cy-333` - الإسكندر الأكبر استولى على قبرص عام كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%B1%D8%B5
+- `use123-29-cy-1571` - الحكم العثماني لقبرص كان بين عامي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%B1%D8%B5
+- `use123-30-cy-1914` - المملكة المتحدة ضمت قبرص رسميًا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%B1%D8%B5
+- `use123-31-cu-pop` - عدد سكان كوبا يزيد عن كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7
