@@ -8733,3 +8733,283 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%87%D8%A7%D9%86_%D8%BA%D9%88%D8%AA%D9%86%D8%A8%D8%B1%D8%BA
 - `use159-28-print-gutenberg-city` - غوتنبرغ اتولد في مدينة إيه؟  
   https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%87%D8%A7%D9%86_%D8%BA%D9%88%D8%AA%D9%86%D8%A8%D8%B1%D8%BA
+
+## قياس الوقت والملاحة والخرائط (44 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use160-1-time-idrisi-born` - الإدريسي اتولد في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A
+- `use160-2-time-idrisi-field` - الإدريسي بيتعتبر من كبار علماء إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A
+- `use160-3-time-idrisi-maps` - خرائط الإدريسي استخدمت في كشوف عصر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A
+- `use160-4-time-compass-use` - البوصلة آلة بيهتدي بيها الملاحين لـ إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B5%D9%84%D8%A9
+- `use160-5-time-compass-needle` - إبرة البوصلة المغناطيسية بتتجه دايماً ناحية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B5%D9%84%D8%A9
+- `use160-6-time-compass-north` - الشمال في البوصلة بيقابل كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B5%D9%84%D8%A9
+- `use160-8-time-compass-south` - الجنوب في البوصلة بيقابل كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B5%D9%84%D8%A9
+- `use160-9-time-compass-west` - الغرب في البوصلة بيقابل كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B5%D9%84%D8%A9
+- `use160-10-time-calendar-def` - التقويم نظام عد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D9%88%D9%8A%D9%85
+- `use160-11-time-calendar-name` - التقويم ليه اسم تاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D9%88%D9%8A%D9%85
+- `use160-12-time-gmt-city` - مدينة غرينيتش موجودة في أنهي بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%82%D9%8A%D8%AA_%D8%B9%D8%A7%D9%84%D9%85%D9%8A
+- `use160-13-time-gmt-riyadh` - لو الساعة في غرينيتش 12 الضهر، تبقى في الرياض كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%82%D9%8A%D8%AA_%D8%B9%D8%A7%D9%84%D9%85%D9%8A
+- `use160-14-time-gmt-washington` - لو الساعة في غرينيتش 12 الضهر تبقى في واشنطن كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%82%D9%8A%D8%AA_%D8%B9%D8%A7%D9%84%D9%85%D9%8A
+- `use160-15-time-map-def` - الخريطة صورة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9
+- `use160-16-time-map-science` - العلم المختص برسم الخرائط اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9
+- `use160-17-time-map-globe` - الخرائط اللي مش بتعتبر خيالية هي اللي على هيئة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9
+- `use160-18-time-pocket-where` - ساعة الجيب بتتحط فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%AC%D9%8A%D8%A8
+- `use160-19-time-pocket-chain` - ساعة الجيب فيها عادة إيه للمحافظة عليها من السقوط؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%AC%D9%8A%D8%A8
+- `use160-20-time-trench-watch` - ساعة الخنادق صممت في الحرب العالمية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%AC%D9%8A%D8%A8
+- `use160-21-time-atomic-def` - الساعة الذرية بتقيس الزمن بمراقبة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B0%D8%B1%D9%8A%D8%A9
+- `use160-22-time-leap-2035` - الثواني الكبيسة هتتلغى تدريجياً بحلول سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B0%D8%B1%D9%8A%D8%A9
+- `use160-23-time-nist-2014` - ساعة نافورة السيزيوم NIST-F2 بدأ تشغيلها في 3 أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B0%D8%B1%D9%8A%D8%A9
+- `use160-24-time-nist-300m` - عدم يقين ساعة نافورة السيزيوم ثانية واحدة في كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B0%D8%B1%D9%8A%D8%A9
+- `use160-25-time-hourglass-two` - الساعة الرملية بتتكون من كام كورة زجاج؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B1%D9%85%D9%84%D9%8A%D8%A9
+- `use160-26-time-hourglass-name` - الساعة الرملية ليها اسم تاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B1%D9%85%D9%84%D9%8A%D8%A9
+- `use160-27-time-hourglass-sailors` - البحارة كانوا بيستخدموا أداة زي الساعة الرملية بتقيس مدة أقل من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%B1%D9%85%D9%84%D9%8A%D8%A9
+- `use160-28-time-water-def` - الساعة المائية بتقيس الوقت بتنظيم تدفق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D9%85%D8%A7%D8%A6%D9%8A%D8%A9
+- `use160-30-time-water-greeks` - مين ساهم في تحسين تصميم الساعات المائية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D9%85%D8%A7%D8%A6%D9%8A%D8%A9
+- `use160-31-time-sundial-def` - المزولة ساعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%88%D9%84%D8%A9
+- `use160-32-time-sundial-3500` - تاريخ المزولة بيرجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%88%D9%84%D8%A9
+- `use160-33-time-sundial-mosques` - المسلمون استخدموا المزولة في المساجد لتحديد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%88%D9%84%D8%A9
+- `use160-34-time-nav-china` - مين اخترع البوصلة حوالي سنة 1100؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%AD%D8%A9
+- `use160-35-time-nav-stars` - الفينيقيون والبولينيسيون استخدموا إيه في الملاحة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%AD%D8%A9
+- `use160-36-time-nav-rub` - الأداة القديمة لمعرفة خطوط العرض اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%AD%D8%A9
+- `use160-37-time-nav-knot` - سرعة المركب كانت بتتقاس بوحدة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%AD%D8%A9
+- `use160-38-time-astrolabe-name` - العرب أطلقوا على الأسطرلاب اسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use160-39-time-astrolabe-model` - الأسطرلاب نموذج إيه للقبة السماوية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use160-40-time-astrolabe-pocket` - الأسطرلاب كان زي ساعات جيب لمين في القرون الوسطى؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D8%B1%D9%84%D8%A7%D8%A8
+- `use160-41-time-meridian-km` - قياس كل خط طول حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B7%D9%88%D9%84
+- `use160-42-time-latitude-equator` - خط الاستواء عند دائرة عرض كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D8%B9%D8%B1%D8%B6
+- `use160-43-time-latitude-pole` - القطب الشمالي عند دائرة عرض كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9_%D8%B9%D8%B1%D8%B6
+- `use160-44-time-chronometer-prize` - الحكومة البريطانية عرضت جائزة قيمتها كام جنيه إسترليني؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B2%D9%85%D9%86
+- `use160-45-time-harrison-born` - جون هاريسون اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B2%D9%85%D9%86
+- `use160-46-time-h1` - أول أداة لهاريسون لحساب الوقت في البحار عرفت باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%A7%D9%84%D8%B2%D9%85%D9%86
+
+## القلاع والحصون والدفاعات (30 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use161-1-fort-tower-def` - البرج بناء إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%28%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%29
+- `use161-2-fort-watch-360` - نطاق رؤية برج المراقبة بيوصل لـ كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9
+- `use161-3-fort-watch-20m` - برج المراقبة بيتبني بارتفاع ما يقلش عن كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9
+- `use161-4-fort-watch-babylon` - الأبراج ظهرت لأول مرة في العالم القديم بقدم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9
+- `use161-5-fort-fortress-def` - الحصن بناء عسكري مصمم لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D9%86
+- `use161-6-fort-indus` - المدن الصغيرة الأولى اللي اتحصنت كانت في حضارة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D9%86
+- `use161-7-fort-mycenae` - جدران موكناي الحجرية الضخمة موجودة في بلد قديم هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D9%86
+- `use161-8-fort-trench-def` - الخندق عموماً عمقه بيكون أكبر من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%86%D8%AF%D9%82
+- `use161-9-fort-trench-camp` - الخنادق تاريخياً كانت بتتحفر حوالين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%86%D8%AF%D9%82
+- `use161-10-fort-trench-water` - الخندق ممكن يتملا بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%86%D8%AF%D9%82
+- `use161-11-fort-balcony` - الشرفة ليها اسم تاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%81%D8%A9_%28%D8%B9%D9%85%D8%A7%D8%B1%D8%A9%29
+- `use161-12-fort-castle-def` - القلعة حصن منيع بيتبني في موقع إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9
+- `use161-13-fort-castle-roles` - من أدوار القلاع عند العرب اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9
+- `use161-14-fort-kerak-area` - مساحة قلعة الكرك كام متر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-15-fort-kerak-name` - قلعة الكرك كانت مشهورة تاريخياً باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-16-fort-kerak-height` - قلعة الكرك بترتفع عن سطح البحر حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-17-fort-kerak-moabites` - قلعة الكرك بترجع لعصر مين؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-18-fort-kerak-madaba` - خريطة مادبا الفسيفسائية أشارت لقلعة الكرك في العصر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-19-fort-kerak-1142` - الصليبيون استولوا على حصن الكرك سنة 537 هجرية اللي بتوافق كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-20-fort-kerak-road` - الصليبيون عززوا حصن الكرك لتأمين الطريق بين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83
+- `use161-21-fort-aleppo-millennium` - التل اللي عليه قلعة حلب استخدم من الألفية الكام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AD%D9%84%D8%A8
+- `use161-22-fort-aleppo-unesco` - مدينة حلب القديمة اتدرجت في قائمة اليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AD%D9%84%D8%A8
+- `use161-23-fort-damascus-moat` - عرض الخندق اللي بيحيط بقلعة دمشق حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AF%D9%85%D8%B4%D9%82
+- `use161-24-fort-damascus-1076` - موقع قلعة دمشق الحالي اتبنى سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AF%D9%85%D8%B4%D9%82
+- `use161-25-fort-damascus-saladin` - قلعة دمشق وقعت في يد صلاح الدين الأيوبي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AF%D9%85%D8%B4%D9%82
+- `use161-26-fort-damascus-unesco` - قلعة دمشق اتدرجت في قائمة اليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%AF%D9%85%D8%B4%D9%82
+- `use161-27-fort-ajloun-builder` - قلعة عجلون بناها مين؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B9%D8%AC%D9%84%D9%88%D9%86
+- `use161-28-fort-ajloun-name` - قلعة عجلون ليها اسم تاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B9%D8%AC%D9%84%D9%88%D9%86
+- `use161-29-fort-ajloun-mount` - قلعة عجلون موجودة على قمة جبل إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B9%D8%AC%D9%84%D9%88%D9%86
+- `use161-30-fort-barricade` - المتراس بيتحط في طريق العدو ليه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D8%A7%D8%B3
+
+## المجوهرات والأحجار الكريمة (33 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use162-1-gem-diamond-carbon` - الألماس متآصل لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D8%B3
+- `use162-3-gem-diamond-19c` - شعبية الألماس زادت في القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D8%B3
+- `use162-4-gem-crown` - التاج لباس رأس لمين؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC
+- `use162-5-gem-hily` - الحلي بتستخدم لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%8A
+- `use162-6-gem-ring-shape` - الخاتم شكله إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D8%AA%D9%85
+- `use162-7-gem-ring-egypt` - مين أول من استخدم الخاتم للزواج؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D8%AA%D9%85
+- `use162-8-gem-beads-100000` - أقدم حلية معروفة من الخرز بترجع لكام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D8%B2
+- `use162-9-gem-beads-size` - أقطار الخرز بتتراوح من أقل من 1 ملم لحد أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D8%B2
+- `use162-11-gem-gold-tons` - إجمالي الذهب في العالم حوالي كام طن حسب بيانات سنة 2015؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use162-12-gem-gold-china` - أنهي دولة في المقدمة في إنتاج الذهب بحوالي 450 طن سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use162-13-gem-gold-acid` - الذهب مش بيتأثر بأغلب الأحماض إلا في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use162-14-gem-emerald-color` - لون الزمرد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%85%D8%B1%D8%AF
+- `use162-15-gem-emerald-value` - الزمرد بالمقارنة بالأوزان بيتعتبر إيه بين الأحجار الكريمة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%85%D8%B1%D8%AF
+- `use162-16-gem-emerald-chrome` - الزمرد بيكتسب لونه الأخضر من وجود كميات ضئيلة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%85%D8%B1%D8%AF
+- `use162-17-gem-emerald-hardness` - قساوة أملاح البريل بين كام على مقياس موس؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%85%D8%B1%D8%AF
+- `use162-18-gem-goldsmith` - صياغة الذهب فن تصنيع وتشكيل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A7%D8%A6%D8%BA
+- `use162-19-gem-agate-def` - العقيق بيوصف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D9%8A%D9%82
+- `use162-20-gem-agate-yemeni` - العقيق اليماني بيتميز بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D9%8A%D9%82
+- `use162-21-gem-agate-eye` - خطوط العقيق العيني بتشكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D9%8A%D9%82
+- `use162-22-gem-amber-source` - العنبر بيخرج من جوف أنهي حيوان؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8%D8%B1
+- `use162-23-gem-amber-perfume` - العنبر بيستخدم في تصنيع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8%D8%B1
+- `use162-24-gem-amber-length` - طول ذكر حوت العنبر ممكن يوصل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8%D8%B1
+- `use162-25-gem-amber-best` - أجود أنواع العنبر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8%D8%B1
+- `use162-27-gem-silver-conduct` - الفضة ليها أعلى قيمة بين الفلزات في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B6%D8%A9
+- `use162-28-gem-pearl-source` - اللؤلؤ بيتشكل جوه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A4%D9%84%D8%A4
+- `use162-29-gem-pearl-ideal` - اللؤلؤة المثالية شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A4%D9%84%D8%A4
+- `use162-30-gem-jewelry-forms` - من أشكال المجوهرات اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA
+- `use162-31-gem-coral-phylum` - المرجان بينتمي لشعبة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use162-32-gem-coral-calcium` - المرجان بيفرز إيه لتكوين هيكله العظمي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use162-33-gem-coral-depth` - مرجانيات جنس لبتوسيريس اتلقت على عمق يوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use162-34-gem-ruby-color` - لون الياقوت إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D8%A7%D9%82%D9%88%D8%AA
+- `use162-35-gem-ruby-mineral` - الياقوت بينتمي لمعدن إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D8%A7%D9%82%D9%88%D8%AA
+- `use162-36-gem-ruby-chrome` - اللون الأحمر في الياقوت بينتج أساساً من وجود إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D8%A7%D9%82%D9%88%D8%AA
+
+## الأثاث والنجارة والأخشاب (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use163-1-wood-ebony-def` - الأبنوس خشب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%86%D9%88%D8%B3
+- `use163-2-wood-ebony-sink` - خشب الأبنوس كثيف لدرجة إنه بيغرق في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%86%D9%88%D8%B3
+- `use163-3-wood-ebony-word` - كلمة أبنوس بترجع لأننهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%86%D9%88%D8%B3
+- `use163-4-wood-furniture-material` - الأثاث بيتصنع أساساً من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D8%A7%D8%AB
+- `use163-5-wood-upholstery-def` - التنجيد مهنة فرش إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%AC%D9%8A%D8%AF
+- `use163-6-wood-upholsterer` - اللي بيمتهن التنجيد اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%AC%D9%8A%D8%AF
+- `use163-7-wood-quilt-winter` - اللحاف كان الأداة الأهم في حياة الأسر العربية في فصل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%AC%D9%8A%D8%AF
+- `use163-8-wood-cabinet-shape` - الخزانة قطعة أثاث شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86%D8%A9
+- `use163-9-wood-cabinet-wood` - الخزانة عادة بتتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86%D8%A9
+- `use163-10-wood-wood-def` - الخشب مادة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B4%D8%A8
+- `use163-11-wood-bed-straw` - السرر القديمة كانت مراتبها محشوة بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%8A%D8%B1
+- `use163-12-wood-quilt-fill` - اللحاف كيس قطني محشو بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%8A%D8%B1
+- `use163-13-wood-chair-one` - الكرسي مصمم عادة لكام شخص؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%B3%D9%8A
+- `use163-14-wood-rocking-chair` - أرجل الكرسي الهزاز مثبتة على إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%B3%D9%8A
+- `use163-15-wood-wheelchair` - الكرسي المتحرك فيه إيه مثبتة على محور أسفل المقعد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%B3%D9%8A
+- `use163-16-wood-noah` - مين أقدم النجارين حسب المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D8%A7%D8%B1%D8%A9
+- `use163-17-wood-ark` - النبي نوح صنع إيه بإلهام من الله؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D8%A7%D8%B1%D8%A9
+- `use163-18-wood-sandalwood-def` - خشب الصندل خشب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B4%D8%A8_%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%84
+- `use163-19-wood-sandalwood-india` - خشب الصندل أصله من أنهي بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B4%D8%A8_%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%84
+- `use163-20-wood-sandalwood-beads` - خشب الصندل بيدخل في صناعة إيه غير العطور؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B4%D8%A8_%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%84
+- `use163-21-wood-beech-family` - الزان بينتمي لفصيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D9%86
+- `use163-22-wood-beech-use` - خشب الزان بيستعمل في صناعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D9%86
+- `use163-23-wood-bench-shape` - معظم طاولات العمل شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%88%D9%84%D8%A9_%D8%B9%D9%85%D9%84
