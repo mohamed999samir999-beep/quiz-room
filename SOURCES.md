@@ -9893,3 +9893,225 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%81%D8%AD%D9%85_%D8%AD%D8%AC%D8%B1%D9%8A
 - `use177-27-coal-peat` - الفحم بيتكون لما النباتات الميتة تتحلل وتصبح إيه؟  
   https://ar.wikipedia.org/wiki/%D9%81%D8%AD%D9%85_%D8%AD%D8%AC%D8%B1%D9%8A
+
+## المنسوجات والملابس (30 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use178-1-cotton-shrub` - القطن شجيرة صغيرة من نباتات المناطق إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use178-2-cotton-75` - محصول القطن بيبلغ حوالي كام في المية من مجموع المحاصيل المستخدمة في الخيوط والأقمشة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use178-3-cotton-egyptian` - أحسن أنواع القطن هو المصري اللي بيتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use178-4-cotton-halj` - الخطوة اللي بتخلص زهرة القطن من البذور اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use178-5-silk-protein` - الحرير ألياف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D8%B1
+- `use178-6-silk-worm` - الحرير بيتحصل عليه من شرانق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D8%B1
+- `use178-7-silk-mulberry` - المرحلة الأولى في صناعة الحرير بتعتمد على زراعة أشجار إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D8%B1
+- `use178-8-wool-sheep` - ألياف الصوف بتتحصل عليها من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81
+- `use178-9-wool-spindle` - الأداة اللي اتعملت لفتل ألياف الصوف اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81
+- `use178-10-flax-meter` - نبات الكتان بيوصل ارتفاعه لحوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D9%86
+- `use178-11-flax-blue` - زهور نبات الكتان لونها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D9%86
+- `use178-12-flax-origin` - الموطن الأصلي للكتان من شرق البحر المتوسط لإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D9%86
+- `use178-13-carpet-iranian` - من أشهر أنواع السجاد السجاد الإيراني اللي بيتميز بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D8%A7%D8%AF
+- `use178-14-embroidery-stitch` - التطريز فن التزيين بإيه على القماش؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B7%D8%B1%D9%8A%D8%B2
+- `use178-15-embroidery-needle` - التطريز بيستخدم إبرة إيه والخيط؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B7%D8%B1%D9%8A%D8%B2
+- `use178-16-sewing-link` - الخياطة عملية ربط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%A7%D8%B7%D8%A9
+- `use178-17-sewing-30000` - استخدام الخياطة بيرجع لكام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%A7%D8%B7%D8%A9
+- `use178-18-dyeing-dyes` - الصباغة بتعالج المواد النسيجية بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use178-19-dyeing-printing` - في الطباعة اللون بيتطبق على إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use178-20-tanning-def` - الدباغة بتحول جلد الحيوان لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D8%A7%D8%BA%D8%A9
+- `use178-21-tanning-protect` - الدباغة بتحفظ الجلد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D8%A7%D8%BA%D8%A9
+- `use178-22-tanning-croc` - بعض الجلود المدبوغة بتتصنع من جلود إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D8%A7%D8%BA%D8%A9
+- `use178-23-shoe-maker` - صانع الأحذية اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B0%D8%A7%D8%A1
+- `use178-24-kimono-japan` - الكيمونو اللباس التقليدي في دولة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%88%D9%86_%28%D9%84%D8%A8%D8%A7%D8%B3%29
+- `use178-25-kimono-obi` - الحزام اللي بيتلف بيه الكيمونو اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%88%D9%86_%28%D9%84%D8%A8%D8%A7%D8%B3%29
+- `use178-26-kimono-tabi` - الجوارب اللي بتلبس مع الكيمونو اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%88%D9%86_%28%D9%84%D8%A8%D8%A7%D8%B3%29
+- `use178-27-abaya-black` - لون العباءة تقليدياً إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%A1%D8%A9
+- `use178-28-hat-status` - القبعات في الماضي كانت مؤشر على إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%B9%D8%A9
+- `use178-29-button-disc` - الزر قرص صغير ورقيق مصنوع من مادة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%B1
+- `use178-30-loom-4000` - المصريون القدماء استخدموا المنسج من كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B3%D8%AC
+
+## الرياضة والألعاب (18 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use179-2-football-250m` - كرة القدم بيلعبها كام مليون لاعب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use179-3-football-keeper` - اللاعب الوحيد في كرة القدم المسموح له يلمس الكرة بإيده إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85
+- `use179-5-basket-3m` - سلة كرة السلة موجودة على ارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9
+- `use179-9-olympic-1992` - الأولمبياد الصيفي والشتوي كانوا بيتقاموا في نفس السنة لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use179-10-olympic-200` - الأولمبياد بيشارك فيه أكتر من كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9
+- `use179-12-marathon-1896` - ماراثون الرجال دخل الأولمبياد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86
+- `use179-15-chess-16` - كل لاعب في الشطرنج بيبدأ بكام قطعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use179-17-chess-605` - عدد اللي بيلعبوا شطرنج بانتظام حوالي كام مليون بالغ؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use179-19-boxing-kings` - الملاكمة بتتلقب بـ«رياضة إيه»؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D9%83%D9%85%D8%A9
+- `use179-20-weightlifting-lifts` - الرفعتين في رفع الأثقال الأولمبي اسمهم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%81%D8%B9_%D8%A3%D8%AB%D9%82%D8%A7%D9%84
+- `use179-21-tt-11` - في كرة الطاولة مين اللي بيفوز بالشوط؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use179-22-tt-1988` - كرة الطاولة انضمت للأولمبياد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use179-23-volley-3` - كل فريق في الكرة الطائرة ليه كام محاولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use179-24-volley-canada` - أول دولة مارست الكرة الطائرة بعد أمريكا كانت إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use179-25-tennis-birmingham` - التنس الحديث نشأ في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B6%D8%B1%D8%A8
+- `use179-26-bowling-1895` - أول اتحاد أمريكي للبولينج اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%8A%D9%86%D8%AC
+- `use179-27-bowling-pharaohs` - أقدم شكل من البولينج اتوجد عند قدماء إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%8A%D9%86%D8%AC
+- `use179-28-athletics-athlos` - كلمة ألعاب القوى بترجع لكلمة يونانية معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D9%82%D9%88%D9%89
+
+## الثدييات والحيوانات (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use180-1-lion-second` - الأسد تاني أكبر السنوريات في العالم بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use180-2-lion-250` - كتلة ذكور الأسد الكبيرة بتفوق كام كجم؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use180-3-lion-africa` - معظم الأسود البرية الباقية عايشة فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AF
+- `use180-4-leopard-smallest` - النمر أصغر السنوريات الكبرى الأربعة اللي بتضم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D8%B1
+- `use180-5-elephant-645` - مدة حمل الفيل كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84
+- `use180-6-elephant-two` - أنواع الأفيال إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84
+- `use180-7-elephant-4m` - ارتفاع ذكور الفيلة الأفريقية ممكن يوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84
+- `use180-8-giraffe-tallest` - أطول الحيوانات البرية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D8%A9
+- `use180-9-giraffe-name` - اسم نوع الزرافة camelopardalis معناه حرفياً إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D8%A9
+- `use180-10-kangaroo-marsupial` - الكنغر بينتمي لمجموعة إيه من الثدييات؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use180-11-kangaroo-90` - في أستراليا حوالي كام نوع من الكناغر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%BA%D8%B1
+- `use180-12-gorilla-herbivore` - الغوريلا من القردة العليا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use180-13-gorilla-apen` - الغوريلا أقرب الأقارب الأحياء للإنسان بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use180-14-gorilla-biggest` - أكبر الرئيسيات الحية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88%D8%B1%D9%8A%D9%84%D8%A7
+- `use180-15-hippo-name` - اسم فرس النهر اللاتيني مشتق من كلمة يونانية معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3_%D8%A7%D9%84%D9%86%D9%87%D8%B1
+- `use180-16-camel-hump` - سنام الجمل كتلة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use180-18-camel-three` - كام نوع باقي من الإبل؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use180-19-cat-7500` - استئناس القطط بدأ في الشرق الأدنى من حوالي كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use180-20-cat-litter` - عدد القطط في البطن الواحد بيتراوح بين كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use180-21-wolf-biggest` - أكبر الأعضاء البرية من فصيلة الكلبيات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D8%A6%D8%A8_%D8%B1%D9%85%D8%A7%D8%AF%D9%8A
+- `use180-23-bat-fly` - الحيوان الثديي الوحيد اللي بيطير إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%A7%D8%B4%D9%8A%D8%A7%D8%AA
+- `use180-24-bat-1000` - أنواع الخفافيش حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%A7%D8%B4%D9%8A%D8%A7%D8%AA
+- `use180-25-squirrel-rodent` - السنجاب حيوان من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%AC%D8%A7%D8%A8%D9%8A%D8%A7%D8%AA
+- `use180-26-squirrel-food` - السنجاب بيتغذى على إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%AC%D8%A7%D8%A8%D9%8A%D8%A7%D8%AA
+
+## المدن والعواصم (29 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use181-1-cairo-biggest` - القاهرة أكبر مدينة عربية من حيث إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use181-2-cairo-21m` - عدد سكان القاهرة الكبرى حسب إحصائيات 2021 حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use181-3-cairo-africa` - القاهرة بتحتل المركز الكام أفريقياً من حيث التعداد السكاني؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use181-4-alex-sea` - الإسكندرية على ساحل بحر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use181-5-alex-55` - طول مدينة الإسكندرية حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use181-6-baghdad-mansur` - بغداد بناها الخليفة العباسي أبو جعفر المنصور في القرن الكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use181-7-baghdad-85` - عدد سكان بغداد سنة 2016 حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use181-8-damascus-11` - دمشق من أقدم مدن العالم بتاريخ غير منقطع من حوالي كام ألف سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use181-9-damascus-barada` - دمشق بيجري فيها نهر اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%B4%D9%82
+- `use181-10-jerusalem-qibla` - القدس معروفة في العربية باسم «أولى إيه»؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%AF%D8%B3
+- `use181-11-mecca-400` - مكة تبعد عن المدينة المنورة حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+- `use181-12-mecca-jeddah` - مكة على بعد حوالي كام كم من جدة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+- `use181-13-medina-capital` - أول عاصمة في تاريخ الإسلام إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use181-14-medina-400` - المدينة المنورة على بعد حوالي كام كم من مكة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use181-16-dubai-emirate` - دبي عاصمة إمارة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D9%8A
+- `use181-17-dubai-expo` - دبي شهدت افتتاح إكسبو 2020 في أول أكتوبر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A8%D9%8A
+- `use181-18-istanbul-bosphorus` - إسطنبول بتمتد على مضيق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use181-19-istanbul-byzantium` - إسطنبول كانت معروفة تاريخياً باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use181-20-athens-goddess` - اسم أثينا بيرجع لإلهة إيه عند الإغريق؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AB%D9%8A%D9%86%D8%A7
+- `use181-21-rome-italy` - روما عاصمة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7
+- `use181-22-rome-tiber` - روما على نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D9%85%D8%A7
+- `use181-23-paris-seine` - باريس على ضفاف نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use181-24-london-thames` - لندن على نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use181-25-london-1965` - التقسيم الإداري الحالي للندن اتشكل في 1 أبريل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%86%D8%AF%D9%86
+- `use181-26-madrid-berlin` - مدريد تاني أكبر مدن الاتحاد الأوروبي بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use181-27-moscow-river` - موسكو على نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use181-29-beijing-22` - عدد سكان بكين حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%83%D9%8A%D9%86
+- `use181-30-ny-1790` - نيويورك كانت عاصمة أمريكا من سنة 1785 لحد كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use181-31-berlin-biggest` - أكبر مدن الاتحاد الأوروبي حسب عدد السكان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
