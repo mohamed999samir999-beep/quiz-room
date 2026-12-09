@@ -7893,3 +7893,221 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
 - `use147-31-kim-word` - كلمة كيمياء بتشتق من المصدر كمي ومعناه إيه؟  
   https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
+
+## الأندلس وغرناطة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use148-1-fath-year` - الفتح الإسلامي للأندلس بدأ سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use148-2-fath-jabal` - طارق بن زياد نزل سنة 711 في المنطقة اللي معروفة دلوقتي باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use148-3-fath-end` - حملة الفتح الإسلامي للأندلس استمرت لحد سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use148-4-fath-yulyan` - مين اللي شجّع المسلمين على مهاجمة الأندلس بسبب خلافه مع لذريق؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A_%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use148-5-wadi-date` - معركة وادي لكة وقعت في 28 رمضان سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D9%84%D9%83%D8%A9
+- `use148-7-wadi-result` - نتيجة معركة وادي لكة كانت إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D9%84%D9%83%D8%A9
+- `use148-8-musa-cyprus` - موسى بن نصير شارك في فتح جزيرة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%89_%D8%A8%D9%86_%D9%86%D8%B5%D9%8A%D8%B1
+- `use148-10-rahman-establish` - عبد الرحمن الداخل أسس الدولة الأموية في الأندلس سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84
+- `use148-11-rahman-years` - حكم عبد الرحمن الداخل استمر كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84
+- `use148-12-rahman-cordoba` - عبد الرحمن الداخل دخل مدينة إيه واتخذها عاصمة لحكمه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84
+- `use148-13-nasir-eighth` - عبد الرحمن الناصر كان الحاكم الكام للدولة الأموية في الأندلس؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87
+- `use148-14-gharnata-last` - مملكة غرناطة كانت إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use148-15-gharnata-siege` - مين حاصر غرناطة سنة 1491؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use148-16-gharnata-ibnbatuta` - أنهي رحالة وصف مملكة غرناطة بالقوية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use148-17-hamra-builder` - قصر الحمراء اتبنى بين سنتي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use148-19-hamra-dist` - قصر الحمراء يقع على بعد كام كيلومتر جنوب مدريد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use148-20-hamra-treasure` - قصر الحمراء اتختار سنة 2007 ضمن قائمة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use148-21-granada-rivers` - غرناطة بتقع عند التقاء كام نهر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use148-22-granada-elev` - غرناطة بترتفع عن سطح البحر كام متر في المتوسط؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use148-23-granada-1492` - الملكان الكاثوليكيان غزوا غرناطة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use148-25-toledo-dist` - طليطلة بتبعد عن مدريد كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%84%D9%8A%D8%B7%D9%84%D8%A9
+- `use148-26-toledo-river` - طليطلة بتتدفق فيها مياه نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%84%D9%8A%D8%B7%D9%84%D8%A9
+- `use148-27-malaga-builder` - مدينة مالقة بناها مين؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%82%D8%A9
+- `use148-28-malaga-picasso` - أنهي رسام عالمي اتولد في مالقة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%82%D8%A9
+- `use148-29-malaga-name` - اسم مالقة مأخوذ من الاسم الفينيقي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%82%D8%A9
+
+## الأدب العباسي والمقامات (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use149-1-kal-translator` - مين اللي ترجم كليلة ودمنة للعربية؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D8%AF%D9%85%D9%86%D8%A9
+- `use149-2-kal-origin` - الباحثين أجمعوا إن كليلة ودمنة أصولها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D8%AF%D9%85%D9%86%D8%A9
+- `use149-3-kal-bab` - كليلة ودمنة بتتألف من كام باب رئيسي؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D8%AF%D9%85%D9%86%D8%A9
+- `use149-5-kal-baydaba` - الحكيم الهندي اللي ألف كليلة ودمنة اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D8%AF%D9%85%D9%86%D8%A9
+- `use149-6-kal-barzawayh` - مين الطبيب اللي بعته أنوشيروان لبلاد الهند يجيب الكتاب؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D8%AF%D9%85%D9%86%D8%A9
+- `use149-7-maq-def` - المقامات هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85%D8%A9
+- `use149-8-maq-isa` - مين الراوي الوهمي اللي بيروي مغامرات المقامات؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85%D8%A9
+- `use149-9-maq-founder` - مين اللي ليه الفضل في وضع أسس فن المقامات؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85%D8%A9
+- `use149-10-maq-two` - من أشهر المقامات المذكورة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85%D8%A9
+- `use149-11-bz-dates` - بديع الزمان الهمذاني عاش بين سنتي كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AF%D9%8A%D8%B9_%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D9%87%D9%85%D8%B0%D8%A7%D9%86%D9%8A
+- `use149-13-bz-nisabur` - بديع الزمان غادر جرجان لنيسابور سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AF%D9%8A%D8%B9_%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D9%87%D9%85%D8%B0%D8%A7%D9%86%D9%8A
+- `use149-15-mut-nick` - المتنبي اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
+- `use149-17-mut-poems` - تراث المتنبي من الشعر بلغ قرابة كام قصيدة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B7%D9%8A%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A8%D9%8A
+- `use149-19-ghuf-author` - رسالة الغفران عمل أدبي لمين؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%BA%D9%81%D8%B1%D8%A7%D9%86
+- `use149-20-ghuf-aisha` - النسخة المحققة المهمة من رسالة الغفران عملتها مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%BA%D9%81%D8%B1%D8%A7%D9%86
+- `use149-21-agh-author` - مين ألف كتاب الأغاني؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D8%BA%D8%A7%D9%86%D9%8A
+- `use149-22-agh-years` - تأليف كتاب الأغاني استغرق قد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D8%BA%D8%A7%D9%86%D9%8A
+- `use149-24-agh-wathiq` - مين المغني اللي اختار ثلاث أغاني للخليفة الواثق؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D8%BA%D8%A7%D9%86%D9%8A
+- `use149-25-miq-name` - اسم ابن المقفع قبل إسلامه كان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%A7%D9%84%D9%85%D9%82%D9%81%D8%B9
+- `use149-26-miq-books` - من كتب ابن المقفع المذكورة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%A7%D9%84%D9%85%D9%82%D9%81%D8%B9
+- `use149-27-miq-translate` - ابن المقفع كان بينقل من أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%A7%D9%84%D9%85%D9%82%D9%81%D8%B9
+- `use149-28-hayawan-first` - كتاب الحيوان للجاحظ بيعتبر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86_%28%D9%83%D8%AA%D8%A7%D8%A8%29
+- `use149-29-hayawan-author` - مين مؤلف كتاب الحيوان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86_%28%D9%83%D8%AA%D8%A7%D8%A8%29
+- `use149-30-hayawan-one` - اللي كتبوا قبل الجاحظ في الحيوان كانوا بيتناولوا كام حيوان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86_%28%D9%83%D8%AA%D8%A7%D8%A8%29
+
+## البريد وطرق الحج (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use150-1-zub-age` - عمر طرق الحج السبعة في الجزيرة العربية أكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9
+- `use150-4-zub-route` - درب زبيدة كان بيمتد من الكوفة لحد فين؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9
+- `use150-5-zub-width` - عرض طريق زبيدة سنة 1915 كان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9
+- `use150-6-hijaz-route` - سكة حديد الحجاز كانت بتوصل بين مدينتي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%AD%D8%AF%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2
+- `use150-8-hijaz-open` - سكة حديد الحجاز اتفتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%AD%D8%AF%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2
+- `use150-10-hijaz-cost` - تكلفة الخط الحجازي اتقدرت بنحو كام مليون ليرة عثمانية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%AD%D8%AF%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2
+- `use150-11-hijaz-days` - الحجاج كانوا بيقطعوا المسافة من دمشق للمدينة المنورة في كام يوم بالقطار؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%AD%D8%AF%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2
+- `use150-12-air-1929` - الاتحاد البريدي العالمي تبنى قواعد شاملة للبريد الجوي في مؤتمر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%8A%D8%AF_%D8%AC%D9%88%D9%8A
+- `use150-13-air-fr` - علامة البريد الجوي اللي بتتحمل على الطرود عالميًا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%8A%D8%AF_%D8%AC%D9%88%D9%8A
+- `use150-14-tel-morse` - مين اخترع التلغراف اللي بيعيد طباعة الأحرف سنة 1810؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%82
+- `use150-15-tel-hertz` - مين أنجز أول إبراق لاسلكي سنة 1888؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%82
+- `use150-16-tel-1845` - بفضل التلغراف في لندن سنة 1845 أمكن إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%82
+- `use150-17-barq-def` - البرقية هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82%D9%8A%D8%A9
+- `use150-18-barq-era` - البرقيات انتشر استخدامها في النصف التاني من القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%82%D9%8A%D8%A9
+- `use150-19-arafa-dist` - جبل عرفة بيبعد عن مكة حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D8%B1%D9%81%D8%A9
+- `use150-20-arafa-day` - وقفة عرفة بتبقى يوم كام من ذي الحجة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D8%B1%D9%81%D8%A9
+- `use150-21-arafa-length` - طول جبل عرفة بيوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D8%B1%D9%81%D8%A9
+- `use150-22-arafa-hadith` - الرسول قال عن الوقفة بعرفة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D8%B1%D9%81%D8%A9
+- `use150-23-kiswa-material` - كسوة الكعبة بتتعمل من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B3%D9%88%D8%A9_%D8%A7%D9%84%D9%83%D8%B9%D8%A8%D8%A9
+- `use150-25-tawaf-seven` - الطواف حوالين الكعبة كام شوط؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A7%D9%81
+- `use150-27-qafila-def` - القافلة هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%81%D9%84%D8%A9
+- `use150-28-barid-def` - البريد هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%8A%D8%AF
+- `use150-29-tabi-def` - طابع البريد بيبين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D8%B9_%D8%A8%D8%B1%D9%8A%D8%AF
+- `use150-30-khan-def` - الخان هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86
+- `use150-31-hamam-origin` - حمام الزاجل أصله من قارة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%B2%D8%A7%D8%AC%D9%84
+- `use150-32-hamam-use` - حمام الزاجل كان بيستخدم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%B2%D8%A7%D8%AC%D9%84
+
+## النحو العربي وأعلامه (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use151-1-nahw-first` - مين واضع علم النحو؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D9%88_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use151-2-nahw-book` - سيبويه ألف أول كتاب في قواعد النحو وسماه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D9%88_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use151-3-nahw-meaning` - النحو لغة معناه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D9%88_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use151-4-ilm-name` - علم النحو بيتسمى كمان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%86%D8%AD%D9%88
+- `use151-5-sibbook-first` - كتاب سيبويه بيعتبر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use151-6-sibbook-jahiz` - الجاحظ قال إيه عن كتاب سيبويه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%B3%D9%8A%D8%A8%D9%88%D9%8A%D9%87
+- `use151-7-malik-dates` - ابن مالك عاش بين سنتي كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-8-malik-andalus` - ابن مالك اتولد فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-9-malik-damascus` - ابن مالك اتوفى في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-11-alf-name` - ألفية ابن مالك بتتسمى كمان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-12-alf-bahr` - ألفية ابن مالك من بحر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-13-alf-ibnmuati` - ألفية ابن مالك تفوقت على ألفية مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-14-hisham-dates` - ابن هشام الأنصاري عاش بين سنتي كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D9%87%D8%B4%D8%A7%D9%85_%D8%A7%D9%84%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%8A
+- `use151-15-mughni-author` - مين صاحب كتاب مغني اللبيب؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%BA%D9%86%D9%8A_%D8%A7%D9%84%D9%84%D8%A8%D9%8A%D8%A8_%D8%B9%D9%86_%D9%83%D8%AA%D8%A8_%D8%A7%D9%84%D8%A3%D8%B9%D8%A7%D8%B1%D9%8A%D8%A8
+- `use151-16-mughni-level` - مغني اللبيب يناسب أنهي مستوى؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%BA%D9%86%D9%8A_%D8%A7%D9%84%D9%84%D8%A8%D9%8A%D8%A8_%D8%B9%D9%86_%D9%83%D8%AA%D8%A8_%D8%A7%D9%84%D8%A3%D8%B9%D8%A7%D8%B1%D9%8A%D8%A8
+- `use151-17-aqil-author` - مين اللي كتب شرح ابن عقيل؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D8%A8%D9%86_%D8%B9%D9%82%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A3%D9%84%D9%81%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-18-aqil-subject` - شرح ابن عقيل هو شرح لكتاب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D8%A8%D9%86_%D8%B9%D9%82%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A3%D9%84%D9%81%D9%8A%D8%A9_%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83
+- `use151-19-kisa-i-imam` - الكسائي كان إمام مدرسة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B3%D8%A7%D8%A6%D9%8A
+- `use151-20-kisa-i-founder` - مين المؤسس الحقيقي لمدرسة الكوفة في النحو؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B3%D8%A7%D8%A6%D9%8A
+- `use151-21-farra-kufa` - الفراء اتولد في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B2%D9%83%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A1
+- `use151-22-farra-nick` - الفراء اتلقب كده لأنه كان بيعمل إيه في الكلام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%B2%D9%83%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%A1
+- `use151-23-akhfash-teacher` - الأخفش الأوسط أخد النحو عن مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%AE%D9%81%D8%B4_%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7
+- `use151-25-zam-dates` - الزمخشري عاش بين سنتي كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%85%D8%AE%D8%B4%D8%B1%D9%8A
+- `use151-26-balagha-def` - البلاغة هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A7%D8%BA%D8%A9
