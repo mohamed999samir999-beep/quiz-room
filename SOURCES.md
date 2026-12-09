@@ -9013,3 +9013,421 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D9%86
 - `use163-23-wood-bench-shape` - معظم طاولات العمل شكلها إيه؟  
   https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%88%D9%84%D8%A9_%D8%B9%D9%85%D9%84
+
+## الشطرنج (41 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use164-2-chess-players` - عدد البالغين اللي بيلعبوا شطرنج بانتظام حوالي كام مليون؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-3-chess-pieces-16` - كل لاعب بيبدأ المباراة بكام قطعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-4-chess-strongest` - أقوى قطعة في الشطرنج إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-5-chess-to-persia` - الشاطورانجا انتقلت من الهند لفين؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-6-chess-origin` - معظم المؤرخين بيقولوا إن أصل الشطرنج من فين؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-7-chess-india-name` - الشطرنج كان معروفاً في الهند باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-8-chess-persia-name` - في بلاد فارس الشطورانجا عرف باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-9-chess-caliphs` - من الخلفاء اللي لعبوا الشطرنج حسب المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-10-chess-turk` - آلة ذي تورك اخترعها مين سنة 1770؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-11-chess-fide` - الاتحاد الدولي للشطرنج اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-12-chess-kaissa` - أول برنامج شطرنج بطل للعالم كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-13-chess-rows` - الأجزاء الأفقية في رقعة الشطرنج اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82%D8%B9%D8%A9_%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-14-chess-diagonals` - عدد الأقطار في رقعة الشطرنج كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82%D8%B9%D8%A9_%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-15-chess-912` - بعض رقع الشطرنج ممكن توصل لكام مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82%D8%B9%D8%A9_%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-16-chess-board-material` - رقعة الشطرنج بتتصنع عادة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%82%D8%B9%D8%A9_%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-17-chess-queen-value` - القيمة النظرية للوزير كام بيدق؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%B2%D9%8A%D8%B1_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-18-chess-queen-move` - الوزير بيتحرك إزاي؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%B2%D9%8A%D8%B1_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-19-chess-queen-place` - الوزير بيوضع في مربع من نفس لونه على ناحية إيه من الملك؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%B2%D9%8A%D8%B1_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-20-chess-queen-15c` - حركة الوزير وصلت لشكلها الحالي في القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%B2%D9%8A%D8%B1_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-21-chess-rook-value` - القيمة النظرية للرخ كام بيدق؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%AE_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-22-chess-rook-symbol` - الرخ كان بيرمز قديماً لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%AE_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-23-chess-rook-farsi` - اسم الرخ بالفارسية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%AE_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-24-chess-bishop-move` - الفيل بيتحرك إزاي؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-25-chess-bishop-value` - القيمة النظرية للفيل كام بيدق؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-26-chess-bishop-files` - الفيلان بيوضعوا في أنهي عمودين؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-27-chess-knight-move` - حركة الحصان شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D9%86_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-28-chess-knight-jump` - أنهي قطعة في الشطرنج بتقدر تقفز فوق القطع التانية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D9%86_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-29-chess-knight-smother` - الحصان هو القطعة الوحيدة القادرة على تنفيذ إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D9%86_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-30-chess-knight-files` - الحصانان بيوضعوا في أنهي عمودين؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D9%86_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-31-chess-check-def` - كش ملك وضعية بيهدد فيها لاعب إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B4_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-32-chess-mate` - لو الملك مهدد ومفيش نقلة قانونية تدافع عنه تبقى الوضعية إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B4_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-33-chess-draw-points` - التعادل في البطولات بيساوي كام نقطة؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-34-chess-draw-rules` - من قوانين التعادل اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-35-chess-draw-36` - حوالي كام في المية من مباريات برامج الشطرنج انتهت بالتعادل؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-36-chess-draw-1868` - في 1868 الجمعية البريطانية قررت تمنح كل لاعب إيه بدل إعادة المباراة؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-37-chess-clock-types` - ساعات الشطرنج نوعين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+- `use164-38-chess-engines` - من تطبيقات الشطرنج اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%88%D8%A8
+- `use164-39-chess-1997` - تطور محركات الشطرنج وصل أقصاه في سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%88%D8%A8
+- `use164-40-chess-spanish` - الافتتاح الإسباني اسمه كده بسبب نقل الفيل للمربع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%D9%8A%D8%A9_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-41-chess-italian` - لو الفيل اتنقل للمربع c4 بدل b5 الافتتاحية تبقى اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%D9%8A%D8%A9_%28%D8%B4%D8%B7%D8%B1%D9%86%D8%AC%29
+- `use164-42-chess-world-annual` - بطولة العالم للشطرنج بتتقام كل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_%D9%84%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC
+
+## الألعاب اللوحية والتقليدية (31 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use165-1-game-tavla-board` - لعبة الطاولة بتتكون من رقعة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use165-2-game-tavla-discs` - عدد أقراص لعبة الطاولة كام من كل لون؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use165-3-game-tavla-3000` - لعبة الطاولة بترجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use165-4-game-tavla-ur` - لعبة الطاولة ظهرت في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9
+- `use165-5-game-die-faces` - النرد المكعب وجوهه مرقمة من كام لكام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B1%D8%AF
+- `use165-6-game-die-material` - النرد بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B1%D8%AF
+- `use165-7-game-dama-andalus` - الضامة دخلت أوروبا عن طريق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%A7%D9%85%D8%A9
+- `use165-8-game-dama-64` - الضامة بتتلعب على لوحة فيها كام مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%A7%D9%85%D8%A9
+- `use165-9-game-dama-12` - في الضامة كل جانب عنده كام قطعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%A7%D9%85%D8%A9
+- `use165-10-game-dama-two` - الضامة بتتلعب بين كام لاعب؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D8%A7%D9%85%D8%A9
+- `use165-11-game-domino-28` - الدومينو عدد قطعه كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D9%85%D9%86%D8%A9
+- `use165-12-game-domino-seven` - الدومينو زي النرد بس ليه كام وجه؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D9%85%D9%86%D8%A9
+- `use165-13-game-domino-double` - القطع اللي فيها نفس الرقم في الجزئين عددها كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B6%D9%88%D9%85%D9%86%D8%A9
+- `use165-14-game-sija-def` - السيجة لعبة شعبية من ألعاب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%AC%D8%A9_%28%D9%84%D8%B9%D8%A8%D8%A9%29
+- `use165-15-game-sija-places` - السيجة بتتمارس في مصر والسودان و إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%AC%D8%A9_%28%D9%84%D8%B9%D8%A8%D8%A9%29
+- `use165-16-game-go-lines` - لوحة الغو فيها كام سطر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88
+- `use165-17-game-go-361` - لوحة الغو العادية فيها كام نقطة تقاطع؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88
+- `use165-18-game-go-china` - الغو ظهرت في الصين بين سنتي إيه قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88
+- `use165-19-game-go-arts` - الغو كانت من فنون مين الأربعة؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88
+- `use165-20-game-go-japan` - الغو دخلت اليابان في القرن الكام الميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%88
+- `use165-21-game-xiangqi-name` - كلمة شيانغ تشي الصينية معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%B5%D9%8A%D9%86%D9%8A
+- `use165-22-game-xiangqi-cannon` - من القطع اللي بتتميز بيها الشطرنج الصيني؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%B5%D9%8A%D9%86%D9%8A
+- `use165-23-game-xiangqi-points` - في الشطرنج الصيني القطع بتتحط فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC_%D8%B5%D9%8A%D9%86%D9%8A
+- `use165-24-game-shogi-name` - كلمة شوغي معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%88%D8%BA%D9%8A
+- `use165-25-game-shogi-india` - الشوغي بدأت في الهند بين القرن السادس والقرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%88%D8%BA%D9%8A
+- `use165-26-game-shogi-reuse` - أهم ميزة في الشوغي إعادة استخدام إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%88%D8%BA%D9%8A
+- `use165-27-game-billiard-balls` - البلياردو بتتلعب بعصا لضرب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%8A%D8%A7%D8%B1%D8%AF%D9%88
+- `use165-28-game-billiard-cushions` - طاولة البلياردو محدودة بمصدات مرنة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%8A%D8%A7%D8%B1%D8%AF%D9%88
+- `use165-29-game-board-def` - اللعبة اللوحية بتتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D9%84%D9%88%D8%AD%D9%8A%D8%A9
+- `use165-30-game-cards-def` - لعبة الورق بتعتمد أساساً على إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D9%88%D8%B1%D9%82
+- `use165-31-game-video-def` - ألعاب الفيديو مبرمجة بواسطة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%B9%D8%A8%D8%A9_%D9%81%D9%8A%D8%AF%D9%8A%D9%88
+
+## أسلحة بيضاء ومدفعية (28 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use166-1-wpn-gunpowder-mix` - البارود بيتكون من خليط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%88%D8%AF
+- `use166-2-wpn-gunpowder-ratio` - نسبة ملح البارود في الخليط كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%88%D8%AF
+- `use166-3-wpn-saltpeter` - الاسم العلمي لملح البارود إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%88%D8%AF
+- `use166-4-wpn-gunpowder-first` - البارود أول إيه معروف؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B1%D9%88%D8%AF
+- `use166-5-wpn-rifle-china` - أولى الأجهزة اللي عرفت كبنادق ظهرت في الصين حوالي سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%AF%D9%82%D9%8A%D8%A9
+- `use166-6-wpn-rifle-venice` - كلمة بندقية ليها جذور مرتبطة بمدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%AF%D9%82%D9%8A%D8%A9
+- `use166-7-wpn-dagger` - الخنجر سلاح أبيض قصير بيستخدم لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%86%D8%AC%D8%B1
+- `use166-8-wpn-helmet` - الخوذة بتتحط لحماية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B0%D8%A9
+- `use166-9-wpn-helmet-strap` - الرباط اللي بيشد تحت الحنك لتثبيت الخوذة اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D8%B0%D8%A9
+- `use166-10-wpn-spear-tip` - الرمح عصا في نهايتها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%AD
+- `use166-11-wpn-spear-types` - الرماح بتتقسم لنوعين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%AD
+- `use166-12-wpn-sword-tip` - السيف سلاح أبيض رأسه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%81
+- `use166-13-wpn-sword-iron` - السيف استخدم خصوصاً في العصر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%81
+- `use166-14-wpn-damascus-steel` - السيوف الدمشقية كانت بتتصنع من فولاذ إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0_%D8%AF%D9%85%D8%B4%D9%82%D9%8A
+- `use166-15-wpn-damascus-city` - الفولاذ الدمشقي بينسب لمدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0_%D8%AF%D9%85%D8%B4%D9%82%D9%8A
+- `use166-16-wpn-damascus-pattern` - السيوف الدمشقية كانت بتتميز بنقوشها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0_%D8%AF%D9%85%D8%B4%D9%82%D9%8A
+- `use166-17-wpn-bow-arrows` - القوس سلاح مصمم لإطلاق إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%28%D8%B3%D9%84%D8%A7%D8%AD%29
+- `use166-18-wpn-bow-archer` - اللي بيستعمل القوس اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%28%D8%B3%D9%84%D8%A7%D8%AD%29
+- `use166-19-wpn-bow-battles` - رماة السهام كان ليهم دور حاسم في حروب زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B3_%28%D8%B3%D9%84%D8%A7%D8%AD%29
+- `use166-20-wpn-cannon-powder` - المدفع بيستخدم إيه لدفع القذائف؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%81%D8%B9
+- `use166-21-wpn-cannon-tube` - المدفع أنبوب معدني بيقذف كتلة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%81%D8%B9
+- `use166-22-wpn-sling-pouch` - المقلاع فيه جراب بيتحط فيه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%84%D8%A7%D8%B9
+- `use166-23-wpn-sling-david` - مين اللي استخدم المقلاع وقتل جالوت حسب المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%84%D8%A7%D8%B9
+- `use166-24-wpn-catapult-def` - المنجنيق آلة حصار بتطلق القذائف من غير إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AC%D9%86%D9%8A%D9%82
+- `use166-25-wpn-catapult-399` - أول ذكر لاختراع المنجنيق كان في اليونان سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AC%D9%86%D9%8A%D9%82
+- `use166-26-wpn-catapult-motya` - المنجنيق استخدم أول مرة في حصار مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AC%D9%86%D9%8A%D9%82
+- `use166-27-wpn-catapult-jerusalem` - المجانيق استخدمت في الدفاع عن أسوار إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AC%D9%86%D9%8A%D9%82
+- `use166-28-wpn-catapult-cart` - الإغريق طوروا المنجنيق بوضعه فوق إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AC%D9%86%D9%8A%D9%82
+
+## الخزف والفخار والزجاج وأحجار البناء (32 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use167-1-pot-clay` - الفخار بيتشكل من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-2-pot-oldest-jars` - أقدم الأواني الفخارية المعروفة اكتشفت في مقاطعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-3-pot-18000` - الأواني الفخارية المكتشفة في جيانغشي بترجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-4-pot-venus` - من أقدم القطع الخزفية المعروفة تمثال اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-5-pot-three-types` - الفخار بيتقسم تقليدياً لكم نوع رئيسي؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-6-pot-stoneware` - من الأنواع الرئيسية للفخار غير الفخار العادي؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-7-pot-600-1600` - الفخار بيتحرق عند درجات حرارة بين كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-8-pot-terracotta` - التماثيل المصنوعة من نفس مادة الفخار بتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AE%D8%A7%D8%B1
+- `use167-9-cer-keramos` - كلمة خزف اسم إغريقي مأخوذ من كلمة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81
+- `use167-10-cer-islamic` - أعظم إنتاج في فنون الفخار والخزف كان لحضارة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81
+- `use167-11-cer-materials` - من مكونات الفخاريات اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81
+- `use167-12-cer-white` - لون الخزف عادة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81
+- `use167-13-por-temp` - البورسلين بيتصنع في فرن بدرجة حرارة بين كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use167-14-por-three` - البورسلين بيتقسم لكم فئة رئيسية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use167-15-por-porcella` - الاسم الأوروبي بورسلين مشتق من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use167-16-por-demanding` - عملية تصنيع البورسلين مقارنة بالأواني الفخارية والحجرية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use167-17-gla-inorganic` - الزجاج مادة صلبة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use167-18-gla-soda` - أكتر أنواع الزجاج شيوعاً في النوافذ وأواني الشرب اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use167-20-gla-refract` - الزجاج عادة شفاف أو نصف شفاف وصلب وسهل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use167-21-glz-amorphous` - التزجيج بيحول المادة لمادة صلبة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B2%D8%AC%D9%8A%D8%AC
+- `use167-22-glz-heat` - التزجيج بيحصل عن طريق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B2%D8%AC%D9%8A%D8%AC
+- `use167-24-brk-doub` - كلمة طوب بترجع للغة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A8
+- `use167-26-brk-tibn` - بيضاف للطين نسبة قليلة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A8
+- `use167-27-grn-25-40` - صهارة الجرانيت نتجت من انصهار الصخور على مسافة بين كام كم تحت اليابسة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D8%A7%D9%86%D9%8A%D8%AA
+- `use167-28-mar-calcite` - الرخام صخر كلسي متحول بيتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%AE%D8%A7%D9%85
+- `use167-29-mar-5000` - الفراعنة عرفوا الرخام في مصر من أكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%AE%D8%A7%D9%85
+- `use167-30-lst-10` - نسبة الأحجار الجيرية من الصخور الرسوبية حوالي كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%AC%D9%8A%D8%B1%D9%8A
+- `use167-31-lst-sedimentary` - الحجر الجيري حجر رسوبي ناشئ من رواسب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%AC%D9%8A%D8%B1%D9%8A
+- `use167-33-qtz-573` - التحول من كوارتز ألفا لبيتا بيحصل عند كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%88_%28%D9%85%D8%B9%D8%AF%D9%86%29
+- `use167-34-bas-53` - البازلت بيحتوي على نسبة أقل من كام في المية من السيليكا؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D9%84%D8%AA
+- `use167-35-fsp-60` - الفلسبار بيشكل كام في المية من تكوين القشرة الأرضية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B3%D8%A8%D8%A7%D8%B1
+- `use167-36-alm-gypsum` - تركيب المرمر الكيميائي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%85%D8%B1
+
+## الخط العربي وأدوات الكتابة (42 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use168-1-arscript-art` - الخط العربي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use168-2-arscript-ornament` - فن الخط العربي بيقترن بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use168-3-arscript-mosques` - الخط العربي بيستخدم في تزيين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use168-4-arscript-images` - إقبال الخطاطين المسلمين على الخط كان بسبب نهي الإسلام عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%B9%D8%B1%D8%A8%D9%8A
+- `use168-5-kufi-name` - الخط الكوفي ارتبط اسمه بمدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use168-6-kufi-shape` - نماذج الخط الكوفي بتتميز بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use168-7-kufi-mashq` - الإطالة الأفقية للحروف في بعض نسخ الكوفي اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use168-8-kufi-muwaraq` - في الكوفي المورق أطراف الحروف بتاخد شكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use168-9-kufi-muzhar` - الكوفي المزهر بيصاحب الحروف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%83%D9%88%D9%81%D9%8A
+- `use168-10-naskh-six` - خط النسخ واحد من الأقلام الستة في الخط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D9%86%D8%B3%D8%AE
+- `use168-11-naskh-quran` - خط النسخ استخدم في نسخ المصاحف بسبب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D9%86%D8%B3%D8%AE
+- `use168-12-thuluth-origin` - خط الثلث اتطور من الخط الجليل المشتق من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%AB%D9%84%D8%AB
+- `use168-13-thuluth-use` - خط الثلث استخدم في عناوين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%AB%D9%84%D8%AB
+- `use168-14-ruqaa-origin` - خط الرقعة نشأ في الدولة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%B1%D9%82%D8%B9%D8%A9
+- `use168-16-ruqaa-1280` - قواعد خط الرقعة اتحطت سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%B1%D9%82%D8%B9%D8%A9
+- `use168-17-ruqaa-naskh` - خط الرقعة صورة مبسطة من خط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D8%A7%D9%84%D8%B1%D9%82%D8%B9%D8%A9
+- `use168-18-maghribi-kufi` - الخط المغربي بينحدر من الخط إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A
+- `use168-19-maghribi-thick` - الخط المغربي بيتكتب بقلم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A
+- `use168-20-maghribi-fa` - الخط المغربي بيختلف عن الخطوط المشرقية في تدوين حرف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B7_%D9%85%D8%BA%D8%B1%D8%A8%D9%8A
+- `use168-21-nastaliq-use` - النستعليق من الخطوط الإسلامية الرئيسية المستخدمة في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use168-22-nastaliq-name` - اسم النستعليق مستمد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use168-23-nastaliq-mir` - مين اللي جوّد خط النستعليق في العصر التيموري؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use168-24-nastaliq-farsi` - النستعليق معروف كمان بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82
+- `use168-25-ink-liquid` - الحبر أو المداد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B1
+- `use168-26-ink-soot` - الخضاب الأسود المستخدم في صناعة الحبر اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B1
+- `use168-27-ink-soot-source` - السناج بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B1
+- `use168-28-pen-ink` - القلم أداة كتابة بتستخدم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D9%85
+- `use168-29-pen-dip` - الأقلام القديمة كانت بتتعاد شحنها بغمس طرفها في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D9%85
+- `use168-30-inkwell-def` - الدواة أو المحبرة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A7%D8%A9
+- `use168-31-inkwell-make` - الدواة زمان كانت بتتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A7%D8%A9
+- `use168-33-paper-cellulose` - الورق بيتنتج من ضغط ألياف إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D9%82
+- `use168-34-papyrus-3000` - ورق البردي اتعمل في مصر القديمة من كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use168-35-papyrus-plant` - ورق البردي كان مصنوع من لب نبات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use168-36-papyrus-name` - كلمة paper الإنجليزية مشتقة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use168-37-papyrus-qaramous` - قرية القراموص في محافظة الشرقية لسه بتنتج إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use168-38-abjad-direction` - الحروف العربية بتتكتب من فين لفين؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use168-40-arabic-speakers` - اللغة العربية بيتكلمها أكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use168-41-arabic-day` - اليوم العالمي للغة العربية في كام ديسمبر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use168-42-arabic-27` - كام دولة بتعترف بالعربية لغة رسمية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use168-43-typewriter-sholes` - مين اللي طور أول آلة كاتبة عملية سنة 1868؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D9%83%D8%A7%D8%AA%D8%A8%D8%A9
+- `use168-44-typewriter-mill` - مين اللي اخترع الآلة الكاتبة سنة 1714؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D9%83%D8%A7%D8%AA%D8%A8%D8%A9
+- `use168-45-press-1500` - المطابع في أوروبا الغربية أنتجت بحلول سنة 1500 أكتر من كام مجلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+
+## الآلات الموسيقية الشرقية (20 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use169-1-oud-strings` - عدد أوتار العود بيتراوح بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use169-2-oud-oldest` - أقدم عود سليم لحد الآن موجود في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use169-3-oud-takht` - العود آلة رئيسية في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%88%D8%AF_%28%D8%A2%D9%84%D8%A9_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%29
+- `use169-8-nay-reed` - الناي بيتصنع من نبات إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use169-10-nay-thumb` - الثقب اللي في ضهر الناي بيتحكم فيه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use169-11-nay-ancient` - مين من القدماء استخدم الناي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use169-12-daf-def` - الدف آلة موسيقية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%81
+- `use169-14-tabla-sounds` - الطبلين في الطبلة بيصدروا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D9%84%D8%A9
+- `use169-15-mizmar-reed` - المزمار زمان كان بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%85%D8%A7%D8%B1
+- `use169-16-mizmar-father` - المزمار بيتعتبر الأب الأكبر لآلات إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%85%D8%A7%D8%B1
+- `use169-17-rabab-one` - الربابة عندها كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use169-18-rabab-jahiz` - الربابة اتذكرت في كتب عالم اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use169-20-rabab-france` - الربابة في فرنسا بتتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use169-21-santur-76` - السنطور فيه كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use169-22-santur-iron` - من أوتار السنطور فيه وتر مصنوع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use169-23-santur-2500` - تاريخ السنطور بيرجع لكام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use169-24-santur-babylon` - السنطور اكتشف أول مرة في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use169-25-santur-sticks` - السنطور بيتعزف عليه بمضربين من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use169-26-qanun-plectra` - القانون بيتعزف عليه بريشتين مصنوعتين من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%B7%D9%88%D8%B1
+- `use169-27-maqam-360` - الموسيقى الشرقية فيها حوالي كام مقام موسيقي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
