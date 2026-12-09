@@ -10115,3 +10115,190 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
 - `use181-31-berlin-biggest` - أكبر مدن الاتحاد الأوروبي حسب عدد السكان إيه؟  
   https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%84%D9%8A%D9%86
+
+## الطيور (28 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use182-1-vulture-carrion` - النسور طيور قمامة بتأكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%B1
+- `use182-2-vulture-heads` - أغلب النسور رؤسها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%B1
+- `use182-3-vulture-eggs` - بيض النسور اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%B1
+- `use182-5-falcon-antarctica` - الصقور موجودة في كل بقاع العالم ما عدا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use182-7-owl-silent` - ريش البوم مهيأ للطيران إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%85%D9%8A%D8%A7%D8%AA
+- `use182-8-owl-two` - البوم بينقسم لكام فصيلة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%85%D9%8A%D8%A7%D8%AA
+- `use182-9-parrot-398` - رتبة الببغاوات بتضم كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A8%D8%BA%D8%A7%D8%A1
+- `use182-10-parrot-third` - كام نسبة من أنواع الببغاوات مهددة بالانقراض؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A8%D8%BA%D8%A7%D8%A1
+- `use182-11-peacock-five` - ريش ذكر الطاووس بينتشر في شكل مروحة طولها حوالي كام مرة طول جسمه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%88%D9%88%D8%B3
+- `use182-12-peacock-back` - ريش الطاووس الطويل بينمو من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%88%D9%88%D8%B3
+- `use182-13-ostrich-heaviest` - أثقل الطيور الحية إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%A7%D9%85%D8%A9
+- `use182-15-penguin-flightless` - البطريق قادر على الطيران؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%B1%D9%8A%D9%82
+- `use182-16-penguin-color` - لون ريش البطريق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%B1%D9%8A%D9%82
+- `use182-17-penguin-half` - البطاريق بتقضي حوالي نص حياتها فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%B1%D9%8A%D9%82
+- `use182-18-raven-vikings` - الفايكنج استخدموا الغربان في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D8%A7%D8%A8
+- `use182-19-bulbul-order` - البلابل بتتبع رتبة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%84
+- `use182-20-bulbul-130` - أنواع البلابل حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A8%D9%84
+- `use182-21-canary-home` - الموطن الأصلي للكناري جزر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%A7%D8%B1%D9%8A_%D8%A3%D8%B7%D9%84%D9%86%D8%B7%D9%8A
+- `use182-22-stork-migrant` - اللقلق من الطيور إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%82%D9%84%D9%82
+- `use182-23-stork-food` - اللقالق بتتغذى على إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%82%D9%84%D9%82
+- `use182-24-flamingo-red` - لون طائر النحام إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D9%85
+- `use182-25-flamingo-four` - في أمريكا كام نوع من النحام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D9%85
+- `use182-26-pelican-pouch` - البجع بيصطاد فريسته بكيس اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AC%D8%B9
+- `use182-27-pelican-eight` - أنواع البجع الحية كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AC%D8%B9
+- `use182-29-chicken-265` - عدد الدجاج في العالم بيتجاوز كام مليار طائر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D8%A7%D8%AC
+- `use182-30-rooster-male` - الديك هو ذكر إيه البالغ؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%83
+- `use182-31-peregrine-female` - في الصقور الأنثى بتكون إيه مقارنة بالذكر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%8A%D9%86
+- `use182-32-heron-habitat` - مالك الحزين طويل العنق بيعيش فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%B4%D9%88%D9%86%D9%8A%D8%A7%D8%AA
+
+## الأندلس (41 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use183-1-cordoba-river` - مدينة قرطبة مبنية على ضفة أنهي نهر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use183-2-cordoba-pop` - عدد سكان قرطبة كان حوالي كام نسمة في تعداد 2011؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use183-3-cordoba-copyists` - كام امرأة في قرطبة كانت بتكتب المصاحف بالخط الكوفي؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use183-4-granada-elevation` - مدينة غرناطة على ارتفاع كام متر فوق سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use183-5-granada-rivers` - غرناطة واقعة عند التقاء كام نهر؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use183-6-granada-university` - جامعة غرناطة فيها حوالي كام طالب؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use183-7-granada-pomegranate` - إيه اللي بيعتبر شعار مدينة غرناطة؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D8%A9
+- `use183-8-sevilla-rank` - إشبيلية رقم كام في عدد السكان في إسبانيا؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9
+- `use183-9-sevilla-giralda` - منارة الخيرالدة في إشبيلية اتبنت بأمر مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9
+- `use183-10-sevilla-nickname` - إشبيلية كان ليها اسم تاني إيه أيام المسلمين؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9
+- `use183-11-sevilla-poet` - مين الشاعر المشهور بديوانه من سكان إشبيلية وقتها؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A9
+- `use183-12-valencia-pop` - عدد سكان بلنسية سنة 2023 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%86%D8%B3%D9%8A%D8%A9
+- `use183-13-valencia-founded` - بلنسية اتأسست كمستعمرة رومانية سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%86%D8%B3%D9%8A%D8%A9
+- `use183-14-valencia-port` - ميناء بلنسية رقم كام كأكتر موانئ الحاويات ازدحامًا في أوروبا؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%86%D8%B3%D9%8A%D8%A9
+- `use183-15-valencia-silk` - بلنسية بقت مركز رئيسي لتصنيع إيه في القرن التامن عشر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%86%D8%B3%D9%8A%D8%A9
+- `use183-16-zaragoza-expo` - سرقسطة استضافت معرض إكسبو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%82%D8%B3%D8%B7%D8%A9
+- `use183-17-zaragoza-river` - مدينة سرقسطة على ضفاف أنهي نهر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%82%D8%B3%D8%B7%D8%A9
+- `use183-18-zaragoza-pilar` - من معالم سرقسطة كنيسة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D9%82%D8%B3%D8%B7%D8%A9
+- `use183-19-toledo-distance` - طليطلة على بعد كام كيلومتر جنوب مدريد؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%84%D9%8A%D8%B7%D9%84%D8%A9
+- `use183-20-toledo-river` - أنهي نهر بيمر في مدينة طليطلة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%84%D9%8A%D8%B7%D9%84%D8%A9
+- `use183-21-malaga-founders` - مين اللي بنى مدينة مالقة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%82%D8%A9
+- `use183-22-malaga-picasso` - أنهي رسام إسباني مشهور اتولد في مالقة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%82%D8%A9
+- `use183-23-malaga-name` - اسم مالقة مأخوذ من أنهي اسم فينيقي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%82%D8%A9
+- `use183-25-alhambra-distance` - قصر الحمراء على بعد كام كيلومتر جنوب مدريد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use183-26-zahra-builder` - مين الخليفة اللي بنى مدينة الزهراء؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29
+- `use183-27-zahra-towers` - كان في سور مدينة الزهراء كام برج؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D8%A1_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29
+- `use183-28-andalus-span` - الحكم الإسلامي للأندلس استمر من سنة 711 لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use183-29-andalus-emirate` - إمارة قرطبة اللي أسسها عبد الرحمن بن معاوية دامت كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use183-30-abdulrahman-reign` - عبد الرحمن الداخل حكم كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84
+- `use183-31-abdulrahman-title` - عبد الرحمن الداخل كان معروف بلقب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84
+- `use183-32-nasir-first` - عبد الرحمن الناصر كان إيه في قرطبة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87
+- `use183-33-mansur-hajib` - المنصور بن أبي عامر كان حاجب أنهي خليفة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B9%D8%A7%D9%85%D8%B1
+- `use183-34-mansur-mint` - المنصور بن أبي عامر شغل منصب مدير إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B9%D8%A7%D9%85%D8%B1
+- `use183-35-mansur-river` - المنصور بن أبي عامر دفع حدود الدولة لحد ما وراء نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B9%D8%A7%D9%85%D8%B1
+- `use183-36-zallaqa-date` - معركة الزلاقة كانت يوم كام من رجب سنة 479 هـ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%B2%D9%84%D8%A7%D9%82%D8%A9
+- `use183-37-zallaqa-toledo` - طليطلة سقطت في يد ألفونسو سنة كام هجريًا؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%B2%D9%84%D8%A7%D9%82%D8%A9
+- `use183-38-arak-year` - معركة الأرك وقعت في أنهي سنة ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%A3%D8%B1%D9%83
+- `use183-39-reconquista-span` - حروب الاسترداد امتدت حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D9%88%D8%B7_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use183-40-reconquista-start` - المؤرخون بيعتبروا بداية حروب الاسترداد معركة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D9%88%D8%B7_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3
+- `use183-42-ibnzahr-prison` - ابن زهر اتسجن حوالي كام سنة في مراكش؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B2%D9%87%D8%B1
+- `use183-43-ibntufayl-life` - ابن طفيل عاش بين سنتي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B7%D9%81%D9%8A%D9%84
+
+## أنهار وبحار (17 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use184-4-arabian-area` - مساحة بحر العرب كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8
+- `use184-5-northsea-length` - طول بحر الشمال حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84
+- `use184-6-northsea-depth` - أقصى عمق في بحر الشمال كام متر عند سواحل النرويج؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84
+- `use184-7-baltic-salt` - بحر البلطيق بيعتبر أكبر حوض مياه إيه في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A8%D9%84%D8%B7%D9%8A%D9%82
+- `use184-8-baltic-lat` - بحر البلطيق بيمتد بين دائرتي عرض 53 و66 درجة في أنهي اتجاه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A8%D9%84%D8%B7%D9%8A%D9%82
+- `use184-9-aegean-area` - مساحة بحر إيجة حوالي كام ألف كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A5%D9%8A%D8%AC%D8%A9
+- `use184-10-aegean-depth` - أقصى عمق في بحر إيجة كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A5%D9%8A%D8%AC%D8%A9
+- `use184-13-delta-branches` - النيل بيتفرع في الدلتا لفرعين، إيه هما؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use184-14-ural-length` - طول نهر الأورال كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%84
+- `use184-15-euphrates-length` - طول نهر الفرات من منبعه في تركيا لمصبه في شط العرب حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA
+- `use184-18-danube-length` - نهر الدانوب بينشأ في ألمانيا وبيتدفق مسافة كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D9%88%D8%A8
+- `use184-21-ganges-basin` - مساحة حوض نهر الكنك حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%83%D9%86%D9%83
+- `use184-23-yangtze-source` - نهر يانغتسي بينبع من جبال إيه في التبت؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D9%8A%D8%A7%D9%86%D8%BA%D8%AA%D8%B3%D9%8A
+- `use184-28-victoria-river` - أنهي نهر بينبع من بحيرة فكتوريا؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%81%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7
+- `use184-29-aral-location` - بحر آرال بيقع بين أنهي دولتين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%B1_%D8%A2%D8%B1%D8%A7%D9%84
+- `use184-30-blacksea-area` - مساحة البحر الأسود كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
+- `use184-31-blacksea-rivers` - أنهي نهر كبير بيصب في البحر الأسود بشكل رئيسي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
