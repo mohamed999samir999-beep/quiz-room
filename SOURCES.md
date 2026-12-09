@@ -8111,3 +8111,351 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%85%D8%AE%D8%B4%D8%B1%D9%8A
 - `use151-26-balagha-def` - البلاغة هي إيه؟  
   https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A7%D8%BA%D8%A9
+
+## الورق والكتابة والمخطوطات (35 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use152-1-wrt-papyrus-invent` - ورق البردي اتخترع في مصر القديمة من كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-2-wrt-papyrus-plant` - ورق البردي كان بيتصنع من لبّ أنهي نبات؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-3-wrt-papyrus-qaramous` - أنهي قرية مصرية لسه بتنتج ورق البردي لحد دلوقتي؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-4-wrt-papyrus-1087` - أحدث تاريخ محدد لاستخدام ورق البردي جه في وثيقة عربية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-5-wrt-papyrus-692` - آخر ظهور معروف للبردي في الديوان الميروفنجي كان مع وثيقة من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-6-wrt-papyrus-firstdyn` - استخدام ورق البردي في مصر معروف من عهد أنهي أسرة مصرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-7-wrt-papyrus-boats` - المصريين القدماء استخدموا أوراق البردي كمان في صناعة إيه غير الكتابة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9
+- `use152-8-wrt-ink-soot` - الخضاب الأسود اللي بيتستخدم في صناعة الحبر اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B1
+- `use152-9-wrt-ink-sootfrom` - السناج اللي بيدخل في صناعة الحبر بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B1
+- `use152-10-wrt-ink-pigment` - معظم الأحبار بتتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B1
+- `use152-11-wrt-dawa-def` - الدواة (المحبرة) هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A7%D8%A9
+- `use152-12-wrt-dawa-materials` - الدواة قديماً كانت بتتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A7%D8%A9
+- `use152-13-wrt-dawa-liqa` - الليقة اللي بتتحط جوه الدواة عبارة عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A7%D8%A9
+- `use152-14-wrt-dawa-faris` - الأبيات اللي ذكرها المقري كانت مكتوبة على دواة أنهي سلطان مريني؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A7%D8%A9
+- `use152-15-wrt-pen-reed` - من الأقلام القديمة اللي اتذكرت في المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D9%85
+- `use152-16-wrt-pen-rotring` - أقلام روترنغ الفنية حلت محل أقلام الحبر اللي كانت بتستخدم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%84%D9%85
+- `use152-17-wrt-writing-notlang` - الكتابة حسب المقال هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8%D8%A9
+- `use152-18-wrt-writing-wells` - مين الكاتب اللي أكد إن الكتابة ليها قدرة على صياغة الاتفاقيات والقوانين؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8%D8%A9
+- `use152-19-wrt-clay-region` - ألواح الطين الكتابية اتلقت بشكل رئيسي في منطقة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%AD_%D8%B7%D9%8A%D9%86%D9%8A
+- `use152-20-wrt-clay-date` - ألواح الطين الكتابية بترجع لمين إمتى؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%AD_%D8%B7%D9%8A%D9%86%D9%8A
+- `use152-21-wrt-ms-china` - الصين وبلاد شرق آسيا بدأوا يطبعوا الكتب بخشبة من حوالي القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%B7%D9%88%D8%B7
+- `use152-22-wrt-ms-1450` - في العالم الإسلامي والعربي الكتب فضلت مخطوطة لحد اختراع آلة الطباعة حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%B7%D9%88%D8%B7
+- `use152-23-wrt-ms-india` - الهند فيها حوالي كام مخطوطة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%B7%D9%88%D8%B7
+- `use152-24-wrt-ms-materials` - المخطوطات بتتكتب على مواد مختلفة زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%B7%D9%88%D8%B7
+- `use152-25-wrt-mushaf-name` - صاحب صبح الأعشى قال إن المصحف اتسمى كده ليه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81
+- `use152-26-wrt-othman-abubakr` - مين أمر بجمع القرآن في مصحف واحد أول مرة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81_%D8%B9%D8%AB%D9%85%D8%A7%D9%86
+- `use152-27-wrt-othman-hudhayfa` - أنهي صحابي لاحظ اختلاف المسلمين في القراءة وبلّغ الخليفة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81_%D8%B9%D8%AB%D9%85%D8%A7%D9%86
+- `use152-28-wrt-othman-committee` - مين كان من أعضاء لجنة كتابة المصحف اللي شكلها عثمان؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81_%D8%B9%D8%AB%D9%85%D8%A7%D9%86
+- `use152-29-wrt-othman-year` - جمع ونسخ المصاحف بدأ في آخر سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81_%D8%B9%D8%AB%D9%85%D8%A7%D9%86
+- `use152-30-wrt-othman-hafsa` - عثمان بن عفان طلب من مين المصحف اللي كان عندها علشان يجمع منه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81_%D8%B9%D8%AB%D9%85%D8%A7%D9%86
+- `use152-31-wrt-othman-quraysh` - عثمان قال للجنة لو اختلفوا في شيء من القرآن يكتبوه بلسان مين؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AD%D9%81_%D8%B9%D8%AB%D9%85%D8%A7%D9%86
+- `use152-32-wrt-naskh-translation` - الترجمة حسب المقال معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AE
+- `use152-33-wrt-waraq-kaghad` - الورق اسمه التاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D9%82
+- `use152-34-wrt-bont-def` - البنط في الطباعة معناه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D8%B7_%28%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9%29
+- `use152-35-wrt-binding-def` - التجليد هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%AC%D9%84%D9%8A%D8%AF
+
+## المنسوجات والملابس والأقمشة (49 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use153-1-txt-jallaba-country` - الجلابة هي اللباس الرسمي التقليدي في أنهي بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%A7%D8%A8%D8%A9
+- `use153-2-txt-jallaba-summer` - الرجال بيلبسوا الجلابة المغربية بألوان فاتحة في الصيف ليه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%A7%D8%A8%D8%A9
+- `use153-3-txt-jallaba-winter` - قماش الجلابة في الشتاء بيكون عادة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%A7%D8%A8%D8%A9
+- `use153-4-txt-jallaba-women` - جلابة النساء بتتعمل من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%84%D8%A7%D8%A8%D8%A9
+- `use153-5-txt-jukh` - الجوخ بيتصنع تاريخياً من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AE
+- `use153-6-txt-silk-cocoon` - الحرير بيتاخد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D8%B1
+- `use153-7-txt-silk-mulberry` - المرحلة الأولى في صناعة الحرير هي زراعة أشجار إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D8%B1
+- `use153-8-txt-silk-protein` - الحرير نوع من الألياف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D8%B1
+- `use153-9-txt-khaysh-use` - الخيش بيتستخدم عادة في صناعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%B4
+- `use153-10-txt-khaysh-hemp` - الخيش تاريخياً كان بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%B4
+- `use153-11-txt-khaysh-canvas` - كلمة canvas الإنجليزية مشتقة من اسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%B4
+- `use153-12-txt-dimqus-def` - الدمقس هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D9%82%D8%B3
+- `use153-13-txt-dimqus-pop` - عدد سكان قرية دمقس حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D9%82%D8%B3
+- `use153-14-txt-dimqus-mulberry` - قرية دمقس اشتهرت منذ القدم بزراعة أشجار إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D9%82%D8%B3
+- `use153-15-txt-dimqus-dam` - طول جسم سد الباسل اللي اتبنى قريب من دمقس كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D9%82%D8%B3
+- `use153-16-txt-chiffon-def` - الشيفون نوع من الأقمشة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D9%81%D9%88%D9%86
+- `use153-17-txt-chiffon-types` - أنواع الشيفون إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D9%81%D9%88%D9%86
+- `use153-18-txt-dye-source` - الأصبغة تاريخياً كانت بتتاخد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use153-19-txt-dye-19c` - إنتاج الأصبغة الاصطناعية بدأ من منتصف القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use153-20-txt-dye-acrylic` - ألياف الأكريليك بتتصبغ بأنهي أصباغ؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use153-21-txt-dye-wool` - الصوف والحرير بيتصبغوا بأنهي أصباغ؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use153-22-txt-dye-polyester` - خيوط البوليستر بتتصبغ بأنهي أصباغ؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use153-23-txt-dye-bath` - الحوض اللي بيتغمس فيه النسيج في الصباغة اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%A8%D8%A7%D8%BA%D8%A9
+- `use153-24-txt-wool-source` - ألياف الصوف بتتاخد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81
+- `use153-25-txt-wool-spindle` - الأداة الصغيرة اللي بيفتلوا بيها ألياف الصوف اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81
+- `use153-26-txt-wool-growth` - ليف الصوف بينمو في اليوم بمقدار كام ملمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81
+- `use153-27-txt-wool-merino` - خروف المارينو موجود غالباً في أنهي بلدين؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D9%81
+- `use153-28-txt-abaya-color` - لون العباءة التقليدي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%A1%D8%A9
+- `use153-29-txt-abaya-country` - العباءة بتعتبر الزي الرسمي في أنهي دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%A1%D8%A9
+- `use153-30-txt-abaya-kebaya` - اسم العباءة في إندونيسيا وماليزيا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%A1%D8%A9
+- `use153-31-txt-imama-proverb` - في القول المشهور عن العرب، العمائم كانت إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%A7%D9%85%D8%A9
+- `use153-32-txt-imama-sikh` - طول قماش عمامة السيخ بيتجاوز كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%A7%D9%85%D8%A9
+- `use153-33-txt-imama-tuareg` - أنهي شعب بيشتهر بلبس العمامة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%A7%D9%85%D8%A9
+- `use153-34-txt-imama-materials` - من خامات صناعة العمائم اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%A7%D9%85%D8%A9
+- `use153-35-txt-kaftan-length` - القفطان عادة بيوصل لحد فين؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%81%D8%B7%D8%A7%D9%86
+- `use153-36-txt-kaftan-material` - القفطان ممكن يتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%81%D8%B7%D8%A7%D9%86
+- `use153-37-txt-flax-height` - ارتفاع نبات الكتان بيوصل لحوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D9%86
+- `use153-38-txt-flax-home` - الموطن الأصلي للكتان بيمتد من فين لفين؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D9%86
+- `use153-39-txt-flax-flower` - لون زهور الكتان إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D9%86
+- `use153-40-txt-velvet-pile` - المخمل بيتميز بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D9%85%D9%84
+- `use153-41-txt-velvet-fiber` - المخمل بيتصنع من ألياف إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D9%85%D9%84
+- `use153-42-txt-weave-warp` - السدى في النسيج هي الخيوط اللي بتمتد إزاي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AC
+- `use153-43-txt-weave-weft` - اللحمة في النسيج بتمتد إزاي؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AC
+- `use153-44-txt-weave-loom` - النسيج بيتنسج على أنهي آلة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AC
+- `use153-45-txt-weave-comb` - خيوط اللحمة بتدق بواسطة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D8%AC
+- `use153-46-txt-satin-name` - الأطلس في النسيج اسمه التاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B7%D9%84%D8%B3_%28%D9%86%D8%B3%D9%8A%D8%AC%29
+- `use153-47-txt-satin-other` - مع الأطلس، إيه هما التركيبان النسجيان التانيين؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B7%D9%84%D8%B3_%28%D9%86%D8%B3%D9%8A%D8%AC%29
+- `use153-48-txt-muqassab` - المقصب بيتوشى بخيوط إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B5%D8%A8
+- `use153-49-txt-nila-family` - نبات النيلة بيتبع فصيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%84%D8%A9
+
+## الخزف والزجاج والزخرفة والبناء (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use154-1-cer-ibriq-origin` - كلمة إبريق من المعربات اللي أصلها أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D9%8A%D9%82
+- `use154-2-cer-ibriq-mouth` - فتحة الإبريق اللي بيتسكب منها الشراب شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D9%8A%D9%82
+- `use154-3-cer-ibriq-material` - معظم الأباريق تاريخياً كانت بتتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D9%8A%D9%82
+- `use154-4-cer-glazing-def` - التزجيج بيحول المادة لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B2%D8%AC%D9%8A%D8%AC
+- `use154-5-cer-gypsum-comp` - الجص بيتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B5
+- `use154-6-cer-gypsum-common` - الجص هو أكتر معدن إيه منتشر في الطبيعة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B5
+- `use154-7-cer-porcelain-temp` - الخزف الصيني بيتحرق في الفرن على حرارة بين كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use154-8-cer-porcelain-kaolin` - من المواد اللي بتدخل في صناعة الخزف الصيني؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use154-9-cer-porcelain-types` - فئات البورسلين التلاتة الرئيسية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D9%81_%D8%B5%D9%8A%D9%86%D9%8A
+- `use154-10-cer-stained-color` - الزجاج المعشق بيتلون بإضافة إيه أثناء صنعه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC_%D9%85%D8%B9%D8%B4%D9%82
+- `use154-11-cer-stained-age` - تاريخ الزجاج المعشق بيمتد لكم سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC_%D9%85%D8%B9%D8%B4%D9%82
+- `use154-12-cer-stained-lead` - قطع الزجاج المعشق بتتجمع تقليدياً بشرائط من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC_%D9%85%D8%B9%D8%B4%D9%82
+- `use154-13-cer-stained-tiffany` - مصابيح تيفاني الشهيرة بتتعمل من زجاجيات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC_%D9%85%D8%B9%D8%B4%D9%82
+- `use154-14-cer-clay-silica` - الصلصال طين فيه مادة لاحمة هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%B5%D8%A7%D9%84
+- `use154-15-cer-clay-size` - الجيولوجيين بيعرّفوا الطين بذرات قطرها ما يتجاوزش كام ميكرومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%B5%D8%A7%D9%84
+- `use154-16-cer-clay-uses` - الصلصال بيتستخدم في صناعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%B5%D8%A7%D9%84
+- `use154-17-cer-brick-mix` - الطوب بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A8
+- `use154-18-cer-brick-word` - كلمة طوب بترجع لأننهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A8
+- `use154-19-cer-brick-nile` - الطوب في مصر القديمة كان بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A8
+- `use154-20-cer-brick-5000` - بيوت المصريين فضلت تتبني بالطوب اللبن لمدة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D8%A8
+- `use154-21-cer-mosaic-def` - الفسيفساء فن وحرفة صناعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-22-cer-mosaic-andalus` - الفسيفساء في الأندلس اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-23-cer-mosaic-materials` - من المواد اللي بتستخدم في الفسيفساء؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-24-cer-mosaic-start` - استخدام الفسيفساء بيرجع لأيام مين؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-25-cer-mosaic-byz` - أنهي عصر شهد تطور كبير في صناعة الفسيفساء؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-26-cer-mosaic-bw` - في القرن التالت والرابع الميلادي كانت الفسيفساء بالألوان إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-27-cer-mosaic-umayyad` - الجامع الأموي بدمشق وقبة الصخرة في القدس فيهم فسيفساء إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1
+- `use154-28-cer-arabesque-def` - الزخرفة العربية (الأرابيسك) بتعتمد غالباً على إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AE%D8%B1%D9%81%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use154-29-cer-arabesque-use` - الأرابيسك استخدم في زخرفة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AE%D8%B1%D9%81%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use154-30-cer-lamp-qindil` - القنديل بيتحط فيه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%AF%D9%8A%D9%84_%28%D8%AA%D9%88%D8%B6%D9%8A%D8%AD%29
+- `use154-31-cer-quartz-comp` - المرو (الكوارتز) بيتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%88_%28%D9%85%D8%B9%D8%AF%D9%86%29
+- `use154-32-cer-quartz-second` - الكوارتز تاني أكتر معدن وفرة في القشرة القارية بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%88_%28%D9%85%D8%B9%D8%AF%D9%86%29
+- `use154-33-cer-quartz-573` - التحول من كوارتز ألفا لكوارتز بيتا بيحصل عند كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%88_%28%D9%85%D8%B9%D8%AF%D9%86%29
+- `use154-34-cer-quartz-mohs` - الكوارتز بيحدد قيمة كام على مقياس موس للصلابة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%88_%28%D9%85%D8%B9%D8%AF%D9%86%29
+- `use154-35-cer-lamp-light` - المصباح أو السراج أداة لإنتاج إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD
+- `use154-36-cer-lamp-old` - المصابيح القديمة كانت بتنور بوقود زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD
+
+## الموسيقى والآلات الموسيقية (44 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use155-1-mus-argul-who` - الأرغول آلة موسيقية قديمة كان بيستخدمها مين؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%BA%D9%88%D9%84
+- `use155-2-mus-argul-type` - الأرغول بينتمي لأنهي نوع من الآلات؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%BA%D9%88%D9%84
+- `use155-3-mus-iqa-prosody` - مفهوم الإيقاع في الموسيقى بيقابله في الشعر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D9%82%D8%A7%D8%B9
+- `use155-4-mus-iqa-critics` - النقاد العرب القدماء كانوا بيستعملوا أنهي كلمة عند دراسة الشعر؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D9%82%D8%A7%D8%B9
+- `use155-5-mus-piano-inventor` - مين الإيطالي اللي اخترع البيانو حوالي سنة 1700؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D9%88
+- `use155-6-mus-piano-keys` - مفاتيح البيانوهات الغالية بتتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D9%88
+- `use155-7-mus-piano-hammer` - في البيانو السلاسل بتتضرب بواسطة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D9%88
+- `use155-8-mus-darbuka-body` - جسم الدربوكة بيتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8%D9%88%D9%83%D8%A9
+- `use155-9-mus-darbuka-iraq` - الدربوكة في العراق اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8%D9%88%D9%83%D8%A9
+- `use155-10-mus-darbuka-sudan` - الدربوكة في السودان اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8%D9%88%D9%83%D8%A9
+- `use155-11-mus-rabab-strings` - الربابة ليها كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use155-12-mus-rabab-material` - الربابة بتتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use155-13-mus-rabab-farabi` - الربابة اتشرحت بالتفصيل في كتاب اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use155-14-mus-rabab-shapes` - العرب عرفوا كام شكل من الربابة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use155-15-mus-rabab-spain` - الربابة في إسبانيا اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%A8%D8%A9
+- `use155-16-mus-zajal-origin` - الزجل أصله بيرجع لفين؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D9%84
+- `use155-17-mus-zajal-dialect` - الزجل شكل من أشكال الشعر العربي بأي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D9%84
+- `use155-18-mus-zajal-debate` - الزجل عادة بيكون في شكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D9%84
+- `use155-19-mus-sanj-shape` - الصنج آلة إيقاعية معدنية شكلها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AC
+- `use155-20-mus-sanj-double` - الصنج المزدوج عبارة عن قرصين من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AC
+- `use155-21-mus-sanj-pharaohs` - الصنج المزدوج ظهر في عصر مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AC
+- `use155-22-mus-ghina-elements` - عناصر الغناء التلاتة الأساسية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D9%86%D8%A7%D8%A1
+- `use155-23-mus-guitar-type` - القيثارة آلة موسيقية إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use155-25-mus-guitar-frets` - ذراع الجيتار المعهود بتتقسم لكام موضع؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use155-26-mus-guitar-electric` - ذراع الجيتار الكهربائي غالباً فيها كام موضع؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use155-27-mus-guitar-greek` - كلمة قيثارة أصلها من أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9
+- `use155-28-mus-kamancheh-bow` - الكمنجة بيتعزف عليها بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D9%86%D8%AC%D8%A9
+- `use155-29-mus-kamancheh-body` - صندوق الكمنجة المصوّت شكله زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D9%86%D8%AC%D8%A9
+- `use155-30-mus-kamancheh-wood` - جسم الكمنجة بيتصنع غالباً من خشب إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D9%86%D8%AC%D8%A9
+- `use155-31-mus-kamancheh-skin` - جسم الكمنجة بيتغطى بجلد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D9%86%D8%AC%D8%A9
+- `use155-32-mus-kamancheh-strings` - الكمنجة ليها عادة كام وتر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D9%86%D8%AC%D8%A9
+- `use155-33-mus-kamancheh-hair` - قوس الكمنجة بيشد بشعر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%85%D9%86%D8%AC%D8%A9
+- `use155-34-mus-mizmar-material` - المزمار بيتصنع من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%85%D8%A7%D8%B1
+- `use155-35-mus-mizmar-father` - المزمار بيعتبر الأب الأكبر لآلات إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D9%85%D8%A7%D8%B1
+- `use155-36-mus-music-greek` - كلمة موسيقى مشتقة من أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89
+- `use155-37-mus-music-elements` - من عناصر الموسيقى اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89
+- `use155-38-mus-arabic-greek` - العرب ترجموا وطوروا الأعمال الموسيقية بتاعة مين؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use155-40-mus-nay-holes` - الناي فيه كام ثقب على استقامة واحدة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use155-41-mus-nay-ancient` - الناي استخدمه مين من القدماء؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%8A
+- `use155-42-mus-maqam-360` - الموسيقى الشرقية فيها ما يقرب من كام مقام موسيقي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
+- `use155-43-mus-maqam-scale` - المقام هو السلم الموسيقي المؤلّف من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
+- `use155-44-mus-maqam-ajnas` - عدد الأجناس الأساسية في المقام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
+- `use155-45-mus-maqam-rast` - السلم الموسيقي الشرقي المعدل اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
+- `use155-46-mus-maqam-eight` - المقام بيتكون من تتابع كام نغمة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
