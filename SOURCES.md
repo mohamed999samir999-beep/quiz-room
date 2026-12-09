@@ -5522,3 +5522,68 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%B2%D9%85%D8%A8%D9%8A%D8%B2%D9%8A
 - `use112-43-zam-basin` - مساحة حوض نهر زمبيزي كام كيلومتر مربع؟  
   https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%B2%D9%85%D8%A8%D9%8A%D8%B2%D9%8A
+
+## معلومات مفيدة (30 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use113-2-rq-1931` - أول رحلة موثقة لرحالة غربي إلى الربع الخالي كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A
+- `use113-3-rq-1932` - جون فيلبي رحل إلى الربع الخالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%A8%D8%B9_%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A
+- `use113-4-ar-100` - معدل هطول الأمطار في الصحراء العربية حوالي كام مم في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use113-5-ar-50` - في بعض مناطق الصحراء العربية الأمطار أقل من كام مم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use113-6-sah-9` - مساحة الصحراء الكبرى أكتر من كام مليون كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use113-7-sah-cycle` - دورة تناوب الصحراء الكبرى بين الصحراء والسافانا مدتها كام عام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89
+- `use113-8-sham-127` - معدلات الأمطار في بادية الشام بتتقدر بحوالي كام مم في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AF%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D8%A7%D9%85
+- `use113-9-danakil-160` - بعض مناطق صحراء الدناكل بتوصل لكام متر تحت سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%86%D8%A7%D9%83%D9%84
+- `use113-10-dahna-45000` - مساحة صحراء الدهناء كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%87%D9%86%D8%A7%D8%A1
+- `use113-11-nafud-65000` - مساحة صحراء النفود الكبير كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%86%D9%81%D9%88%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1
+- `use113-12-nafud-10` - صحراء النفود الكبير بتمثل كام في المية من التجمعات الرملية في المملكة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%86%D9%81%D9%88%D8%AF_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1
+- `use113-13-son-300` - مساحة صحراء سونورا أكتر من كام ألف كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%B3%D9%88%D9%86%D9%88%D8%B1%D8%A7
+- `use113-14-son-60` - صحراء سونورا فيها أكتر من كام نوع من الثدييات؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%B3%D9%88%D9%86%D9%88%D8%B1%D8%A7
+- `use113-15-son-350` - صحراء سونورا فيها كام نوع من الطيور؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%B3%D9%88%D9%86%D9%88%D8%B1%D8%A7
+- `use113-16-lut-area` - مساحة صحراء لوط كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%84%D9%88%D8%B7
+- `use113-17-lut-63` - الحرارة في صحراء لوط وصلت أواخر أغسطس 2008 لكام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%84%D9%88%D8%B7
+- `use113-18-lut-71` - أعلى درجة حرارة سجلتها ناسا على وجه الأرض كانت كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%84%D9%88%D8%B7
+- `use113-19-moj-2000` - أشجار اليوشع في صحراء موهافي بتدعم لحد كام نوع إضافي من النباتات؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%85%D9%88%D9%87%D8%A7%D9%81%D9%8A
+- `use113-20-moj-85` - وادي الموت في صحراء موهافي بينخفض كام متر تحت سطح البحر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%85%D9%88%D9%87%D8%A7%D9%81%D9%8A
+- `use113-21-nam-81000` - مساحة صحراء ناميب أكتر من كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%86%D8%A7%D9%85%D9%8A%D8%A8
+- `use113-22-atac-len` - طول صحراء أتاكاما كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AA%D9%83%D8%A7%D9%85%D8%A7
+- `use113-23-atac-area` - مساحة صحراء أتاكاما كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AA%D9%83%D8%A7%D9%85%D8%A7
+- `use113-24-negev-area` - مساحة صحراء النقب كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%82%D8%A8
+- `use113-25-negev-50` - الحرارة في صحراء النقب صيفاً بتوصل لكام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%82%D8%A8
+- `use113-26-taklamakan` - مساحة صحراء تكلامكان كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%83%D9%84%D8%A7%D9%85%D9%83%D8%A7%D9%86
+- `use113-28-sinai-6` - شبه جزيرة سيناء بتمثل كام في المية من مساحة مصر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B3%D9%8A%D9%86%D8%A7%D8%A1
+- `use113-29-gobi-len` - طول قوس صحراء جوبي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%AC%D9%88%D8%A8%D9%8A
+- `use113-30-gobi-wid` - عرض صحراء جوبي بيتراوح بين 480 و كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%AC%D9%88%D8%A8%D9%8A
+- `use113-32-kala-area` - مساحة صحراء كلهاري كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%83%D9%84%D9%87%D8%A7%D8%B1%D9%8A
+- `use113-33-nubia-area` - مساحة صحراء النوبة حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9
