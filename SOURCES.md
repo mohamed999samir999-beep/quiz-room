@@ -6972,3 +6972,156 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%A9_%D8%B9%D8%A7%D9%85_%D9%85%D9%86_%D8%A7%D9%84%D8%B9%D8%B2%D9%84%D8%A9
 - `use132-37-nuayma-died` - ميخائيل نعيمة اتوفى سنة كام؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%AE%D8%A7%D8%A6%D9%8A%D9%84_%D9%86%D8%B9%D9%8A%D9%85%D8%A9
+
+## معلومات مفيدة (18 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use133-2-h-formula` - الصيغة الجزيئية للهيدروجين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use133-3-h-isotope` - أكثر نظائر الهيدروجين وفرةً اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use133-5-he-pct` - الهيليوم بيشكل كام في المية من الكون بالنسبة لكتلة العناصر؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%84%D9%8A%D9%88%D9%85
+- `use133-6-he-air` - نسبة الهيليوم في الغلاف الجوي للأرض كام جزء من المليون؟  
+  https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D9%84%D9%8A%D9%88%D9%85
+- `use133-9-fe-heat` - استخراج الحديد بيحتاج درجات حرارة توصل لكام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use133-11-au-total` - إجمالي الذهب الموجود في العالم حوالي كام طن حسب بيانات سنة 2015؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use133-12-au-use` - كام في المية من استهلاك الذهب بيروح لصناعة الحلي؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use133-15-cu-age` - الحقبة اللي صهر فيها الإنسان النحاس أول مرة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use133-16-cu-bronze` - سبك النحاس مع القصدير أنتج البرونز حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use133-18-c-14` - أي نظير للكربون بيستخدم في التأريخ الإشعاعي؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A8%D9%88%D9%86
+- `use133-20-n-air` - النيتروجين بيشكل كام في المية من الغلاف الجوي للأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use133-21-n-form` - النيتروجين في الظروف العادية بيكون على شكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D9%86
+- `use133-23-s-flower` - خام الكبريت البلوري الأصفر بيتعرف باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A8%D8%B1%D9%8A%D8%AA
+- `use133-25-na-iso` - النظير المستقر الوحيد للصوديوم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AF%D9%8A%D9%88%D9%85
+- `use133-29-pb-prod` - الإنتاج العالمي من الرصاص سنة 2014 كان حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D8%B5%D8%A7%D8%B5
+- `use133-31-hg-liquid` - الزئبق في الظروف القياسية بيكون على أي حالة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A6%D8%A8%D9%82
+- `use133-32-hg-freeze` - الزئبق بيتجمد عند كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%A6%D8%A8%D9%82
+- `use133-34-u-half` - أطول فترة عمر نصف لنظائر اليورانيوم الطبيعية كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B1%D8%A7%D9%86%D9%8A%D9%88%D9%85
+
+## معلومات مفيدة (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use134-1-newton-born` - إسحاق نيوتن اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%AD%D8%A7%D9%82_%D9%86%D9%8A%D9%88%D8%AA%D9%86
+- `use134-2-newton-book` - كتاب الأصول الرياضية للفلسفة الطبيعية لنيوتن اتنشر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%AD%D8%A7%D9%82_%D9%86%D9%8A%D9%88%D8%AA%D9%86
+- `use134-5-einstein-sr` - أينشتاين طور النسبية الخاصة في الفترة بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D8%A8%D8%B1%D8%AA_%D8%A3%D9%8A%D9%86%D8%B4%D8%AA%D8%A7%D9%8A%D9%86
+- `use134-6-galileo-born` - غاليليو غاليلي اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D9%84%D9%8A%D9%84%D9%8A%D9%88_%D8%BA%D8%A7%D9%84%D9%8A%D9%84%D9%8A
+- `use134-7-darwin-born` - داروين اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D8%B2_%D8%AF%D8%A7%D8%B1%D9%88%D9%8A%D9%86
+- `use134-8-darwin-selection` - داروين طور نظريته في الانتخاب الطبيعي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D8%B2_%D8%AF%D8%A7%D8%B1%D9%88%D9%8A%D9%86
+- `use134-9-darwin-wallace` - مين العالم التاني اللي كان بيعمل على نظرية مشابهة لداروين سنة 1858؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D8%B2_%D8%AF%D8%A7%D8%B1%D9%88%D9%8A%D9%86
+- `use134-10-curie-born` - ماري كوري اتولدت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A_%D9%83%D9%88%D8%B1%D9%8A
+- `use134-11-curie-twice` - ماري كوري حصلت على جائزة نوبل كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A_%D9%83%D9%88%D8%B1%D9%8A
+- `use134-12-curie-elements` - ماري كوري اكتشفت مع جوزها عنصري إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A_%D9%83%D9%88%D8%B1%D9%8A
+- `use134-16-khwarizmi-algebra` - كلمة Algebra في اللغات اللاتينية جت من ترجمة كتاب الخوارزمي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use134-17-haytham-born` - ابن الهيثم اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85
+- `use134-18-razi-books` - الرازي ليه كام كتاب ومقال في العلوم؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A
+- `use134-19-razi-book` - من أشهر كتب الرازي كتاب اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A
+- `use134-20-jabir-born` - جابر بن حيان اتولد سنة كام حسب أشهر الروايات؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%AD%D9%8A%D8%A7%D9%86
+- `use134-21-arch-born` - أرخميدس اتولد حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%AE%D9%85%D9%8A%D8%AF%D8%B3
+- `use134-22-arch-palimp` - أعمال أرخميدس المفقودة اتلقت سنة كام في طرسية أرخميدس؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%AE%D9%85%D9%8A%D8%AF%D8%B3
+- `use134-23-tesla-born` - نيكولا تسلا اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%83%D9%88%D9%84%D8%A7_%D8%AA%D8%B3%D9%84%D8%A7
+- `use134-25-edison-born` - توماس إديسون اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D8%A5%D8%AF%D9%8A%D8%B3%D9%88%D9%86
+- `use134-27-edison-menlo` - إديسون أنشأ مختبر مينلو بارك سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D8%A5%D8%AF%D9%8A%D8%B3%D9%88%D9%86
+- `use134-28-fleming-penicillin` - ألكسندر فلمنج اكتشف البنسلين سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D9%81%D9%84%D9%85%D9%86%D8%AC
+- `use134-29-fleming-nobel` - فلمنج خد نوبل في الطب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D9%81%D9%84%D9%85%D9%86%D8%AC
+- `use134-30-fleming-born` - فلمنج اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D9%81%D9%84%D9%85%D9%86%D8%AC
+- `use134-31-nafis-born` - ابن النفيس اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3
+- `use134-32-biruni-born` - البيروني اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B1%D9%8A%D8%AD%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D9%8A%D8%B1%D9%88%D9%86%D9%8A
+- `use134-33-bell-patent` - غراهام بل خد أول براءة اختراع أمريكية عن الهاتف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D8%BA%D8%B1%D8%A7%D9%87%D8%A7%D9%85_%D8%A8%D9%84
+- `use134-34-bell-born` - غراهام بل اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D8%BA%D8%B1%D8%A7%D9%87%D8%A7%D9%85_%D8%A8%D9%84
+
+## معلومات مفيدة (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use135-1-akhenaten-years` - أخناتون حكم مصر كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AE%D9%86%D8%A7%D8%AA%D9%88%D9%86
+- `use135-2-akhenaten-1907` - مومياء محتملة لأخناتون اتلقت سنة كام في المقبرة KV55؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AE%D9%86%D8%A7%D8%AA%D9%88%D9%86
+- `use135-3-ptolemy-pharaoh` - بطليموس الأول أعلن نفسه فرعونًا لمصر وأسس المملكة البطلمية حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%84%D9%8A%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D9%88%D9%84
+- `use135-4-ptolemy-end` - المملكة البطلمية حكمت مصر لحد وفاة كليوباترا السابعة سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%84%D9%8A%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D9%88%D9%84
+- `use135-5-ptolemy-alex` - بطليموس الأول استولى على جثمان الإسكندر الأكبر بعد موته سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D9%84%D9%8A%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D9%88%D9%84
+- `use135-6-thutmose-reign` - تحتمس الثالث حكم مصر رسميًا من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D8%AA%D9%85%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB
+- `use135-7-thutmose-campaigns` - تحتمس الثالث قاد كام حملة عسكرية على الأقل؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D8%AA%D9%85%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB
+- `use135-8-thutmose-alone` - تحتمس الثالث انفرد بالحكم بعد وفاة حتشبسوت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D8%AA%D9%85%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB
+- `use135-9-tut-reign` - توت عنخ آمون كان فرعون مصر من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%AA_%D8%B9%D9%86%D8%AE_%D8%A2%D9%85%D9%88%D9%86
+- `use135-10-tut-carter` - مقبرة توت عنخ آمون اكتشفها هوارد كارتر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%AA_%D8%B9%D9%86%D8%AE_%D8%A2%D9%85%D9%88%D9%86
+- `use135-11-tut-tomb` - توت عنخ آمون اتدفن في مقبرة رقم كام في وادي الملوك؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%AA_%D8%B9%D9%86%D8%AE_%D8%A2%D9%85%D9%88%D9%86
+- `use135-12-hat-reign` - حتشبسوت حكمت مصر من حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA
+- `use135-13-hat-death` - حتشبسوت يُرجح إنها اتوفت في السنة الكام من حكم تحتمس الثالث؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA
+- `use135-14-khafre-dates` - خفرع حكم بين سنتي كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%81%D8%B1%D8%B9
+- `use135-15-khufu-date` - خوفو كان فرعون حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D9%81%D9%88
+- `use135-16-khufu-name` - الهرم الأكبر كان اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%88%D9%81%D9%88
+- `use135-17-ramses3-reign` - رمسيس الثالث حكم من سنة كام لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB
+- `use135-18-ramses2-qadesh` - أي معركة لرمسيس الثاني انتهت بالتعادل؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A
+- `use135-19-ramses2-years` - رمسيس الثاني حكم كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A
+- `use135-20-ramses2-death` - رمسيس الثاني اتوفى عن عمر كام سنة على الأرجح؟  
+  https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A
+- `use135-21-snefru-years` - تقديرات مدة حكم سنفرو بين كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D9%81%D8%B1%D9%88
+- `use135-22-cleo-queen` - كليوباترا السابعة بقت ملكة مصر من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7
+- `use135-23-cleo-exile` - بطليموس الثاني عشر اتنفى لروما سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7
+- `use135-24-narmer-dates` - نعرمر حكم في الفترة بين كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B9%D8%B1%D9%85%D8%B1
