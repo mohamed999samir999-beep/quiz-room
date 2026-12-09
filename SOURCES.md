@@ -5587,3 +5587,74 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D9%83%D9%84%D9%87%D8%A7%D8%B1%D9%8A
 - `use113-33-nubia-area` - مساحة صحراء النوبة حوالي كام كيلومتر مربع؟  
   https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9
+
+## معلومات مفيدة (33 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use114-1-ararat-h` - ارتفاع قمة جبل أرارات كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA
+- `use114-2-ararat-ir` - جبل أرارات بيبعد كام كيلومتر عن الحدود مع إيران؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA
+- `use114-3-ararat-dia` - قطر جبل أرارات حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA
+- `use114-4-olympus-h` - ارتفاع جبل أوليمبوس أعلى جبل في اليونان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D9%88%D9%84%D9%8A%D9%85%D8%A8%D9%88%D8%B3
+- `use114-5-olympus-peaks` - جبل أوليمبوس بيضم كام قمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D9%88%D9%84%D9%8A%D9%85%D8%A8%D9%88%D8%B3
+- `use114-6-olympus-age` - التكوينات الصخرية الرئيسية لجبل أوليمبوس ليها وجود من أكتر من كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D9%88%D9%84%D9%8A%D9%85%D8%A8%D9%88%D8%B3
+- `use114-7-olympus-1938` - جبل أوليمبوس أُعلن منتزه وطني سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A3%D9%88%D9%84%D9%8A%D9%85%D8%A8%D9%88%D8%B3
+- `use114-8-etna-h` - ارتفاع جبل إتنا حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use114-9-etna-area` - جبل إتنا بيغطي مساحة كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use114-10-etna-circ` - محيط قاعدة جبل إتنا كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use114-11-everest-h` - ارتفاع قمة جبل إفرست عن سطح البحر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use114-12-everest-1847` - الأوروبيون اكتشفوا جبل إفرست أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use114-13-everest-1865` - اسم إفرست اعتمده الغرب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA
+- `use114-14-damavand-h` - ارتفاع جبل دماوند كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%AF%D9%85%D8%A7%D9%88%D9%86%D8%AF
+- `use114-15-rushmore-years` - نحت جبل راشمور اتنفذ من سنة 1927 لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B1%D8%A7%D8%B4%D9%85%D9%88%D8%B1
+- `use114-16-rushmore-18` - ارتفاع كل رأس من رؤساء جبل راشمور كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B1%D8%A7%D8%B4%D9%85%D9%88%D8%B1
+- `use114-17-rushmore-h` - ارتفاع جبل راشمور فوق مستوى سطح البحر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B1%D8%A7%D8%B4%D9%85%D9%88%D8%B1
+- `use114-18-tuwaiq-h` - أعلى قمم حافة طويق بيوصل ارتفاعها لحوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B7%D9%88%D9%8A%D9%82
+- `use114-19-fuji-h` - ارتفاع جبل فوجي أعلى قمة في اليابان كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%88%D8%AC%D9%8A
+- `use114-20-vesuvius-79` - اندلاع بركان جبل فيزوف اللي دمر بومبي كان سنة كام بعد الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use114-21-vesuvius-cloud` - سحابة الحجارة والرماد في انفجار فيزوف وصلت لارتفاع كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use114-22-kenya-h` - أعلى قمم جبل كينيا (باتيان) ارتفاعها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%83%D9%8A%D9%86%D9%8A%D8%A7
+- `use114-23-kenya-dist` - جبل كينيا بيبعد حوالي كام كيلومتر شمال شرق نيروبي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%83%D9%8A%D9%86%D9%8A%D8%A7
+- `use114-25-denali-h` - ارتفاع جبل دينالي أعلى قمة في أمريكا الشمالية كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D9%84%D9%8A
+- `use114-26-denali-2015` - هيئة المسح الجيولوجي الأمريكية أعلنت الارتفاع الصحيح لدينالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D9%84%D9%8A
+- `use114-27-krakatoa-1883` - الثوران البركاني اللي دمر معظم جزيرة كراكاتوا كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7
+- `use114-28-krakatoa-1927` - جزيرة أناك كراكاتو ظهرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7
+- `use114-29-toubkal-h` - ارتفاع قمة توبقال أعلى قمة في شمال إفريقيا كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%A8%D9%82%D8%A7%D9%84
+- `use114-30-toubkal-dist` - متنزه توبقال الوطني بيبعد كام كم جنوب مراكش؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%A8%D9%82%D8%A7%D9%84
+- `use114-31-toubkal-area` - مساحة متنزه توبقال الوطني كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%A8%D9%82%D8%A7%D9%84
+- `use114-32-logan-h` - الارتفاع الحالي لجبل لوغان اللي حددته بعثة 1992 كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%84%D9%88%D8%BA%D8%A7%D9%86
+- `use114-33-logan-peaks` - جبل لوجان بيضم كام قمة يتجاوز ارتفاعها 5,000 متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%84%D9%88%D8%BA%D8%A7%D9%86
+- `use114-34-logan-1992` - بعثة هيئة المساحة الجيولوجية الكندية تسلقت جبل لوجان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%84%D9%88%D8%BA%D8%A7%D9%86
