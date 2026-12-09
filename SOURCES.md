@@ -5802,3 +5802,60 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
 - `use116-46-stone-3100` - الدكة الأرضية الدائرية والخندق في ستونهنج اترجعوا لحوالي سنة كام قبل الميلاد؟  
   https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+
+## معلومات مفيدة (26 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use117-1-brit-founded` - المتحف البريطاني اتأسس عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use117-3-brit-250` - توسع المتحف البريطاني كان على مدى كام سنة تالية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use117-4-brit-nhm` - متحف التاريخ الطبيعي اتأسس سنة كام كأول مؤسسة فرعية للمتحف البريطاني؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A
+- `use117-5-egy-1835` - تاريخ إنشاء المتحف المصري يعود لعام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A
+- `use117-7-egy-1894` - المجموعات الأثرية من دهشور اتعثر عليها سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A
+- `use117-8-luxor-1975` - متحف الأقصر اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use117-9-luxor-1989` - تماثيل المملكة الحديثة اتعثر عليها قرب معبد الأقصر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use117-10-luxor-2004` - المومياوات الملكية لأحمس الأول ورمسيس الأول أضيفت لمتحف الأقصر في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1
+- `use117-11-hn-1635` - أول متحف للتاريخ الطبيعي بشكله المعروف اتأسس في باريس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A
+- `use117-12-hn-1934` - أول مؤتمر دولي للمتاحف انعقد في مدريد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A
+- `use117-14-louvre-1692` - الأكاديميتان شغلوا مبنى اللوفر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use117-15-louvre-1699` - أولى صالونات اللوفر اتفتحت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use117-16-louvre-100` - الأكاديميتان فضلوا شاغلين مبنى اللوفر لمدة كام عام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%84%D9%88%D9%81%D8%B1
+- `use117-17-met-1870` - متحف المتروبوليتان اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%AA%D8%A7%D9%86_%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86
+- `use117-18-perg-1910` - مبنى متحف بيرغامون اتبني في الفترة بين كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%8A%D8%B1%D8%BA%D8%A7%D9%85%D9%88%D9%86
+- `use117-19-perg-1999` - اليونسكو أدرجت متحف بيرغامون في قائمة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%8A%D8%B1%D8%BA%D8%A7%D9%85%D9%88%D9%86
+- `use117-20-perg-2025` - مشروع ترميم متحف بيرغامون متوقع يكتمل قبل عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%8A%D8%B1%D8%BA%D8%A7%D9%85%D9%88%D9%86
+- `use117-21-picasso-1963` - متحف بيكاسو اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%8A%D9%83%D8%A7%D8%B3%D9%88
+- `use117-22-picasso-574` - متحف بيكاسو اتفتح بـ كام عمل فني أهداها جيمي سيبارتس؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%8A%D9%83%D8%A7%D8%B3%D9%88
+- `use117-23-picasso-3500` - مجموعة متحف بيكاسو الحالية بتتقدر بحوالي كام قطعة فنية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%8A%D9%83%D8%A7%D8%B3%D9%88
+- `use117-24-herm-3` - متحف هيرميتاج بيحوي كام مليون تحفة فنية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A3%D8%B1%D9%85%D9%8A%D8%AA%D8%A7%D8%AC
+- `use117-25-orsay-1848` - مجموعة متحف أورسي بتؤرخ الفترة من 1848 لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A3%D9%88%D8%B1%D8%B3%D9%8A
+- `use117-26-orsay-1986` - متحف أورسي اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A3%D9%88%D8%B1%D8%B3%D9%8A
+- `use117-27-wax-1761` - مدام توسو اللي أسست متحف الشمع اتولدت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B4%D9%85%D8%B9_%28%D9%84%D9%86%D8%AF%D9%86%29
+- `use117-28-air-1976` - بناء متحف الطيران والفضاء الوطني اكتمل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A
+- `use117-29-air-6` - متحف الطيران والفضاء الوطني بيزوره أكتر من كام مليون شخص في السنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A
