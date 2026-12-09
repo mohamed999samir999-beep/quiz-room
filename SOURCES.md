@@ -5924,3 +5924,82 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%83%D8%A7%D9%85%D8%A8%D8%B1%D9%8A%D8%AF%D8%AC
 - `use118-37-cam-nobel` - جامعة كامبريدج حصلت على كام جائزة نوبل؟  
   https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%83%D8%A7%D9%85%D8%A8%D8%B1%D9%8A%D8%AF%D8%AC
+
+## معلومات مفيدة (37 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use119-1-apollo-date` - مركبة الهبوط إيجل هبطت على القمر في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88%D9%84%D9%88_11
+- `use119-2-apollo-lb` - رواد أبولو 11 جمعوا نحو كام رطل من صخور القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88%D9%84%D9%88_11
+- `use119-3-apollo-kg` - رواد أبولو 11 جمعوا نحو كام كيلوغرام من عينات القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88%D9%84%D9%88_11
+- `use119-4-apollo-landings` - برنامج أبولو تضمن ست عمليات هبوط على القمر بين عامي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A3%D8%A8%D9%88%D9%84%D9%88
+- `use119-5-apollo-total` - رواد أبولو جمعوا نحو كام كيلوغرام من الصخور والعينات من القمر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A3%D8%A8%D9%88%D9%84%D9%88
+- `use119-6-apollo-start` - المشروع بدأ سنة كام بواسطة الرئيس الأمريكي جون كينيدي؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D8%A3%D8%A8%D9%88%D9%84%D9%88
+- `use119-7-vostok-flights` - برنامج فوستوك كان فيه كام رحلة فضائية مأهولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D9%81%D9%88%D8%B3%D8%AA%D9%88%D9%83
+- `use119-8-vostok-years` - رحلات فوستوك المأهولة وقعت بين عامي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D9%81%D9%88%D8%B3%D8%AA%D9%88%D9%83
+- `use119-9-soyuz-end` - برنامج سويوز استمر لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC_%D9%81%D9%88%D8%B3%D8%AA%D9%88%D9%83
+- `use119-10-v1-mass` - وزن مسبار فوياجر 1 كام كيلوغرام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use119-11-v1-launch` - فوياجر 1 اتطلق في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use119-12-v1-exit` - فوياجر 1 بقى أول مركبة تغادر النظام الشمسي من يوم كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use119-13-v1-pad` - فوياجر 1 اتطلق من المنصة رقم كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_1
+- `use119-14-v2-launch` - فوياجر 2 أطلقته ناسا في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_2
+- `use119-15-v2-days` - فوياجر 2 اتطلق قبل كام يوم من توأمه فوياجر 1؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_2
+- `use119-16-v2-neptune` - مهمة فوياجر 2 الأساسية انتهت باستكشاف نظام نبتون في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_2
+- `use119-17-v2-uranus` - فوياجر 2 زار نظام أورانوس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%8A%D8%A7%D8%AC%D8%B1_2
+- `use119-18-laika-date` - الكلبة لايكا انطلقت مع سبوتنك 2 في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%8A%D9%83%D8%A7
+- `use119-19-laika-2002` - موعد وفاة لايكا وسببه اتعرفوا قبل عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A7%D9%8A%D9%83%D8%A7
+- `use119-20-iss-1984` - اقتراح ناسا لمشروع محطة الفضاء Freedom صمم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use119-22-iss-alt` - محطة الفضاء الدولية بتحافظ على مدار متوسط ارتفاعه كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use119-24-iss-cycles` - محطة الفضاء الدولية بتكمل كام دورة حول الأرض في اليوم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B7%D8%A9_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use119-25-webb-launch` - مقراب جيمس ويب اتطلق في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use119-26-webb-spitzer` - مقراب سبيتزر الفضائي انتهت مدة خدمته سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use119-27-webb-dist` - مقراب جيمس ويب بيتموضع على بعد كام مليون كيلومتر خلف الأرض والشمس؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use119-28-webb-segs` - المرآة الأساسية لمقراب جيمس ويب بتتكون من كام قطعة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use119-29-webb-mirror` - قطر مرآة مقراب جيمس ويب كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use119-30-hubble-mirror` - قطر مرآة مقراب هابل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D8%A7%D8%A8_%D8%AC%D9%8A%D9%85%D8%B3_%D9%88%D9%8A%D8%A8_%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A6%D9%8A
+- `use119-31-nh-launch` - نيو هورايزونز انطلق من الأرض في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88_%D9%87%D9%88%D8%B1%D8%A7%D9%8A%D8%B2%D9%88%D9%86%D8%B2
+- `use119-32-nh-pluto` - نيو هورايزونز وصل لكوكب بلوتو في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%88_%D9%87%D9%88%D8%B1%D8%A7%D9%8A%D8%B2%D9%88%D9%86%D8%B2
+- `use119-33-soyuz-2018` - مركبات سويوز كانت لسه بتستخدم في الرحلات الفضائية حتى عام كام حسب الصفحة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%8A%D9%88%D8%B2_%28%D8%B9%D8%A7%D8%A6%D9%84%D8%A9_%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D9%81%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9%29
+- `use119-34-sputnik-date` - سبوتنك 1 أطلقه الاتحاد السوفيتي في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use119-35-sputnik-weeks` - سبوتنك 1 ظل يعمل كام أسبوع لحد ما بطارياته نفدت؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use119-36-sputnik-fall` - سبوتنك 1 سقط للغلاف الجوي في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%88%D8%AA%D9%86%D9%83_1
+- `use119-37-skylab-launch` - سكاي لاب اتطلق في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A7%D9%8A_%D9%84%D8%A7%D8%A8
+- `use119-38-skylab-alt` - سكاي لاب كان بيدور على ارتفاع كام كم عن سطح الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A7%D9%8A_%D9%84%D8%A7%D8%A8
+- `use119-39-skylab-fix` - أول رحلة مأهولة لسكاي لاب وصلت في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A7%D9%8A_%D9%84%D8%A7%D8%A8
