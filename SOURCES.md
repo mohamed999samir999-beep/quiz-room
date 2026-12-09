@@ -6277,3 +6277,84 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%B1%D8%B5
 - `use123-31-cu-pop` - عدد سكان كوبا يزيد عن كام مليون نسمة؟  
   https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%A7
+
+## معلومات مفيدة (38 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use124-1-cairo-tram` - ترام القاهرة كان بيخدم المدينة من عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%85_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use124-2-egy-rail-len` - طول الشبكة الحديدية في مصر لحد سنة 2021 حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1
+- `use124-3-egy-rail-main` - أطوال الخطوط الطولى في شبكة سكك حديد مصر حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1
+- `use124-4-egy-rail-stations` - عدد المحطات والمواقف على شبكة سكك حديد مصر أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1
+- `use124-5-egy-rail-20` - كام محطة رئيسية في عواصم المحافظات على شبكة سكك حديد مصر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D9%83_%D8%AD%D8%AF%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1
+- `use124-6-shink-1987` - خصخصة السكك الحديدية الوطنية اليابانية كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D9%86%D9%83%D8%A7%D9%86%D8%B3%D9%86
+- `use124-7-haram-dur` - قطار الحرمين بيربط مكة والمدينة في كام دقيقة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-8-haram-len` - طول خط قطار الحرمين السريع كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-9-haram-cap` - الطاقة الاستيعابية لقطار الحرمين كام مليون مسافر سنويًا؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-10-haram-speed` - السرعة التشغيلية لقطار الحرمين بتوصل لكام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-11-haram-cost` - التكلفة الإجمالية لقطار الحرمين كام مليار ريال سعودي؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-12-haram-trains` - المشروع بيتكون من كام قطار؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-13-haram-cars` - كل قطار في مشروع الحرمين فيه كام عربة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-14-haram-seats` - سعة كل قطار في مشروع الحرمين كام مقعد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-15-haram-open` - قطار الحرمين اتفتح في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-16-orient-1883` - قطار الشرق السريع أُنشئ عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%82_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-17-orient-1977` - قطار الشرق السريع اتوقف عن العمل في إسطنبول سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%82_%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9
+- `use124-18-ist-metro-1989` - أقدم جزء من مترو إسطنبول (خط إم-1) اتفتح سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use124-19-ist-metro-104` - مترو إسطنبول فيه كام محطة في الخدمة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use124-20-ist-metro-7` - مترو إسطنبول بيتكون من كام خط؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84
+- `use124-21-paris-16` - مترو باريس بيتكون من كام خط؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use124-22-paris-len` - الطول الإجمالي لخطوط مترو باريس كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use124-23-paris-st` - مترو باريس بيخدم كام محطة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use124-24-paris-2011` - مترو باريس كان بينقل يوميًا حوالي كام مليون مسافر سنة 2011؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3
+- `use124-25-dubai-2020` - المسار الجديد لمترو دبي اللي اتضاف سنة 2020 كلف كام مليار درهم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%AF%D8%A8%D9%8A
+- `use124-26-dubai-45` - شركة إيداس صممت كام محطة مترو في دبي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%AF%D8%A8%D9%8A
+- `use124-27-dubai-2009` - القسم الأول من الخط الأحمر لمترو دبي اتفتح في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D8%AF%D8%A8%D9%8A
+- `use124-28-london-1863` - خدمات مترو لندن بدأت في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%84%D9%86%D8%AF%D9%86
+- `use124-29-london-55` - حوالي كام في المية من شبكة مترو لندن فوق الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%84%D9%86%D8%AF%D9%86
+- `use124-30-london-272` - مترو لندن بيخدم كام محطة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%84%D9%86%D8%AF%D9%86
+- `use124-31-london-402` - مترو لندن بيعمل على مدى كام كم من الخط؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%84%D9%86%D8%AF%D9%86
+- `use124-32-madrid-317` - طول مترو مدريد زاد لـ كام كيلومتر سنة 2007؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%85%D8%AF%D8%B1%D9%8A%D8%AF
+- `use124-33-moscow-1935` - الخط الأول لمترو موسكو اتفتح في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use124-34-moscow-271` - عدد محطات مترو موسكو سنة 2025 كام محطة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use124-35-moscow-70` - عمق خطوط مترو موسكو وصل في بعض الأحيان لأكتر من كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%85%D9%88%D8%B3%D9%83%D9%88
+- `use124-36-ny-1904` - مترو نيويورك اتفتح عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use124-37-ny-472` - مترو نيويورك فيه كام محطة مشغلة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+- `use124-38-ny-2015` - عدد اللي استخدموا مترو نيويورك سنة 2015 كان كام مليار راكب؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
