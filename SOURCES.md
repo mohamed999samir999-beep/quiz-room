@@ -8459,3 +8459,277 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
 - `use155-46-mus-maqam-eight` - المقام بيتكون من تتابع كام نغمة؟  
   https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%85_%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A
+
+## الأسواق والخانات وطرق التجارة (39 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use156-1-baz-street` - البازارات تقليدياً بتقع في شوارع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1
+- `use156-2-baz-persian` - كلمة بازار أصلها من أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1
+- `use156-3-baz-suq-arabic` - كلمة سوق أصلها من أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1
+- `use156-4-baz-3000bc` - أقدم دليل على وجود البازارات بيرجع لحوالي كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1
+- `use156-5-baz-muhtasib` - من المؤسسات اللي كانت البازارات بتشترك فيها؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1
+- `use156-6-baz-khans` - المباني ذات الفناء في البازارات كانت معروفة باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1
+- `use156-7-khk-city` - حي خان الخليلي موجود في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A
+- `use156-8-khk-mahfouz` - مين الكاتب اللي ألف رواية اسمها خان الخليلي؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A
+- `use156-9-khk-actor` - فيلم خان الخليلي من بطولة أنهي ممثل؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A
+- `use156-10-mar-city` - خان مرجان موجود في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-11-mar-dates` - خان مرجان اتبنى بين سنتي 758هـ و760هـ اللي بيوافقوا كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-12-mar-name` - خان مرجان عرف في العهود المتأخرة باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-13-mar-height` - قاعة خان مرجان المسقوفة ترتفع قاعدتها كام متر عن أرضيته؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-14-mar-lines` - الكتابة على بوابة خان مرجان فيها كام سطر؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-15-mar-silk` - من أشهر البضائع اللي كانت بتتحفظ في خان مرجان؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-16-mar-waqf` - الكتابة على بوابة خان مرجان بتضم نص وقفية مين؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86_%D9%85%D8%B1%D8%AC%D8%A7%D9%86
+- `use156-17-khanqah-def` - الخانقاه مكان بينقطع فيه مين للعبادة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86%D9%82%D8%A7%D9%87
+- `use156-18-khanqah-plan` - تخطيط الخانقاه بيجمع بين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86%D9%82%D8%A7%D9%87
+- `use156-19-khanqah-cells` - الغرف اللي بيختلي بيها المتصوف في العمارة الإسلامية اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86%D9%82%D8%A7%D9%87
+- `use156-20-khanqah-baybars` - من أمثلة الخوانق المملوكية اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%86%D9%82%D8%A7%D9%87
+- `use156-21-suq-farsi` - السوق بالفارسية اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82
+- `use156-22-suq-spanish` - السوق بالإسبانية اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82
+- `use156-23-suq-permanent` - الأسواق اللي بتعمل كل يوم اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82
+- `use156-24-suq-periodic` - الأسواق الدورية بتتقام إمتى؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82
+- `use156-25-hamid-sultan` - سوق الحميدية أمر ببنائه أنهي سلطان عثماني؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D9%8A%D8%A9
+- `use156-26-hamid-city` - سوق الحميدية من أشهر أسواق أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D9%8A%D8%A9
+- `use156-27-hamid-roof` - سقف سوق الحميدية معمول من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D9%8A%D8%A9
+- `use156-28-hamid-floor` - أرضية سوق الحميدية مبلطة بحجر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D9%8A%D8%A9
+- `use156-29-waqif-city` - سوق واقف موجود في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D9%88%D8%A7%D9%82%D9%81
+- `use156-30-waqif-2022` - سوق واقف كان مركز لتجمع الجماهير في كأس العالم سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D9%88%D8%A7%D9%82%D9%81
+- `use156-31-silk-german` - مصطلح طريق الحرير مأخوذ من أنهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1
+- `use156-32-silk-richthofen` - مين الجغرافي الألماني اللي أطلق اسم طريق الحرير؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1
+- `use156-33-silk-ends` - طريق الحرير كان بيربط تشآن في الصين بـ إيه في تركيا؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1
+- `use156-34-silk-north` - الفرع الشمالي لطريق الحرير بيوصل لحد فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1
+- `use156-35-silk-south` - الفرع الجنوبي لطريق الحرير بيمر من تركستان و إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1
+- `use156-36-cara-def` - القافلة عبارة عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%81%D9%84%D8%A9
+- `use156-37-cara-bandits` - القوافل كانت بتساعد في التصدي لإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D9%81%D9%84%D8%A9
+- `use156-38-trade-roads` - من الطرق التجارية المعروفة اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A
+- `use156-39-trade-hansa` - الرابطة الهانزية نشأت في أوروبا بهدف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A
+
+## الخيل والفروسية والصقارة (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use157-1-horse-baz-forest` - الباز طائر بيعيش في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2_%28%D8%B7%D8%A7%D8%A6%D8%B1%29
+- `use157-2-horse-baz-family` - الباز بيتبع فصيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2_%28%D8%B7%D8%A7%D8%A6%D8%B1%29
+- `use157-3-horse-falcon-family` - الصقر بيتبع فصيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2_%28%D8%B7%D8%A7%D8%A6%D8%B1%29
+- `use157-4-horse-mule-parents` - البغل بينتج من تزاوج الفرس مع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D9%84
+- `use157-5-horse-mule-sterile` - البغل مش قادر يتناسل لأنه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D9%84
+- `use157-6-horse-mule-best` - أفضل أنواع البغال حسب المقال إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D9%84
+- `use157-8-horse-camel-twohump` - الجمل البختري عنده كام سنام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D9%85%D9%84
+- `use157-10-horse-horseshoe-place` - الحدوة بتتحط فين في الفرس؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%88%D8%A9
+- `use157-11-horse-horseshoe-metal` - الحدوة بتتصنع غالباً من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%88%D8%A9
+- `use157-12-horse-horseshoe-date` - أول استخدام للحدوة كان في القرن الكام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%88%D8%A9
+- `use157-13-horse-farrier` - الحذاء كان بيعالج الخيول من أمراضها قبل ظهور إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%88%D8%A9
+- `use157-14-horse-saddle-oldest` - أقدم سروج اتلقت بترجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AC
+- `use157-15-horse-stirrup` - الركاب اتضاف للسروج حوالي سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AC
+- `use157-16-horse-saddler` - صانع السرج اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%AC
+- `use157-17-horse-peregrine-fastest` - أسرع الطيور حركة في العالم هو مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%8A%D9%86
+- `use157-18-horse-peregrine-speed` - الشاهين ممكن يوصل في الانقضاض لسرعة كام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%8A%D9%86
+- `use157-19-horse-peregrine-female` - في الصقور، مين الأكبر حجماً؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%8A%D9%86
+- `use157-20-horse-peregrine-zealand` - أنهي دولة الشاهين بيغيب عنها كلياً؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D9%8A%D9%86
+- `use157-21-horse-falconry-def` - الصقارة فن تدريب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%A7%D8%B1%D8%A9
+- `use157-22-horse-falconry-age` - جذور الصقارة بتمتد لأكتر من كام سنة في آسيا الوسطى؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%A7%D8%B1%D8%A9
+- `use157-23-horse-burqa` - البرقع اللي بيستخدمه الصقار بيغطي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%A7%D8%B1%D8%A9
+- `use157-24-horse-wakr` - الوكر بيتثبت بعصا بتتغرز بسهولة في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%A7%D8%B1%D8%A9
+- `use157-25-horse-unesco` - الصقارة بقت تراث عالمي معترف بيه من مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%A7%D8%B1%D8%A9
+- `use157-26-horse-hubara` - من الطرائد اللي بيصطادها الصقر واللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%A7%D8%B1%D8%A9
+- `use157-28-horse-falcon-biggest` - أكبر صقر بيوصل طوله لكام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use157-29-horse-falcon-smallest` - أصغر أنواع الصقور قياسه كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use157-30-horse-falcon-beak` - الصقور بتقتل فريستها بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%82%D8%B1
+- `use157-31-horse-equestrian-types` - من أهم أنواع رياضة الفروسية اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%88%D8%B3%D9%8A%D8%A9
+- `use157-32-horse-bridle-place` - اللجام بيتحط فين؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%AC%D8%A7%D9%85
+- `use157-33-horse-arabian-origin` - أصل سلالة الخيل العربي الأصيل من فين؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%84_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use157-34-horse-arabian-4500` - الأدلة الأثرية بترجع أصول الخيول العربية لأكتر من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%84_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use157-35-horse-arabian-bedouin` - الخيول العربية نشأت في الصحراء على يد مين؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%84_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use157-37-horse-foal` - صغير الفرس اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3
+- `use157-38-horse-colors` - من أشهر ألوان الخيول اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3
+- `use157-39-horse-sloughi-home` - الكلب السلوقي الإفريقي موطنه الأصلي في أنهي بلد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D8%A8_%D8%B3%D9%84%D9%88%D9%82%D9%8A_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use157-40-horse-sloughi-sight` - السلوقي الإفريقي مصنف ككلب صيد بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%84%D8%A8_%D8%B3%D9%84%D9%88%D9%82%D9%8A_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+
+## المياه والأسبلة والسدود (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use158-1-water-well-digger` - اللي بيحفر البئر اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A6%D8%B1
+- `use158-2-water-well-def` - البئر فتحة بيحفرها الإنسان للوصول لجوف الأرض علشان يستخرج منها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A6%D8%B1
+- `use158-3-water-tank-def` - خزان المياه وعاء مخصص لتخزين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D9%85%D9%8A%D8%A7%D9%87
+- `use158-5-water-sabeel-def` - السبيل وقف لسقي الماء مجاناً لمين؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%8A%D9%84
+- `use158-6-water-sabeel-build` - السبيل كان بيتبنى ملحق بمباني زي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%8A%D9%84
+- `use158-7-water-sabeel-hadith` - في الحديث اللي ذكره المقال، أفضل الصدقة كانت إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A8%D9%8A%D9%84
+- `use158-8-water-dam-oldest` - أقدم سد معروف في العالم اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF
+- `use158-9-water-marib` - سد مأرب الكبير موجود في أنهي بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF
+- `use158-10-water-dholavira` - نظام إدارة المياه في دولافيرا كان فيه كام خزان وسد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF
+- `use158-11-water-dam-word` - كلمة dam الإنجليزية بترجع لأننهي لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AF
+- `use158-12-water-siqaya-name` - السقاية كانت معروفة كمان باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D9%8A%D8%A9
+- `use158-13-water-siqaya-abdulmuttalib` - مين اللي تولى أمور السقاية من جد النبي محمد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%82%D8%A7%D9%8A%D8%A9
+- `use158-15-water-falaj-flow` - مياه الفلج بتتحرك بتدفق إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%AC
+- `use158-16-water-fountain-name` - النافورة ليها اسم تاني إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use158-17-water-fountain-pump` - في النوافير الاصطناعية مين بيولّد الضغط اللازم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use158-18-water-fountain-ponds` - النوافير الاصطناعية بتساعد على إبقاء إيه نظيف؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use158-19-water-river-banks` - النهر مجرى ماء طبيعي عنده كام ضفة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1
+- `use158-20-water-river-mouth` - مصب النهر ممكن يكون إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1
+- `use158-21-water-oasis-def` - الواحة منطقة خصبة موجودة في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AD%D8%A9
+- `use158-22-water-oasis-springs` - الواحة بتظهر لما تكون المياه الجوفية قريبة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AD%D8%A9
+- `use158-23-water-oasis-farm` - أراضي معظم الواحات تصلح لإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AD%D8%A9
+- `use158-24-water-canal-lebanon` - قناة الري في لبنان اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%28%D8%B1%D9%8A%29
+- `use158-25-water-canal-gap` - البعد بين آبار قناة الري يتراوح بين كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%28%D8%B1%D9%8A%29
+- `use158-26-water-canal-types` - من أنواع قنوات الري اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%28%D8%B1%D9%8A%29
+
+## الطباعة والكتب والنشر (28 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use159-1-print-typewriter-1714` - مين اخترع الآلة الكاتبة سنة 1714؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D9%83%D8%A7%D8%AA%D8%A8%D8%A9
+- `use159-2-print-typewriter-1868` - أول آلة كاتبة عملية طورها مين سنة 1868؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D9%83%D8%A7%D8%AA%D8%A8%D8%A9
+- `use159-3-print-journalism-def` - الصحافة مهنة بتقوم على جمع وتحليل إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D8%A7%D9%81%D8%A9
+- `use159-4-print-printer-job` - وظيفة الطابعة الحاسوبية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D8%B9%D8%A9
+- `use159-5-print-printer-tech` - من تقنيات الطابعات اللي ذكرها المقال؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D8%B9%D8%A9
+- `use159-6-print-printer-dpi` - دقة الطابعة بتتقاس بعدد إيه في البوصة المربعة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D8%B9%D8%A9
+- `use159-7-print-oldest-method` - أقدم طرق الطباعة كانت بالختم بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-8-print-seals-5000` - الأختام الطينية المنقوشة استخدمت من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-9-print-seal-doors` - الأختام الطينية كانت بتطبع على الأبواب المخصصة لإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-10-print-litho-principle` - الطباعة الحجرية بتعتمد على عدم امتزاج إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AD%D8%AC%D8%B1%D9%8A%D8%A9
+- `use159-11-print-litho-1796` - الطباعة الحجرية اتخترعت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AD%D8%AC%D8%B1%D9%8A%D8%A9
+- `use159-12-print-litho-inventor` - مين اخترع الطباعة الحجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9_%D8%AD%D8%AC%D8%B1%D9%8A%D8%A9
+- `use159-13-print-book-def` - الكتاب منشور إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8
+- `use159-14-print-magazine-periodic` - المجلة منشور بيصدر بشكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%84%D8%A9
+- `use159-15-print-magazine-vs-newspaper` - المجلات مصممة للاحتفاظ بيها مدة أطول من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%84%D8%A9
+- `use159-16-print-publishing-def` - النشر نشاط إتاحة إيه للجمهور؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B4%D8%B1
+- `use159-17-print-publisher` - الجهة اللي بتتولى النشر اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B4%D8%B1
+- `use159-18-print-press-mainz` - غوتنبرغ طورد نظام طباعة بالحروف المعدنية المتحركة في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-19-print-tang` - الطباعة الخشبية في شرق آسيا انتشرت من عهد أسرة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-20-print-1500-volumes` - بحلول سنة 1500 المطابع الأوروبية أنتجت أكتر من كام مجلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-21-print-150-200` - في القرن الستاشر إنتاج المطابع وصل تقريباً لكام نسخة؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D8%A9_%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9
+- `use159-22-print-newspaper-name` - الصحيفة كانت معروفة كمان باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9
+- `use159-23-print-newspaper-paper` - الصحيفة عادة بتتطبع على ورق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9
+- `use159-24-print-magazine-longer` - المجلة بتتميز بدورية إيه مقارنة بالجريدة؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9
+- `use159-25-print-gutenberg-born` - غوتنبرغ اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%87%D8%A7%D9%86_%D8%BA%D9%88%D8%AA%D9%86%D8%A8%D8%B1%D8%BA
+- `use159-26-print-gutenberg-1447` - غوتنبرغ طور قوالب الحروف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%87%D8%A7%D9%86_%D8%BA%D9%88%D8%AA%D9%86%D8%A8%D8%B1%D8%BA
+- `use159-27-print-korea-1234` - الطباعة بالحروف المتحركة اخترعت قبل غوتنبرغ في كوريا سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%87%D8%A7%D9%86_%D8%BA%D9%88%D8%AA%D9%86%D8%A8%D8%B1%D8%BA
+- `use159-28-print-gutenberg-city` - غوتنبرغ اتولد في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%87%D8%A7%D9%86_%D8%BA%D9%88%D8%AA%D9%86%D8%A8%D8%B1%D8%BA
