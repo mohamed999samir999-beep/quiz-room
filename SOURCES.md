@@ -5727,3 +5727,78 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%87%D9%85%D8%A8%D8%B1
 - `use115-35-humber-1981` - جسر همبر اتفتح أمام حركة المرور سنة كام؟  
   https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D9%87%D9%85%D8%A8%D8%B1
+
+## معلومات مفيدة (35 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use116-3-sphinx-w` - عرض تمثال أبو الهول عند أقدامه الخلفية كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use116-4-sphinx-year` - تمثال أبو الهول اتعمل في عهد الفرعون خفرع حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84
+- `use116-6-petra-year` - البتراء اتأسست حوالي سنة كام قبل الميلاد عاصمة لمملكة الأنباط؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1
+- `use116-7-petra-1812` - المستشرق يوهان لودفيغ بركهارت أعاد اكتشاف البتراء سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1
+- `use116-8-petra-1985` - البتراء اتدرجت على لائحة التراث العالمي لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1
+- `use116-9-karnak-start` - تشييد مجمع الكرنك بدأ في حكم سنوسرت الأول حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use116-10-karnak-1979` - الكرنك اتدرج ضمن قائمة التراث العالمي لليونسكو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use116-11-karnak-dist` - الكرنك بيبعد عن مدينة الأقصر حوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D8%B1%D9%86%D9%83
+- `use116-12-pyr-year` - بناء الهرم الأكبر يعود لحوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use116-13-pyr-years` - بناء الهرم الأكبر استمر لفترة كام عام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use116-16-babylon-pop` - بابل كانت أول مدينة يوصل عدد سكانها لكام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84
+- `use116-17-babylon-dist` - بابل بتقع على بعد حوالي كام كيلومتر جنوب بغداد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84
+- `use116-18-babylon-area` - مساحة مدينة بابل الأثرية كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84
+- `use116-19-babylon-2019` - اليونسكو أدرجت بابل على لائحة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84
+- `use116-21-eiffel-start` - بناء برج إيفل بدأ في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use116-22-eiffel-visitors` - عدد زوار برج إيفل حوالي كام مليون زائر في السنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use116-23-eiffel-41` - برج إيفل فضل لمدة كام سنة المعلم الأكثر ارتفاعاً في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use116-24-pisa-start` - بناء برج بيزا بدأ عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use116-25-pisa-years` - بناء برج بيزا دام كام عام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use116-27-pisa-floors` - برج بيزا بيتكون من كام طابق؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use116-30-khalifa-2009` - برج خليفة تجاوز برج تايبيه 101 في تايوان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use116-31-taj-years` - تاج محل اتبنى في الفترة من 1630 لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use116-34-chichen-2016` - تشيتشن إيتزا زارها أكتر من مليوني سائح في عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%8A%D8%AA%D8%B4%D9%86_%D8%A5%D9%8A%D8%AA%D8%B2%D8%A7
+- `use116-35-chichen-2010` - ولاية يوكاتان اشترت الآثار تحت الأرض في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%8A%D8%AA%D8%B4%D9%86_%D8%A5%D9%8A%D8%AA%D8%B2%D8%A7
+- `use116-36-liberty-1901` - تمثال الحرية كان تحت إدارة مجلس منارات الولايات المتحدة لحد عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use116-37-liberty-1933` - دائرة المتنزهات الوطنية بقت مسؤولة عن تمثال الحرية من عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use116-38-liberty-1916` - الوصول العام لشعلة تمثال الحرية اتحظر منذ عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use116-39-christ-h` - ارتفاع تمثال المسيح الفادي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD_%D8%A7%D9%84%D9%81%D8%A7%D8%AF%D9%8A
+- `use116-40-christ-w` - وزن تمثال المسيح الفادي كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD_%D8%A7%D9%84%D9%81%D8%A7%D8%AF%D9%8A
+- `use116-41-christ-mount` - جبل كوركوفادو اللي عليه تمثال المسيح الفادي ارتفاعه كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD_%D8%A7%D9%84%D9%81%D8%A7%D8%AF%D9%8A
+- `use116-42-sydney-1946` - الموسيقي اللي بقى مدير أوركسترا سيمفونية سيدني اتولى المنصب سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%B3%D9%8A%D8%AF%D9%86%D9%8A
+- `use116-43-sydney-1953` - الإعلان إن سيدني محتاجة دار للأوبرا كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%B3%D9%8A%D8%AF%D9%86%D9%8A
+- `use116-44-stone-h` - ارتفاع كل شاهد صخري في ستونهنج حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+- `use116-45-stone-weight` - وزن كل شاهد صخري في ستونهنج حوالي كام طن؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
+- `use116-46-stone-3100` - الدكة الأرضية الدائرية والخندق في ستونهنج اترجعوا لحوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D9%88%D9%86%D9%87%D9%86%D8%AC
