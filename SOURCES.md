@@ -6003,3 +6003,74 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A7%D9%8A_%D9%84%D8%A7%D8%A8
 - `use119-39-skylab-fix` - أول رحلة مأهولة لسكاي لاب وصلت في كام تاريخ؟  
   https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%A7%D9%8A_%D9%84%D8%A7%D8%A8
+
+## معلومات مفيدة (33 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use120-1-ohare-dist` - مطار أوهير بيبعد عن منطقة لوب التجارية حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A3%D9%88%D9%87%D9%8A%D8%B1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-2-ohare-dest` - مطار أوهير فيه رحلات مباشرة لكام وجهة في أمريكا الشمالية وغيرها؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A3%D9%88%D9%87%D9%8A%D8%B1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-3-ohare-2023` - مطار أوهير كان أكثر المطارات اتصالاً بالوجهات في العالم في عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A3%D9%88%D9%87%D9%8A%D8%B1_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-4-cai-airlines` - أكتر من كام شركة طيران بتستخدم مطار القاهرة الدولي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-5-cai-2023` - المجلس الدولي للمطارات اختار مطار القاهرة أفضل مطارات أفريقيا لعام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-6-bcn-dist` - مطار برشلونة بيبعد كام كيلومتر جنوب غرب المدينة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-7-pek-dist` - مطار بكين العاصمة بيبعد حوالي كام كيلومتر عن وسط المدينة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A8%D9%83%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-8-pek-rank` - مطار بكين العاصمة جاي في كام مرتبة عالميًا من ناحية الحركة الجوية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A8%D9%83%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-9-pek-flights` - مطار بكين العاصمة فيه حوالي كام ألف رحلة جوية سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%A8%D9%83%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-10-dxb-airlines` - مطار دبي بيستقطب أكتر من كام شركة طيران؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-11-dxb-dest` - شركات الطيران في مطار دبي بتغطي أكتر من كام وجهة حول العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-12-dxb-cap` - قدرة مطار دبي الاستيعابية حوالي كام مليون راكب سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-13-dxb-2024` - مطار دبي بقى بيربط أكتر من 260 وجهة عبر 6 قارات في سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%AF%D8%A8%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-14-ams-2021` - مطار سخيبول كان تالت أكتر مطار ازدحامًا في العالم للركاب الدوليين سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%B3%D8%AE%D9%8A%D8%A8%D9%88%D9%84_%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85
+- `use120-15-ams-area` - مطار سخيبول بيغطي مساحة كام فدان؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%B3%D8%AE%D9%8A%D8%A8%D9%88%D9%84_%D8%A3%D9%85%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D9%85
+- `use120-16-sin-airlines` - أكتر من كام شركة طيران بتشتغل داخل مطار شانغي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%B4%D8%A7%D9%86%D8%BA%D9%8A_%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use120-17-sin-dist` - مطار شانغي بيبعد حوالي كام كيلومتر شرق وسط سنغافورة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%B4%D8%A7%D9%86%D8%BA%D9%8A_%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use120-18-sin-2019` - كام مليون مسافر مر عبر مطار شانغي سنة 2019؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%B4%D8%A7%D9%86%D8%BA%D9%8A_%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use120-19-sin-rank` - مطار شانغي كان في الترتيب كام بين مطارات العالم سنة 2019 من حيث المسافرين؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D8%B4%D8%A7%D9%86%D8%BA%D9%8A_%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9
+- `use120-20-fra-pax` - أكتر من كام مليون مسافر بيمر بمطار فرانكفورت في السنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%81%D8%B1%D8%A7%D9%86%D9%83%D9%81%D9%88%D8%B1%D8%AA
+- `use120-21-fra-moves` - مطار فرانكفورت فيه حوالي كام صعود وهبوط طائرة في السنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%81%D8%B1%D8%A7%D9%86%D9%83%D9%81%D9%88%D8%B1%D8%AA
+- `use120-22-fra-airlines` - المسافرين في مطار فرانكفورت بيختاروا من بين كام شركة طيران؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%81%D8%B1%D8%A7%D9%86%D9%83%D9%81%D9%88%D8%B1%D8%AA
+- `use120-23-fra-dest` - مطار فرانكفورت بيوصل لحوالي كام وجهة في العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%81%D8%B1%D8%A7%D9%86%D9%83%D9%81%D9%88%D8%B1%D8%AA
+- `use120-24-kix-open` - مطار كانساي اتفتح في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%83%D8%A7%D9%86%D8%B3%D8%A7%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-25-kix-terminals` - مطار كانساي بيتكون من كام مبنى للركاب؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%83%D8%A7%D9%86%D8%B3%D8%A7%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-26-kix-hall` - أطول صالة مطار في العالم في كانساي طولها كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%83%D8%A7%D9%86%D8%B3%D8%A7%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-27-lhr-dist` - مطار هيثرو بيبعد كام كم عن وسط لندن؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%86%D8%AF%D9%86_%D9%87%D9%8A%D8%AB%D8%B1%D9%88
+- `use120-28-lhr-area` - مساحة أرض مطار هيثرو حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%86%D8%AF%D9%86_%D9%87%D9%8A%D8%AB%D8%B1%D9%88
+- `use120-29-lhr-runways` - مطار هيثرو حالياً فيه كام مدرج؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%86%D8%AF%D9%86_%D9%87%D9%8A%D8%AB%D8%B1%D9%88
+- `use120-30-lax-dist` - مطار لوس أنجلوس بيبعد حوالي كام كم جنوب غرب وسط المدينة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-31-lax-area` - مطار لوس أنجلوس مبني على كام فدان من الأرض؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-32-lax-runways` - مطار لوس أنجلوس فيه كام مدرج متوازي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use120-33-lax-2019` - عدد المسافرين في مطار لوس أنجلوس سنة 2019 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
