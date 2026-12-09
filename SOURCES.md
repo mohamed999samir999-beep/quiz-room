@@ -6555,3 +6555,349 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%86%D9%83%D9%88%D8%B1%D8%AF
 - `use127-23-concorde-2003` - طائرة كونكورد فضلت في الخدمة التجارية لحد عام كام؟  
   https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%86%D9%83%D9%88%D8%B1%D8%AF
+
+## معلومات مفيدة (44 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use128-1-volc-500` - كام بركان نشط تقريبًا موجود في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86
+- `use128-2-tsu-230k` - تسونامي المحيط الهندي سنة 2004 قتل أو فقد كام شخص على الأقل؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A
+- `use128-3-tsu-thucydides` - مين المؤرخ اليوناني القديم اللي اقترح إن موجات التسونامي مرتبطة بزلازل تحت الماء؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A
+- `use128-4-tsu-length` - أمواج التسونامي بتختلف عن الأمواج البحرية العادية لأن طول موجتها بيكون إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A
+- `use128-5-etna-3326` - جبل إتنا بيرتفع حوالي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use128-6-etna-alps` - إتنا أعلى جبل في إيطاليا، وموجود فين بالنسبة لجبال الألب؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use128-7-etna-area` - جبل إتنا بيغطي مساحة قد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use128-8-etna-catania` - في يوليو 2019 السلطات أغلقت مطارين في أي مدينة إيطالية بسبب نشاط إتنا؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D8%AA%D9%86%D8%A7
+- `use128-9-fuji-3776` - جبل فوجي بيرتفع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%88%D8%AC%D9%8A
+- `use128-10-fuji-name` - اليابانيين بينطقوا اسم جبل فوجي إزاي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%88%D8%AC%D9%8A
+- `use128-11-fuji-obs` - اليابانيين بنوا إيه على أعلى قمة جبل فوجي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%88%D8%AC%D9%8A
+- `use128-12-merapi-1548` - بركان جبل ميرابي بينشط بشكل منتظم من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%8A%D8%B1%D8%A7%D8%A8%D9%8A
+- `use128-13-merapi-1370` - أسوأ كارثة لثوران جبل ميرابي سنة 1930 راح ضحيتها كام شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%8A%D8%B1%D8%A7%D8%A8%D9%8A
+- `use128-14-merapi-jogja` - مدينة يوجياكرتا اللي على سفوح ميرابي على ارتفاع كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%85%D9%8A%D8%B1%D8%A7%D8%A8%D9%8A
+- `use128-15-ind-913` - قوة زلزال المحيط الهندي سنة 2004 كانت كام على مقياس العزم؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_2004
+- `use128-16-ind-date` - زلزال وتسونامي المحيط الهندي حصل في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_2004
+- `use128-17-ind-227k` - أمواج تسونامي 2004 قتلت كام شخص تقريبًا في 14 دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_2004
+- `use128-18-ind-third` - زلزال المحيط الهندي سنة 2004 ترتيبه إيه بين أكبر الزلازل المسجلة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_2004
+- `use128-19-ind-aid` - إجمالي التبرعات للضحايا وصل لكام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_2004
+- `use128-20-ind-banda` - أكبر عدد من القتلى في تسونامي 2004 كان في أي منطقة؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A_2004
+- `use128-21-toh-89` - قوة زلزال توهوكو سنة 2011 كانت كام على مقياس العزم؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%AA%D9%88%D9%87%D9%88%D9%83%D9%88_2011
+- `use128-22-toh-honshu` - قبل زلزال توهوكو بيومين حصل زلزال في نفس المكان تقريبًا بقوة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%AA%D9%88%D9%87%D9%88%D9%83%D9%88_2011
+- `use128-23-toh-373` - مركز زلزال توهوكو كان على بعد كام كم شمال شرق طوكيو؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%AA%D9%88%D9%87%D9%88%D9%83%D9%88_2011
+- `use128-24-toh-140` - سجلات الزلازل في اليابان بدأت قبل كام سنة من زلزال 2011؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%84%D8%B2%D8%A7%D9%84_%D9%88%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A_%D8%AA%D9%88%D9%87%D9%88%D9%83%D9%88_2011
+- `use128-25-krak-islands` - أرخبيل كراكاتوا بيتكون من كام جزيرة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7
+- `use128-27-krak-2018` - الانهيار الكبير في كراكاتوا أدى لتسونامي سنة 2018 في أي مضيق؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7
+- `use128-28-kilauea-five` - كيلاويا واحد من كام بركان بيتكون منهم أرخبيل هاواي؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%84%D8%A7%D9%88%D9%8A%D8%A7
+- `use128-29-kilauea-1920` - أكبر ثوران لكيلاويا سنة 1920 وصل ارتفاع الحمم لكام كيلومتر في الهوا؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%84%D8%A7%D9%88%D9%8A%D8%A7
+- `use128-30-kilauea-2000` - في مايو 2018 تم إجلاء كام شخص من ليلاني إستيتس؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%84%D8%A7%D9%88%D9%8A%D8%A7
+- `use128-31-richter-mw` - المؤسسات المتخصصة في الزلازل بتستخدم أي مقياس بدل مقياس ريختر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%B1%D9%8A%D8%AE%D8%AA%D8%B1
+- `use128-32-richter-who` - مين اللي طور مقياس ريختر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%B1%D9%8A%D8%AE%D8%AA%D8%B1
+- `use128-33-richter-45` - الزلازل بقوة كام أو أكتر تتقاس بالأجهزة في كل أنحاء العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D9%8A%D8%A7%D8%B3_%D8%B1%D9%8A%D8%AE%D8%AA%D8%B1
+- `use128-34-krak1883-1002` - الانفجار التالت يوم 27 أغسطس 1883 حصل الساعة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A7%D9%86_%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7_%D8%B3%D9%86%D8%A9_1883
+- `use128-35-krak1883-36417` - عدد الوفيات المنسوبة لثوران كراكاتوا 1883 كان كام على الأقل؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A7%D9%86_%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7_%D8%B3%D9%86%D8%A9_1883
+- `use128-36-krak1883-sound` - صوت انفجار كراكاتوا اتسمع على بعد كام كيلومتر في بيرث بأستراليا؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A7%D9%86_%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7_%D8%B3%D9%86%D8%A9_1883
+- `use128-37-krak1883-months` - ثوران كراكاتوا سنة 1883 استمر أكتر من كام شهر؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%88%D8%B1%D8%A7%D9%86_%D9%83%D8%B1%D8%A7%D9%83%D8%A7%D8%AA%D9%88%D8%A7_%D8%B3%D9%86%D8%A9_1883
+- `use128-38-vesuvius-79` - ثوران فيزوف سنة 79 بعد الميلاد دمر أي مدن رومانية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use128-39-vesuvius-century` - فيزوف هو البركان الوحيد في البر الأوروبي اللي اندلع خلال آخر كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use128-40-vesuvius-1000` - يُعتقد إن كام شخص ماتوا في ثوران فيزوف سنة 79؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use128-41-vesuvius-pliny` - مين بعت رسالتين للمؤرخ تاسيتس عن ثوران فيزوف؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use128-42-vesuvius-pop` - كام شخص تقريبًا بيعيشوا قريب من فيزوف؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D9%81%D9%8A%D8%B2%D9%88%D9%81
+- `use128-43-andreas-1200` - فالق سان أندرياس بيمتد بطول كام كم في كاليفورنيا؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%84%D9%82_%D8%B3%D8%A7%D9%86_%D8%A3%D9%86%D8%AF%D8%B1%D9%8A%D8%A7%D8%B3
+- `use128-44-andreas-1895` - الصدع اتعرف عليه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%84%D9%82_%D8%B3%D8%A7%D9%86_%D8%A3%D9%86%D8%AF%D8%B1%D9%8A%D8%A7%D8%B3
+- `use128-45-andreas-slip` - معدل الانزلاق على طول الصدع بين كام ملم في السنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%84%D9%82_%D8%B3%D8%A7%D9%86_%D8%A3%D9%86%D8%AF%D8%B1%D9%8A%D8%A7%D8%B3
+
+## معلومات مفيدة (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use129-1-rice-half` - الأرز بيعتبر الغذاء الرئيسي لأكتر من قد إيه من سكان العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D8%B2
+- `use129-2-farm-food` - الزراعة هي عملية إنتاج إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9
+- `use129-3-wheat-spike` - القمح بينتج حبوب مركبة على شكل إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%AD
+- `use129-4-wheat-once` - القمح بيتزرع في أكتر بلاد العالم كام مرة في السنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%AD
+- `use129-5-wheat-flour` - من القمح بنعمل إيه اللي منه بنعمل الخبز والكعك؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%85%D8%AD
+- `use129-6-cotton-75` - محصول القطن بيشكل حوالي كام في المية من المحاصيل اللي بتستعمل في صناعة الخيوط والأقمشة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use129-7-cotton-egypt` - أحسن أنواع القطن هو القطن المصري اللي بيتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use129-8-cotton-gin` - إيه اسم الخطوة اللي بتخلص زهرة القطن من البذور؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use129-9-cotton-hot` - القطن من نباتات أي مناطق؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D9%86
+- `use129-10-cane-brazil` - أكبر دولة مصدرة لقصب السكر هي إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%A8_%D8%A7%D9%84%D8%B3%D9%83%D8%B1
+- `use129-11-cane-beet` - بجانب قصب السكر، إيه المصدر التاني لاستخراج السكر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%A8_%D8%A7%D9%84%D8%B3%D9%83%D8%B1
+- `use129-12-cane-year` - قصب السكر بيظل في الأرض لمدة قد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%A8_%D8%A7%D9%84%D8%B3%D9%83%D8%B1
+- `use129-13-barley-70` - كام في المية من إنتاج الشعير في العالم بيتستخدم كعلف للحيوانات؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D9%8A%D8%B1
+- `use129-14-barley-149` - في سنة 2017 إنتاج الشعير في العالم كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D9%8A%D8%B1
+- `use129-15-potato-origin` - أصل البطاطا الوحيد كان في منطقة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7
+- `use129-16-potato-spain` - الإسبان صدّروا البطاطا لأوروبا في النصف التاني من أي قرن؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7
+- `use129-17-potato-tuber` - البطاطا محصول إيه وثماره بتنمو تحت الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7
+- `use129-18-grape-cluster` - عنقود العنب بيحتوي عادة من ست ثمرات لحد كام ثمرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8
+- `use129-19-grape-2440` - النقوش والرسومات اللي بتدل على معرفة العنب تاريخها بيرجع لسنة كام تقريبًا؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A8
+- `use129-20-olive-evergreen` - شجرة الزيتون من النباتات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AA%D9%88%D9%86
+- `use129-21-olive-holy` - الزيتون ليه قدسية خاصة في أي ديانات؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AA%D9%88%D9%86
+- `use129-22-palm-height` - ارتفاع شجرة النخيل بيوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-23-palm-age` - عمر النخلة ممكن يوصل لأكتر من كام سنة لو اترعت كويس؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-24-palm-fruit` - طول ثمرة التمر بيكون من كام سنتيمتر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-25-palm-genome` - جينوم النخيل موزع على كام زوج من الكروموسومات؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-26-palm-cultivars` - فيه أكتر من كام صنف مختلف من النخيل في العالم؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-27-palm-dates` - أدلة زراعة التمور في شبه الجزيرة العربية بترجع للألفية الكام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-28-palm-sugar` - نسبة السكر في التمرة المجففة بين كام في المية من الكتلة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%85%D8%B1
+- `use129-29-soy-5000` - فول الصويا بيتستخدم في الصين من كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%88%D9%8A%D8%A7
+- `use129-30-soy-crops` - فول الصويا بيتعتبر من المحاصيل إيه على المستوى العالمي؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%88%D9%8A%D8%A7
+- `use129-31-soy-aminos` - عدد الأحماض الأمينية الأساسية اللي فول الصويا بيحتوي عليها كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%88%D9%8A%D8%A7
+- `use129-32-cocoa-height` - شجرة الكاكاو بتوصل ارتفاعها لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
+- `use129-33-cocoa-4000` - شجرة الكاكاو كانت بتنمو في أمريكا الجنوبية من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%83%D8%A7%D9%88_%28%D8%B4%D8%AC%D8%B1%D8%A9%29
+- `use129-34-rubber-hevea` - أهم شجرة بيطلع منها المطاط الطبيعي اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B7
+- `use129-35-sesame-tahini` - من السمسم بعد عصره بيستخرجوا مادة بيضا أو سمرا اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D8%B3%D9%85
+- `use129-36-sesame-rahesh` - المطحون من السمسم بيتسمى إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D8%B3%D9%85
+
+## معلومات مفيدة (47 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use130-1-gulf-len` - طول الخليج العربي من خليج عمان لشط العرب كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use130-2-gulf-area` - مساحة الخليج العربي حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use130-3-gulf-depth` - عمق الخليج العربي مابيتجاوزش كام متر إلا في بعض الأماكن؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use130-4-gulf-states` - كام دولة بتطل على الخليج العربي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use130-5-gulf-coast` - طول الساحل العربي على الخليج العربي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A
+- `use130-6-bay-three` - الخليج مسطح مائي محاط باليابسة من كام جهة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC
+- `use130-7-bay-iceage` - أغلب الخلجان اتكونت بسبب ارتفاع مستوى سطح البحر في نهاية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC
+- `use130-8-bengal-largest` - إيه أكبر خليج مفتوح في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%A8%D9%86%D8%BA%D8%A7%D9%84
+- `use130-9-bengal-old` - خليج البنغال كان اسمه إيه زمان؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%A8%D9%86%D8%BA%D8%A7%D9%84
+- `use130-10-bengal-beach` - أطول شاطئ بحري في العالم اللي على خليج البنغال اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%A8%D9%86%D8%BA%D8%A7%D9%84
+- `use130-11-bengal-bengal` - منطقة البنغال على الحافة الشمالية للخليج بتضم ولاية هندية اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%A8%D9%86%D8%BA%D8%A7%D9%84
+- `use130-12-aqaba-only` - خليج العقبة هو المنفذ الوحيد على البحر الأحمر لفلسطين و... إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D9%82%D8%A8%D8%A9
+- `use130-13-mexico-age` - خليج المكسيك اتشكل من حوالي كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use130-14-mexico-current` - إيه التيار الدافئ القوي اللي بينشأ من خليج المكسيك؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use130-15-mexico-river` - أي نهر رئيسي في أمريكا الشمالية بيصب في خليج المكسيك؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use130-16-mexico-florida` - خليج المكسيك بيتصل بالمحيط الأطلسي عن طريق أي مضيق؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use130-17-mexico-katrina` - من أشهر الأعاصير العنيفة اللي بترب على خليج المكسيك إعصار إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use130-18-mexico-oil` - خليج المكسيك بيضم قد إيه من إجمالي إنتاج النفط في الولايات المتحدة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%8A%D9%83
+- `use130-19-sirte-len` - خليج سرت بيمتد بطول كام كيلومتر من بنغازي لمصراتة؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%B3%D8%B1%D8%AA
+- `use130-20-aden-mandab` - خليج عدن بيتصل بالبحر الأحمر عن طريق أي مضيق؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86
+- `use130-21-aden-reef` - كام في المية بس من ساحل اليمن على خليج عدن فيه شعاب مرجانية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86
+- `use130-22-aden-cities` - إيه أهم مدينتين صوماليتين على خليج عدن؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%B9%D8%AF%D9%86
+- `use130-23-guinea-river` - من الأنهار اللي بتصب في خليج غينيا نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%BA%D9%8A%D9%86%D9%8A%D8%A7
+- `use130-24-guinea-island` - من جزر خليج غينيا جزيرة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%BA%D9%8A%D9%86%D9%8A%D8%A7
+- `use130-25-guinea-ocean` - خليج غينيا موجود على ساحل أفريقيا على أي محيط؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D8%BA%D9%8A%D9%86%D9%8A%D8%A7
+- `use130-26-finland-city` - خليج فنلندا بيمتد لغاية مدينة إيه الروسية؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7
+- `use130-27-finland-caps` - إيه العاصمتين اللي بيتطلوا على خليج فنلندا؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7
+- `use130-28-gabes-jerba` - أي جزيرة تونسية موجودة جنوب شرق خليج قابس؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%82%D8%A7%D8%A8%D8%B3
+- `use130-29-gabes-sfax` - من أهم المدن الواقعة على خليج قابس مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%82%D8%A7%D8%A8%D8%B3
+- `use130-30-gabes-depth` - مياه خليج قابس ضحلة وعمقها كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%82%D8%A7%D8%A8%D8%B3
+- `use130-31-hudson-where` - خليج هدسون موجود فين؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%87%D8%AF%D8%B3%D9%88%D9%86
+- `use130-32-hudson-james` - إيه اسم الفرع الأصغر الجنوبي لخليج هدسون؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%AC_%D9%87%D8%AF%D8%B3%D9%88%D9%86
+- `use130-33-arabia-largest` - شبه الجزيرة العربية هي أكبر شبه جزيرة في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use130-34-arabia-rift` - شبه الجزيرة العربية اتكونت نتيجة تصدع للبحر الأحمر بين كام مليون سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use130-35-arabia-regions` - الجغرافيين العرب قسموا شبه الجزيرة العربية لكم إقليم رئيسي؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use130-37-sinai-moses` - الجبل اللي كلّم عليه النبي موسى ربه في سيناء اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B3%D9%8A%D9%86%D8%A7%D8%A1
+- `use130-38-kola-area` - شبه جزيرة كولا بتغطي مساحة كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%88%D9%84%D8%A7
+- `use130-39-kola-barents` - شبه جزيرة كولا بتتشارك في حدودها مع أي بحر من الشمال؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%88%D9%84%D8%A7
+- `use130-40-kola-peak` - أعلى قمم جبال شبه جزيرة كولا بتوصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%83%D9%88%D9%84%D8%A7
+- `use130-41-balkan-pop` - كام شخص تقريبًا بيعيشوا في منطقة البلقان؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%84%D9%82%D8%A7%D9%86
+- `use130-42-balkan-name` - منطقة البلقان اسمها جاي من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%84%D9%82%D8%A7%D9%86
+- `use130-43-crimea-area` - مساحة شبه جزيرة القرم كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B1%D9%85
+- `use130-44-crimea-yalta` - مؤتمر يالطا بين قادة الحلفاء سنة 1945 اتعقد في أي مدينة في القرم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%B1%D9%85
+- `use130-45-iberia-spain` - إسبانيا بتشكل كام في المية من شبه الجزيرة الإيبيرية؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D9%8A%D8%A8%D9%8A%D8%B1%D9%8A%D8%A9
+- `use130-46-iberia-pyrenees` - إيه الحد الطبيعي بين شبه الجزيرة الإيبيرية وأوروبا؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%87_%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D9%8A%D8%A8%D9%8A%D8%B1%D9%8A%D8%A9
+- `use130-47-yucatan-maya` - اسم يوقطان في لغة المايا القديمة معناه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%82%D8%B7%D8%A7%D9%86
+- `use130-48-yucatan-island` - أكبر جزيرة في خليج المكسيك اللي بتقابل شاطئ يوقطان اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%82%D8%B7%D8%A7%D9%86
+
+## معلومات مفيدة (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use131-1-sky-150` - المبنى بيتعد ناطحة سحاب لو ارتفاعه وصل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B7%D8%AD%D8%A9_%D8%B3%D8%AD%D8%A7%D8%A8
+- `use131-2-sky-chicago` - أي مدينة أمريكية بتتعد محل ميلاد ناطحات السحاب؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B7%D8%AD%D8%A9_%D8%B3%D8%AD%D8%A7%D8%A8
+- `use131-4-khalifa-start` - بناء برج خليفة بدأ في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use131-5-khalifa-oldname` - برج خليفة كان اسمه إيه قبل الافتتاح؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use131-6-khalifa-arch` - مين المهندس المعماري اللي صمم برج خليفة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use131-7-khalifa-y` - أرضية برج خليفة مصممة على شكل حرف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use131-8-khalifa-mosque` - تصميم برج خليفة مستمد من العمارة الإسلامية زي جامع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use131-10-eiffel-visitors` - عدد زوار برج إيفل في السنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use131-11-eiffel-41` - برج إيفل فضل كام سنة أعلى معلم في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use131-12-cn-553` - ارتفاع برج سي إن كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B3%D9%8A_%D8%A5%D9%86
+- `use131-13-cn-1976` - برج سي إن اكتمل بناؤه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B3%D9%8A_%D8%A5%D9%86
+- `use131-14-cn-32` - برج سي إن حمل الرقم القياسي لأطول مبنى حر الاستناد لمدة كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B3%D9%8A_%D8%A5%D9%86
+- `use131-15-cn-name` - اسم سي إن في الأصل بيرجع لشركة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%B3%D9%8A_%D8%A5%D9%86
+- `use131-16-canton-604` - طول برج كانتون كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%83%D8%A7%D9%86%D8%AA%D9%88%D9%86
+- `use131-17-canton-open` - برج كانتون بقى قيد التشغيل في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%83%D8%A7%D9%86%D8%AA%D9%88%D9%86
+- `use131-18-willis-cost` - بناء برج ويليس كلف كام دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%88%D9%8A%D9%84%D9%8A%D8%B3
+- `use131-19-taipei-floors` - كام طابق فوق الأرض في تايبيه 101؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D8%A8%D9%8A%D9%87_101
+- `use131-20-taipei-years` - تايبيه 101 كان أطول ناطحة سحاب في العالم بين أي سنتين؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D9%8A%D8%A8%D9%8A%D9%87_101
+- `use131-21-skytree-634` - ارتفاع طوكيو سكاي تري وصل كام متر في مارس 2011؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88_%D8%B3%D9%83%D8%A7%D9%8A_%D8%AA%D8%B1%D9%8A
+- `use131-22-skytree-name` - اسم طوكيو سكاي تري معناه الحرفي إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%88%D9%83%D9%8A%D9%88_%D8%B3%D9%83%D8%A7%D9%8A_%D8%AA%D8%B1%D9%8A
+- `use131-23-empire-102` - مبنى إمباير ستيت مكون من كام طابق؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D9%86%D9%89_%D8%A5%D9%85%D8%A8%D8%A7%D9%8A%D8%B1_%D8%B3%D8%AA%D9%8A%D8%AA
+- `use131-24-clock-601` - أطول برج في مجمع أبراج البيت في مكة بيوصل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9
+- `use131-25-clock-cost` - إنشاء مجموعة أبراج البيت كلف كام دولار؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9
+- `use131-26-clock-area` - مساحة مجموعة أبراج البيت كام متر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D8%B1%D8%A7%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9
+- `use131-27-petronas-floors` - عدد طوابق كل برج من برجي بتروناس كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC%D8%A7_%D8%A8%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3_%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85
+- `use131-28-petronas-height` - ارتفاع برجي بتروناس مع الهوائي كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC%D8%A7_%D8%A8%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3_%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85
+- `use131-29-petronas-years` - برجا بتروناس كانوا أطول برجين في العالم من سنة كام لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC%D8%A7_%D8%A8%D8%AA%D8%B1%D9%88%D9%86%D8%A7%D8%B3_%D8%A7%D9%84%D8%AA%D9%88%D8%A3%D9%85
+- `use131-30-ostankino-540` - طول برج أوستانكينو كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A3%D9%88%D8%B3%D8%AA%D8%A7%D9%86%D9%83%D9%8A%D9%86%D9%88
+- `use131-31-ostankino-1967` - بناء برج أوستانكينو اكتمل سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A3%D9%88%D8%B3%D8%AA%D8%A7%D9%86%D9%83%D9%8A%D9%86%D9%88
+- `use131-32-faisaliah-1997` - العمل في برج الفيصلية بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9
+- `use131-33-wtc1-1776` - مركز التجارة العالمي 1 ارتفاعه كام قدم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A_1
+- `use131-34-wtc1-name` - مركز التجارة العالمي 1 كان اسمه إيه قبل كده؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A_1
+- `use131-35-kl-420` - طول برج كوالالمبور كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%83%D9%88%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A8%D9%88%D8%B1
+- `use131-36-kl-open` - برج كوالالمبور اتفتح في أي تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D9%83%D9%88%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A8%D9%88%D8%B1
+- `use131-37-kingdom-2002` - مركز المملكة في الرياض اكتمل إنشاؤه سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9
+- `use131-38-kingdom-area` - مركز المملكة مبني على أرض مساحتها كام متر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9
