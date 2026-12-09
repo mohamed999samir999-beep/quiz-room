@@ -6901,3 +6901,74 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9
 - `use131-38-kingdom-area` - مركز المملكة مبني على أرض مساحتها كام متر مربع؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D9%83%D8%B2_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9
+
+## معلومات مفيدة (33 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use132-1-shawqi-title` - أحمد شوقي اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B4%D9%88%D9%82%D9%8A
+- `use132-2-hafez-title` - مين لقّب حافظ إبراهيم بلقب شاعر النيل؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D9%81%D8%B8_%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85
+- `use132-3-taha-title` - طه حسين اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use132-5-taha-nobel` - طه حسين اترشح لجائزة نوبل في الأدب كام مرة؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use132-6-taha-book` - كتاب مستقبل الثقافة في مصر لطه حسين صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D9%87_%D8%AD%D8%B3%D9%8A%D9%86
+- `use132-7-aqqad-books` - العقاد أضاف للمكتبة العربية كام كتاب؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%B3_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF
+- `use132-8-aqqad-born` - العقاد اتولد في أي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%B3_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF
+- `use132-9-aqqad-book` - الكتاب اللي أصدره العقاد مع المازني وهاجم فيه أحمد شوقي اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D8%A7%D8%B3_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF
+- `use132-10-mahfouz-nobel` - نجيب محفوظ كان أول أديب عربي يفوز بجائزة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use132-12-mahfouz-awlad` - رواية أولاد حارتنا لنجيب محفوظ صدرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8
+- `use132-13-hakim-play` - مسرحية توفيق الحكيم المشهورة اللي صدرت سنة 1933 اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%81%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D9%83%D9%8A%D9%85
+- `use132-15-gibran-prophet` - أشهر كتاب لجبران خليل جبران صدر سنة 1923 اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86
+- `use132-16-gibran-langs` - كتاب النبي لجبران اتترجم لكام لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86
+- `use132-17-gibran-born` - جبران خليل جبران اتولد في بلدة إيه في شمال لبنان؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86
+- `use132-18-gibran-return` - رفات جبران اتنقلت للبنان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D8%B1%D8%A7%D9%86_%D8%AE%D9%84%D9%8A%D9%84_%D8%AC%D8%A8%D8%B1%D8%A7%D9%86
+- `use132-19-idris-born` - يوسف إدريس اتولد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3
+- `use132-20-idris-psych` - يوسف إدريس تخصص سنة 1951 في أي فرع من الطب؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3
+- `use132-21-sibai-minister` - يوسف السباعي اتولى وزارة الثقافة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%B9%D9%8A
+- `use132-22-sibai-book` - من روايات يوسف السباعي رواية اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%B3%D9%81_%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%B9%D9%8A
+- `use132-23-ehsan-died` - إحسان عبد القدوس اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%AD%D8%B3%D8%A7%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%82%D8%AF%D9%88%D8%B3
+- `use132-24-mahmoud-books` - مصطفى محمود ألّف كام كتاب؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D9%85%D8%AD%D9%85%D9%88%D8%AF
+- `use132-25-mahmoud-tv` - برنامج مصطفى محمود التلفزيوني الشهير اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D9%85%D8%AD%D9%85%D9%88%D8%AF
+- `use132-26-mahmoud-mosque` - مسجد مصطفى محمود في الجيزة اتبنى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D9%85%D8%AD%D9%85%D9%88%D8%AF
+- `use132-28-nights-shahrazad` - مين اللي بتحكي القصص في قصة الإطار في ألف ليلة وليلة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81_%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D9%84%D9%8A%D9%84%D8%A9
+- `use132-29-nights-source` - قصة الإطار في ألف ليلة وليلة غالبًا اتاخدت من عمل فارسي اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%81_%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D9%84%D9%8A%D9%84%D8%A9
+- `use132-30-mis-date` - رواية البؤساء اتُنشرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%A4%D8%B3%D8%A7%D8%A1
+- `use132-31-mis-hero` - شخصية السجين السابق في رواية البؤساء اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%A4%D8%B3%D8%A7%D8%A1
+- `use132-32-war-author` - مين مؤلف رواية الحرب والسلم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D9%88%D8%A7%D9%84%D8%B3%D9%84%D9%85
+- `use132-33-crime-date` - رواية الجريمة والعقاب اتنشرت أول مرة سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%85%D8%A9_%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%A8
+- `use132-34-crime-hero` - بطل رواية الجريمة والعقاب اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%85%D8%A9_%D9%88%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%A8
+- `use132-35-solitude-date` - رواية مئة عام من العزلة اتنشرت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%A9_%D8%B9%D8%A7%D9%85_%D9%85%D9%86_%D8%A7%D9%84%D8%B9%D8%B2%D9%84%D8%A9
+- `use132-36-solitude-village` - القرية الخيالية اللي بتدور فيها أحداث مئة عام من العزلة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%A9_%D8%B9%D8%A7%D9%85_%D9%85%D9%86_%D8%A7%D9%84%D8%B9%D8%B2%D9%84%D8%A9
+- `use132-37-nuayma-died` - ميخائيل نعيمة اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%AE%D8%A7%D8%A6%D9%8A%D9%84_%D9%86%D8%B9%D9%8A%D9%85%D8%A9
