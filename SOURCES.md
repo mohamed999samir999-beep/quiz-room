@@ -5859,3 +5859,68 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A
 - `use117-29-air-6` - متحف الطيران والفضاء الوطني بيزوره أكتر من كام مليون شخص في السنة؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A
+
+## معلومات مفيدة (30 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use118-1-ox-1209` - أعمال الشغب اللي خلت علما أكسفورد يهربوا لكامبريدج كانت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A3%D9%83%D8%B3%D9%81%D9%88%D8%B1%D8%AF
+- `use118-2-azhar-970` - جامعة الأزهر أنشئت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use118-3-azhar-rank` - جامعة الأزهر احتلت كام مركز عالمي في مؤشر تايمز للتعليم العالي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use118-4-alex-1938` - تاريخ إنشاء جامعة الإسكندرية يرجع لسنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use118-5-alex-1942` - المرسوم الملكي بإنشاء جامعة فاروق الأول صدر سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9
+- `use118-6-khartoum-1902` - جامعة الخرطوم اتأسست سنة كام باسم كلية غوردون التذكارية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85
+- `use118-7-sorbonne-2018` - جامعة السوربون اتولدت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D8%A8%D9%88%D9%86
+- `use118-8-cairo-1827` - المدرسة الطبية بجامعة القاهرة اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use118-9-cairo-1908` - جامعة القاهرة اتأسست في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use118-10-cairo-1952` - جامعة فؤاد الأول بقت جامعة القاهرة بعد ثورة 23 يوليو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9
+- `use118-14-ksu-1957` - جامعة الملك سعود اتفتحت في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B3%D8%B9%D9%88%D8%AF
+- `use118-15-ksu-1` - حكومة السعودية خصصت لجامعة الملك سعود ما يعادل كام في المية من ميزانية الدولة سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B3%D8%B9%D9%88%D8%AF
+- `use118-16-princeton-1746` - جامعة برينستون اتأسست سنة كام باسم كلية نيو جيرسي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D8%B1%D9%8A%D9%86%D8%B3%D8%AA%D9%88%D9%86
+- `use118-17-princeton-1747` - جامعة برينستون اتنقلت لنيوآرك سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D8%B1%D9%8A%D9%86%D8%B3%D8%AA%D9%88%D9%86
+- `use118-18-princeton-1756` - جامعة برينستون استقرت في برنستون سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D8%B1%D9%8A%D9%86%D8%B3%D8%AA%D9%88%D9%86
+- `use118-19-pku-1898` - جامعة بكين اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%83%D9%8A%D9%86
+- `use118-20-pku-dept` - جامعة بكين فيها كام قسم؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%83%D9%8A%D9%86
+- `use118-21-pku-centers` - جامعة بكين فيها كام مركز بحوث؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%83%D9%8A%D9%86
+- `use118-22-pku-hosp` - كام مستشفى تابع لجامعة بكين؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%83%D9%8A%D9%86
+- `use118-23-bologna-1088` - جامعة بولونيا أقدم جامعة في أوروبا اتأسست سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7
+- `use118-24-bologna-23` - جامعة بولونيا بتضم كام كلية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7
+- `use118-25-bologna-students` - عدد الطلاب المسجلين في جامعة بولونيا حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7
+- `use118-26-bologna-1989` - جامعة بولونيا فتحت أقسام في مدن تانية من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7
+- `use118-29-stan-1893` - ليلاند ستانفورد اتوفى سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B3%D8%AA%D8%A7%D9%86%D9%81%D9%88%D8%B1%D8%AF
+- `use118-30-stan-1906` - زلزال سان فرانسيسكو اللي ضر الحرم الجامعي لستانفورد كان سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B3%D8%AA%D8%A7%D9%86%D9%81%D9%88%D8%B1%D8%AF
+- `use118-31-todai-fac` - جامعة طوكيو فيها كام كلية في المرحلة الأولى؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use118-32-todai-foreign` - جامعة طوكيو فيها كام طالب أجنبي؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use118-33-todai-staff` - عدد اللي بيعملوا في الأنشطة المرتبطة بالبحث والتدريس في جامعة طوكيو كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B7%D9%88%D9%83%D9%8A%D9%88
+- `use118-35-cam-2010` - جامعة كامبريدج احتلت المركز الأول في تصنيف QS سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%83%D8%A7%D9%85%D8%A8%D8%B1%D9%8A%D8%AF%D8%AC
+- `use118-37-cam-nobel` - جامعة كامبريدج حصلت على كام جائزة نوبل؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%83%D8%A7%D9%85%D8%A8%D8%B1%D9%8A%D8%AF%D8%AC
