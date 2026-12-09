@@ -7609,3 +7609,287 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%85%D8%A7%D8%AA
 - `use143-39-firuz-dates` - الفيروزآبادي عاش في الفترة الهجرية إيه؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D8%AF_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%81%D9%8A%D8%B1%D9%88%D8%B2%D8%A7%D8%A8%D8%A7%D8%AF%D9%8A
+
+## الطب والصيدلة عند العرب (36 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use144-1-sina-village` - ابن سينا اتولد في قرية اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use144-2-sina-dates` - ابن سينا اتولد سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use144-3-sina-books` - ابن سينا ألف كام كتاب في مواضيع مختلفة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use144-4-sina-name` - ابن سينا كان معروف عند الناس باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use144-5-sina-law` - كتاب القانون في الطب فضل المرجع الرئيسي في الطب لمدة كام قرن؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use144-6-zah-name` - الزهراوي بيتوصف بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%88%D9%8A
+- `use144-7-zah-book` - أشهر كتب الزهراوي اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%88%D9%8A
+- `use144-9-zah-blood` - الزهراوي كان أول من اكتشف الطبيعة الوراثية لمرض إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%88%D9%8A
+- `use144-10-zah-west` - الزهراوي معروف في الغرب باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B2%D9%87%D8%B1%D8%A7%D9%88%D9%8A
+- `use144-11-nafis-minor` - ابن النفيس بيعتبر مكتشف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3
+- `use144-12-nafis-egypt` - ابن النفيس اتعين في منصب إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3
+- `use144-14-law-vols` - القانون في الطب بينقسم لكام مجلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D8%B7%D8%A8
+- `use144-15-law-latin` - القانون في الطب اعتُمد مرجع لتدريس الطب في الجامعات لحد القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D8%B7%D8%A8
+- `use144-16-hawi-place` - كتاب الحاوي للرازي اطُبع لأول مرة سنة 1486 في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%A7%D9%88%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B7%D8%A8
+- `use144-18-bim-name` - كلمة بيمارستان بالفارسية معناها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86
+- `use144-19-bim-ottoman` - في العصر العثماني البيمارستان كان اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86
+- `use144-21-med-church` - الكنيسة الغربية فضلت تحرم صناعة الطب لحد القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A8_%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use144-22-med-women` - مين الطبيبتين اللي خدموا في بلاط الخليفة الموحدي أبو يوسف يعقوب المنصور؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A8_%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use144-23-med-start` - المسلمون بدأوا يطوروا نظام طبي قايم على التحليل العلمي في القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D8%A8_%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A9_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use144-24-baytar-born` - ابن البيطار اتولد في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1
+- `use144-25-baytar-book` - أشهر مؤلفات ابن البيطار إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1
+- `use144-26-baytar-settle` - ابن البيطار استقر في أنهي مدينة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%A7%D8%B1
+- `use144-27-zuhr-born` - ابن زهر اتولد سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B2%D9%87%D8%B1
+- `use144-28-zuhr-death` - ابن زهر اتوفى سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B2%D9%87%D8%B1
+- `use144-29-zuhr-europe` - ابن زهر كان معروف عند الأوروبيين باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B2%D9%87%D8%B1
+- `use144-30-zuhr-muwashahat` - ابن زهر كان ليه موشحات بتتغنى وبتتوصف بأنها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B2%D9%87%D8%B1
+- `use144-31-anat-def` - علم التشريح بيدرس إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%B1%D9%8A%D8%AD
+- `use144-32-anat-micro` - التشريح المجهري معروف كمان باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%B1%D9%8A%D8%AD
+- `use144-33-qal-parts` - مجموعة السلطان قلاوون بالقاهرة بتضم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86
+- `use144-34-qal-start` - قلاوون بدأ حكمه سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86
+- `use144-35-qal-street` - مجموعة قلاوون موجودة في أنهي شارع بالقاهرة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86
+- `use144-36-qal-dome` - البعض بيوصف قبة المنصور قلاوون بأنها تاني أجمل ضريح في العالم بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86
+- `use144-37-razi-death` - الرازي اتوفى سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A
+- `use144-40-razi-threads` - الرازي كان أول من ابتكر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A
+- `use144-41-razi-books` - الرازي ليه كام كتاب ومقال في مختلف جوانب العلوم؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A
+- `use144-42-razi-hospital` - الرازي عمل إيه في الري؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A
+
+## المدن الإسلامية التاريخية (32 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use145-1-samarra-capital` - سامراء كانت عاصمة الدولة العباسية بعد مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1
+- `use145-3-samarra-dist` - سامراء بتبعد عن بغداد كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1
+- `use145-5-qayr-first` - القيروان بتعتبر إيه في بلاد المغرب؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86
+- `use145-9-bukh-river` - بخارى بتجاور نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AE%D8%A7%D8%B1%D9%89
+- `use145-10-bukh-silk` - بخارى بتقع على طريق إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AE%D8%A7%D8%B1%D9%89
+- `use145-11-bukh-unesco` - الجزء القديم من بخارى اتعمله إعلان من اليونسكو بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%AE%D8%A7%D8%B1%D9%89
+- `use145-12-samq-rank` - سمرقند بتيجي في المرتبة الكام من حيث عدد السكان في أوزبكستان؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%85%D8%B1%D9%82%D9%86%D8%AF
+- `use145-14-tilim-dist` - تلمسان بتبعد عن العاصمة الجزائرية بكام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%85%D8%B3%D8%A7%D9%86
+- `use145-15-tilim-roman` - تلمسان كانت معروفة في العهد الروماني باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%85%D8%B3%D8%A7%D9%86
+- `use145-16-tilim-name` - اسم تلمسان اتسمى كده في بداية القرن الكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%85%D8%B3%D8%A7%D9%86
+- `use145-17-tilim-murabit` - مين أنشأ ضاحية تاقرارت سنة 1080؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%85%D8%B3%D8%A7%D9%86
+- `use145-18-mosul-rank` - الموصل بتيجي في المرتبة الكام من حيث السكان في العراق؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84
+- `use145-20-mosul-dam` - أكبر سد في العراق اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84
+- `use145-21-kufa-capital` - الكوفة كانت عاصمة الخلافة الإسلامية في زمن الخليفة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%88%D9%81%D8%A9
+- `use145-22-kufa-gov` - الكوفة بتتبع إداريًا محافظة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%88%D9%81%D8%A9
+- `use145-24-isf-river` - أصفهان بتقع على نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%81%D9%87%D8%A7%D9%86
+- `use145-25-isf-half` - الإيرانيين بيقولوا على أصفهان إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%81%D9%87%D8%A7%D9%86
+- `use145-26-bagh-builder` - مين بنى بغداد واتخذها عاصمة للدولة العباسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF
+- `use145-29-madinah-first` - المدينة المنورة بتعتبر إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use145-30-madinah-yathrib` - المدينة المنورة كانت معروفة قبل الإسلام باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9
+- `use145-31-basra-builder` - مين شيد البصرة في عهد عمر بن الخطاب؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9
+- `use145-33-basra-port` - البصرة بتبعتبر إيه للعراق؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9
+- `use145-34-nish-tahir` - مين طور نيسابور وأصلحها عام 830؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B3%D8%A7%D8%A8%D9%88%D8%B1
+- `use145-36-nish-mongol` - المغول دمروا نيسابور سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D8%B3%D8%A7%D8%A8%D9%88%D8%B1
+- `use145-38-shiraz-capitals` - شيراز كانت عاصمة لعدة دول منها؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D8%B1%D8%A7%D8%B2
+- `use145-39-shiraz-elev` - شيراز بترتفع عن سطح البحر كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%B4%D9%8A%D8%B1%D8%A7%D8%B2
+- `use145-40-fas-founder` - فاس اتأسست على يد مين؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use145-42-fas-new` - فاس الجديد اتأسست سنة كام على يد السلطان أبو يوسف يعقوب المنصور؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B3
+- `use145-43-qurt-river` - قرطبة بتقع على ضفة نهر إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use145-44-qurt-capital` - قرطبة كانت عاصمة للأندلس في عهد مين؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A8%D8%A9
+- `use145-45-makkah-dist` - مكة بتبعد عن المدينة المنورة بحوالي كام كيلومتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+- `use145-46-makkah-area` - مساحة مدينة مكة حوالي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%A9
+
+## الشعر الجاهلي وشعراؤه (35 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use146-1-suq-start` - بداية سوق عكاظ بترجع لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%B9%D9%83%D8%A7%D8%B8
+- `use146-4-suq-revive` - السعودية أعادت إحياء سوق عكاظ سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%B9%D9%83%D8%A7%D8%B8
+- `use146-5-mu-gold` - يقال إن المعلقات كانت بتتكتب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A7%D8%AA
+- `use146-6-mu-hammad` - مين أول من جمع القصائد السبع الطوال وسماها المعلقات؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A7%D8%AA
+- `use146-7-imru-rank` - امرؤ القيس بيتوصف بأنه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%85%D8%B1%D8%A4_%D8%A7%D9%84%D9%82%D9%8A%D8%B3
+- `use146-8-imru-tribe` - امرؤ القيس كان من قبيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%85%D8%B1%D8%A4_%D8%A7%D9%84%D9%82%D9%8A%D8%B3
+- `use146-9-imru-nick` - من ألقاب امرؤ القيس المذكورة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%85%D8%B1%D8%A4_%D8%A7%D9%84%D9%82%D9%8A%D8%B3
+- `use146-10-imru-city` - امرؤ القيس وصل في تنقله لمدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%85%D8%B1%D8%A4_%D8%A7%D9%84%D9%82%D9%8A%D8%B3
+- `use146-11-ant-ghazal` - عنترة اشتهر بغزله العفيف مع مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%AA%D8%B1%D8%A9_%D8%A8%D9%86_%D8%B4%D8%AF%D8%A7%D8%AF
+- `use146-12-ant-aghriba` - عنترة كان واحد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%AA%D8%B1%D8%A9_%D8%A8%D9%86_%D8%B4%D8%AF%D8%A7%D8%AF
+- `use146-13-ant-father` - أبو عنترة اعترف بيه وألحقه بنسبه إمتى؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%AA%D8%B1%D8%A9_%D8%A8%D9%86_%D8%B4%D8%AF%D8%A7%D8%AF
+- `use146-14-zuhayr-hakim` - زهير بن أبي سلمى بيتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D9%87%D9%8A%D8%B1_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B3%D9%84%D9%85%D9%89
+- `use146-15-tarafa-born` - طرفة بن العبد اتولد حوالي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%81%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A8%D8%AF
+- `use146-17-tarafa-region` - طرفة بن العبد كان من إقليم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%81%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A8%D8%AF
+- `use146-18-labid-sahaba` - لبيد بن ربيعة كان إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%8A%D8%AF_%D8%A8%D9%86_%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9
+- `use146-19-labid-poem` - لبيد قال في الإسلام كام بيت شعر؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%8A%D8%AF_%D8%A8%D9%86_%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9
+- `use146-20-labid-age` - عمر لبيد بن ربيعة كان كام سنة حسب صاحب الأغاني؟  
+  https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%8A%D8%AF_%D8%A8%D9%86_%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9
+- `use146-21-amr-born` - عمرو بن كلثوم اتولد فين؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D9%83%D9%84%D8%AB%D9%88%D9%85
+- `use146-22-amr-king` - الأخباريين بيزعموا إن عمرو بن كلثوم قتل الملك مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D9%83%D9%84%D8%AB%D9%88%D9%85
+- `use146-23-amr-numan` - عمرو بن كلثوم عاصر مين؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D9%83%D9%84%D8%AB%D9%88%D9%85
+- `use146-24-harith-tribe` - الحارث بن حلزة كان من عظماء قبيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%AB_%D8%A8%D9%86_%D8%AD%D9%84%D8%B2%D8%A9_%D8%A7%D9%84%D9%8A%D8%B4%D9%83%D8%B1%D9%8A
+- `use146-26-harith-death` - الحارث بن حلزة اتوفى سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%AB_%D8%A8%D9%86_%D8%AD%D9%84%D8%B2%D8%A9_%D8%A7%D9%84%D9%8A%D8%B4%D9%83%D8%B1%D9%8A
+- `use146-27-asha-nick` - الأعشى اتلقب كده ليه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B9%D8%B4%D9%89_%D9%82%D9%8A%D8%B3
+- `use146-28-asha-village` - الأعشى اتولد واتوفى في قرية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B9%D8%B4%D9%89_%D9%82%D9%8A%D8%B3
+- `use146-29-asha-sanjaja` - الأعشى كان بيغني بشعره فاتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%B9%D8%B4%D9%89_%D9%82%D9%8A%D8%B3
+- `use146-30-shanfara-lamiyya` - الشنفرى صاحب قصيدة اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%86%D9%81%D8%B1%D9%89_%D8%A7%D9%84%D8%A3%D8%B2%D8%AF%D9%8A
+- `use146-31-shanfara-jumps` - قفزات الشنفرى ليلة مقتله كانت الواحدة حوالي كام خطوة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%86%D9%81%D8%B1%D9%89_%D8%A7%D9%84%D8%A3%D8%B2%D8%AF%D9%8A
+- `use146-32-shanfara-killers` - مين قتل الشنفرى؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D9%86%D9%81%D8%B1%D9%89_%D8%A7%D9%84%D8%A3%D8%B2%D8%AF%D9%8A
+- `use146-33-urwa-nick` - عروة بن الورد اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B1%D9%88%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D8%B1%D8%AF
+- `use146-34-urwa-generous` - عبد الملك بن مروان قال إيه عن عروة بن الورد؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B1%D9%88%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D8%B1%D8%AF
+- `use146-35-urwa-steal` - عروة بن الورد كان بيسرق ليه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B1%D9%88%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D8%B1%D8%AF
+- `use146-36-basus-cause` - حرب البسوس قامت بعد قتل كليب لناقة كانت لمين؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%A8%D8%B3%D9%88%D8%B3
+- `use146-38-hassan-poet` - حسان بن ثابت بقى إيه بعد إسلامه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B3%D8%A7%D9%86_%D8%A8%D9%86_%D8%AB%D8%A7%D8%A8%D8%AA
+- `use146-40-jahili-def` - الأدب الجاهلي هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AF%D8%A8_%D8%AC%D8%A7%D9%87%D9%84%D9%8A
+- `use146-41-jahili-books` - من الكتب اللي جُمع فيها الشعر الجاهلي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AF%D8%A8_%D8%AC%D8%A7%D9%87%D9%84%D9%8A
+
+## الخيمياء والكيمياء عند العرب (29 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use147-1-jabir-birth` - جابر بن حيان اتولد على أشهر الروايات سنة كام هجرية؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%AD%D9%8A%D8%A7%D9%86
+- `use147-2-jabir-geber` - اسم جابر بن حيان اللي اتعرف بيه في أوروبا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%AD%D9%8A%D8%A7%D9%86
+- `use147-3-jabir-khaldun` - ابن خلدون وصف جابر بن حيان بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%AD%D9%8A%D8%A7%D9%86
+- `use147-4-alk-word` - كلمة خيمياء الإنجليزية (Alchemy) مستمدة من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use147-5-alk-500` - ينسب لجابر بن حيان كام كتاب تقريبًا؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use147-6-alk-method` - الكيميائيين المسلمين بيعتبروا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1_%D9%81%D9%8A_%D8%B9%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9
+- `use147-8-kim-goal` - من أهداف الخيميائيين تحويل الفلزات الوضيعة لفلزات إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
+- `use147-9-kim-egypt` - الخيمياء نشأت فين؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
+- `use147-10-kim-renaissance` - في أوروبا الخيميائيين لعبوا دور مهم بعد النهضة في القرن الكام؟  
+  https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
+- `use147-11-hajar-def` - حجر الفلاسفة هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%B3%D9%81%D8%A9
+- `use147-12-hajar-four` - جابر بن حيان قال إن للعناصر كام خاصية أساسية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%B3%D9%81%D8%A9
+- `use147-13-hajar-aqua` - جابر بن حيان اخترع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AC%D8%B1_%D8%A7%D9%84%D9%81%D9%84%D8%A7%D8%B3%D9%81%D8%A9
+- `use147-14-anbiq-def` - الإنبيق هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%A8%D9%8A%D9%82
+- `use147-15-anbiq-invent` - مين اخترع الإنبيق؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%A8%D9%8A%D9%82
+- `use147-16-anbiq-parts` - أبسط صور المقطرة بتتكون من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%A8%D9%8A%D9%82
+- `use147-17-taqtir-def` - التقطير بيفصل المواد على حسب اختلاف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D8%B7%D9%8A%D8%B1
+- `use147-18-taqtir-mai` - التقطير المائي بيبدأ بـ إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D8%B7%D9%8A%D8%B1
+- `use147-19-iksir-def` - إكسير الحياة بيرتبط بإيه في الأسطورة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%83%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9
+- `use147-20-iksir-thoth` - إكسير الحياة مرتبط بأسطورة أنهي إله مصري؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%83%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9
+- `use147-21-zujaj-type` - أكثر أنواع الزجاج شيوعًا عبر العصور اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AC%D8%A7%D8%AC
+- `use147-23-natron-def` - النطرون في المفهوم الحديث بيشير لكربونات الصوديوم إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%B7%D8%B1%D9%88%D9%86
+- `use147-24-bronze-mix` - البرونز سبيكة أساسها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%86%D8%B2
+- `use147-25-bronze-age` - بداية العصر البرونزي في أوراسيا الغربية بترجع لحوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%86%D8%B2
+- `use147-26-bronze-iron` - العصر الحديدي بدأ حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%86%D8%B2
+- `use147-27-maadin-types` - عدد أنواع المعادن حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%AF%D9%8A%D9%86
+- `use147-28-maadin-def` - التعدين هو إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%AF%D9%8A%D9%86
+- `use147-29-kim-jabir` - جابر بن حيان بيتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
+- `use147-30-kim-sanaa` - العرب كانوا بيسمّوا الكيمياء إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
+- `use147-31-kim-word` - كلمة كيمياء بتشتق من المصدر كمي ومعناه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1
