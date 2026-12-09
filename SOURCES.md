@@ -6141,3 +6141,72 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%A8%D8%B1%D8%A7%D9%86%D8%AA%D9%88
 - `use121-32-sw-50` - تقديرات عدد المتحدثين بالسواحلية بتتراوح بين حوالي كام؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AD%D9%84%D9%8A%D8%A9
+
+## معلومات مفيدة (32 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use122-1-ashur-2600` - مدينة آشور اتأسست نحو عام كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A2%D8%B4%D9%88%D8%B1
+- `use122-2-rome-27` - الإمبراطورية الرومانية بدأت من سنة 27 ق.م لحد كام ميلادية في مرحلتها الأولى؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9
+- `use122-3-rome-476` - روما فضلت العاصمة الاسمية لحد عام كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86%D9%8A%D8%A9
+- `use122-5-persia-550` - الإمبراطورية الفارسية الأولى اتأسست عام كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%D8%A9
+- `use122-6-umayyad-662` - الأمويون حكموا من سنة 41 هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9
+- `use122-7-umayyad-750` - حكم الدولة الأموية انتهى سنة 132 هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A%D8%A9
+- `use122-8-abbasid-747` - الثورة اللي قامت عليها الدولة العباسية انطلقت من خراسان سنة 129هـ الموافقة لسنة كام ميلادي  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use122-9-abbasid-1258` - الدولة العباسية الفعلية استمرت لحد سنة 656هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9
+- `use122-10-fatimid-912` - الفاطميون أسسوا مدينة المهدية سنة 300هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9
+- `use122-11-fatimid-969` - الفاطميون فتحوا مصر سنة 358هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9
+- `use122-12-fatimid-1171` - الدولة الفاطمية انتهت سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9
+- `use122-13-mamluk-1250` - حكم المماليك البحرية بدأ سنة 648 هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%88%D9%83%D9%8A%D8%A9
+- `use122-14-mamluk-1382` - حكم المماليك البحرية انتهى سنة 784 هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%88%D9%83%D9%8A%D8%A9
+- `use122-15-mamluk-1517` - حكم المماليك البرجية انتهى سنة 923 هـ الموافقة لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%88%D9%83%D9%8A%D8%A9
+- `use122-16-greece-600` - حضارة اليونان القديمة امتدت لحد نهاية العصور القديمة الكلاسيكية نحو سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use122-17-greece-338` - مقدونيا وحّدت مناطق اليونان بين سنتي كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use122-18-greece-323` - الإسكندر الأكبر اتوفى سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9
+- `use122-19-meso-10000` - تاريخ بلاد الرافدين بيرجع لحوالي كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A7%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%AF%D9%8A%D9%86
+- `use122-20-meso-4500` - الكتابة المسمارية اختُرعت حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A7%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%AF%D9%8A%D9%86
+- `use122-21-meso-3200` - الحد الفاصل بين عصور ما قبل التاريخ وعصور التاريخ في بلاد الرافدين كان سنة كام قبل الميلاد  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A7%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%AF%D9%8A%D9%86
+- `use122-22-maya-2000` - فترة ما قبل الكلاسيكية في حضارة المايا بدأت حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7
+- `use122-23-maya-900` - الفترة الكلاسيكية في حضارة المايا استمرت لحد سنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7
+- `use122-24-maya-3000` - عمر حضارة المايا بيتقدر بحوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7
+- `use122-25-maya-44` - عدد لغات المايا المختلفة النهارده حوالي كام لغة؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D9%8A%D8%A7
+- `use122-26-indus-3300` - حضارة وادي السند بدأت سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use122-27-indus-1900` - تمام نمو حضارة وادي السند كان بين 2600 و كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use122-28-indus-pop` - المدن الكبيرة في موهينجو دارو وهارابا وصلت لعدد سكان بين كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use122-29-indus-1861` - المسح الأثري للهند اتأسس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B3%D9%86%D8%AF
+- `use122-30-phoen-1500` - الحضارة الفينيقية انتشرت عبر البحر المتوسط بين سنة 1500 و كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%86%D9%8A%D9%82%D9%8A%D8%A7
+- `use122-31-phoen-1050` - الأبجدية الفينيقية استُخدمت حوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%86%D9%8A%D9%82%D9%8A%D8%A7
+- `use122-32-carth-15` - موقع قرطاج بيبعد كام كلم عن العاصمة التونسية؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A7%D8%AC
+- `use122-34-carth-1985` - موقع قرطاج اتصنف ضمن قائمة التراث العالمي سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A7%D8%AC
