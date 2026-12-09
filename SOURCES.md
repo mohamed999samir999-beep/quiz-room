@@ -6074,3 +6074,70 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
 - `use120-33-lax-2019` - عدد المسافرين في مطار لوس أنجلوس سنة 2019 كان كام؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%B7%D8%A7%D8%B1_%D9%84%D9%88%D8%B3_%D8%A3%D9%86%D8%AC%D9%84%D9%88%D8%B3_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+
+## معلومات مفيدة (31 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use121-1-am-27` - اللغة الأمهرية لغة لحوالي كام مليون مهاجر خارج إثيوبيا؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%87%D8%B1%D9%8A%D8%A9
+- `use121-2-en-59` - اللغة الإنجليزية رسمية في كام دولة مستقلة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9
+- `use121-3-en-70` - اللغة الإنجليزية بتمثل حوالي كام في المية من المتحدثين بفرع اللغات الجرمانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9
+- `use121-4-en-2005` - التقديرات قالت إن أكتر من ملياري متحدث بالإنجليزية في العالم من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9
+- `use121-5-en-28` - الكلمات الفرنسية بتشكل حوالي كام في المية من مفردات الإنجليزية الحديثة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9
+- `use121-6-pt-200` - البرتغالية في المرتبة السادسة بعدد المتكلمين بيها كلغة أم بأكتر من كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84%D9%8A%D8%A9
+- `use121-7-pt-188` - عدد المتكلمين بالبرتغالية في أمريكا الجنوبية حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84%D9%8A%D8%A9
+- `use121-8-pt-51` - المتكلمين بالبرتغالية في أمريكا الجنوبية بيمثلوا أكتر من كام في المية من سكان القارة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84%D9%8A%D8%A9
+- `use121-9-pt-9` - البرتغالية لغة رسمية في كام بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84%D9%8A%D8%A9
+- `use121-10-tr-83` - اللغة التركية لغة أم لقرابة كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9
+- `use121-11-tr-1300` - عمر النقوش والمخطوطات المكتوبة بالتركية حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9
+- `use121-12-tr-1928` - أتاتورك استبدل الأبجدية التركية العثمانية باللاتينية سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9
+- `use121-13-ru-258` - أكتر من كام مليون شخص بيتكلموا الروسية حول العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9
+- `use121-14-sa-1028` - ريجفدا مجموعة من كام ترنيمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B3%D9%86%D8%B3%D9%83%D8%B1%D9%8A%D8%AA%D9%8A%D8%A9
+- `use121-15-sa-1500` - ترنيمات ريجفدا اتألفت بين سنة 1500 و1200 قبل الميلاد، فبدأت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B3%D9%86%D8%B3%D9%83%D8%B1%D9%8A%D8%AA%D9%8A%D8%A9
+- `use121-16-sa-400` - الملاحم السنسكريتية كانت مستخدمة في شمال الهند بين 400 قبل الميلاد و300 م، فبدأت سنة كام ق  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B3%D9%86%D8%B3%D9%83%D8%B1%D9%8A%D8%AA%D9%8A%D8%A9
+- `use121-17-zh-12` - عدد اللي بيتكلموا الصينية كلغة أولى حوالي كام مليار؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9
+- `use121-18-zh-16` - المتكلمين بالصينية بيمثلوا حوالي كام في المية من سكان العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9
+- `use121-19-zh-980` - اللغة الماندرينية بيتكلمها كام مليون شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9
+- `use121-20-zh-1250` - أول السجلات للكتابة الصينية بترجع لسنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A%D8%A9
+- `use121-21-ar-467` - أكتر من كام مليون نسمة بيتكلموا اللغة العربية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use121-23-ar-18` - اليوم العالمي للغة العربية بييجي في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use121-24-ar-rank` - العربية بتحتل أي مركز من حيث اللغات الأكثر انتشارًا في العالم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use121-25-fa-86` - اللغة الفارسية بيتكلمها حوالي كام مليون نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%D8%A9
+- `use121-26-fa-651` - الفارسية الوسطى كانت لغة الإمبراطورية الساسانية في الفترة من 224 لسنة كام ميلادية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%D8%A9
+- `use121-27-fa-550` - الفارسية القديمة استُخدمت في الإمبراطورية الأخمينية من سنة 550 لحد كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%D8%A9
+- `use121-28-fa-4` - كام حرف اتضافوا للخط الفارسي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%D8%A9
+- `use121-29-eo-1887` - لودفيك زامنهوف أنشأ الإسبرانتو سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%A8%D8%B1%D8%A7%D9%86%D8%AA%D9%88
+- `use121-30-eo-80` - حوالي كام في المية من مفردات الإسبرانتو مشتقة من اللغات الرومانسية؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%A8%D8%B1%D8%A7%D9%86%D8%AA%D9%88
+- `use121-31-eo-2000` - عدد اللي بيتكلموا الإسبرانتو كلغة أم حوالي كام شخص؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%A8%D8%B1%D8%A7%D9%86%D8%AA%D9%88
+- `use121-32-sw-50` - تقديرات عدد المتحدثين بالسواحلية بتتراوح بين حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AD%D9%84%D9%8A%D8%A9
