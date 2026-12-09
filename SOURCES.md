@@ -9653,3 +9653,243 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7
 - `use173-33-delta-sediment` - الدلتا بتتكون من ترسيب إيه؟  
   https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D8%AA%D8%A7
+
+## العمارة الإسلامية (27 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use174-1-masjid-def` - المسجد دار عبادة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF
+- `use174-2-masjid-jami` - كل جامع مسجد وليس كل مسجد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF
+- `use174-3-masjid-adhan` - الصلاة في المسجد بيتنادى عليها بالأذان كام مرة في اليوم؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF
+- `use174-4-minaret-purpose` - المئذنة غرضها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%B0%D9%86%D8%A9
+- `use174-5-minaret-first` - أول مئذنة في الإسلام كانت في مسجد إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%B0%D9%86%D8%A9
+- `use174-6-minaret-16` - أول مئذنة في الإسلام اتبنت سنة كام للهجرة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A6%D8%B0%D9%86%D8%A9
+- `use174-7-dome-half` - القبة في أبسط أشكالها عبارة عن إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9
+- `use174-8-dome-element` - القبة عنصر من عناصر العمارة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D8%A9
+- `use174-9-mihrab-qibla` - المحراب بيدل على إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D8%A7%D8%A8
+- `use174-10-mihrab-shape` - شكل المحراب عادة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D8%A7%D8%A8
+- `use174-11-mashrabiya-first` - المشربية أصلها من مكة وأول من استخدمها مين؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9
+- `use174-12-mashrabiya-glass` - المشربية بتتبني من خشب منقوش ومبطن بإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9
+- `use174-13-mashrabiya-century` - المشربية بدأ ظهورها في القرن الكام هجري؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9
+- `use174-15-muqarnas-element` - المقرنصات من عناصر العمارة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B1%D9%86%D8%B5
+- `use174-16-arabesque-plants` - الأرابيسك نمط زخرفي بيقوم غالباً على إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AE%D8%B1%D9%81%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use174-17-arabesque-use` - الزخرفة العربية استخدمت في فنون إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AE%D8%B1%D9%81%D8%A9_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use174-18-iwan-three` - الإيوان محاط بسور من كام جهة؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D9%88%D8%A7%D9%86
+- `use174-19-iwan-pishtaq` - البوابة الرسمية للإيوان اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D9%88%D8%A7%D9%86
+- `use174-20-iwan-origin` - تكوين الإيوان إيراني في الأصل واتطور في بلاد الرافدين في القرن الكام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D9%88%D8%A7%D9%86
+- `use174-22-gypsum-common` - الجص أكتر معدن منتشر في الطبيعة من مجموعة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B5
+- `use174-23-mortar-bind` - الملاط بيستخدم لربط إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%A7%D8%B7
+- `use174-24-alhambra-430` - قصر الحمراء على بعد حوالي كام كم جنوب مدريد؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1
+- `use174-26-hassan-pearl` - مسجد السلطان حسن بيوصف بأنه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86
+- `use174-27-hassan-builder` - مين اللي أنشأ مسجد ومدرسة السلطان حسن؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86
+- `use174-28-hassan-four` - مسجد السلطان حسن بيتكون من مسجد ومدرسة لكام مذهب؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D8%AD%D8%B3%D9%86
+- `use174-29-azhar-970` - بناء الجامع الأزهر بدأ سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+- `use174-30-azhar-friday` - أول جمعة اتقامت في الجامع الأزهر كانت في رمضان سنة كام هجري؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1
+
+## علماء الحضارة الإسلامية (34 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use175-1-khw-fields` - الخوارزمي كان عالم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use175-2-khw-bayt` - الخوارزمي عمل في بيت الحكمة في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use175-3-khw-book` - أشهر كتب الخوارزمي في الرياضيات اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use175-4-khw-map` - المأمون عهد للخوارزمي برسم خريطة للأرض عمل فيها أكتر من كام جغرافي؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D9%88%D8%B3%D9%89_%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A
+- `use175-5-sina-origin` - ابن سينا عالم وطبيب مسلم من أصول إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use175-7-sina-title` - الغرب سموا ابن سينا إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B3%D9%8A%D9%86%D8%A7
+- `use175-9-haytham-light` - ابن الهيثم أثبت إن الضوء بييجي منين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85
+- `use175-10-haytham-camera` - مبادئ اختراع إيه بتتنسب لابن الهيثم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85
+- `use175-11-haytham-eye` - ابن الهيثم أول من شرّح إيه تشريح كامل؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85
+- `use175-12-biruni-book` - البيروني قال بدوران الأرض حول محورها في كتاب اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B1%D9%8A%D8%AD%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D9%8A%D8%B1%D9%88%D9%86%D9%8A
+- `use175-13-biruni-120` - البيروني صنف أكتر من كام كتاب؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B1%D9%8A%D8%AD%D8%A7%D9%86_%D8%A7%D9%84%D8%A8%D9%8A%D8%B1%D9%88%D9%86%D9%8A
+- `use175-14-jabir-chem` - أكتر مؤلفات جابر بن حيان كانت في علم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%AD%D9%8A%D8%A7%D9%86
+- `use175-15-jabir-practical` - كتب جابر بن حيان بتعتبر أول استخدام للكيمياء إيه في التاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86_%D8%AD%D9%8A%D8%A7%D9%86
+- `use175-16-khayyam-fields` - عمر الخيام كان عالم في إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85
+- `use175-17-khayyam-quatrains` - عمر الخيام مشهور برباعياته إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D9%85
+- `use175-18-battuta-tribe` - ابن بطوطة كان رحالة ومؤرخ وقاضي من قبيلة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A8%D8%B7%D9%88%D8%B7%D8%A9
+- `use175-21-idrisi-death` - الإدريسي اتولد في سبتة وتوفي فين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A
+- `use175-22-idrisi-geo` - الإدريسي بيتعتبر من مؤسسي علم إيه الحديث؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D9%8A%D8%B3%D9%8A
+- `use175-24-shatir-sundial` - ابن الشاطر صنع ساعة شمسية اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1
+- `use175-25-shatir-copernicus` - ابن الشاطر سبق فلكي اسمه إيه بقرون؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1
+- `use175-26-jazari-elephant` - اختراع ساعة الفيل بيتنسب لمين؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1%D9%8A
+- `use175-27-jazari-robots` - الجزري بيوصف بأنه أبو علم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1%D9%8A
+- `use175-28-jazari-city` - الجزري عمل رئيس المهندسين في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%B2%D8%B1%D9%8A
+- `use175-29-kindi-first` - الكندي بيتعد أول الفلاسفة المشائين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A
+- `use175-30-kindi-latin` - الكندي معروف عند الغرب باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A
+- `use175-31-farabi-second` - الفارابي اتلقب عند معاصريه بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%A7%D8%A8%D9%8A
+- `use175-32-rushd-latin` - ابن رشد معروف عند الأوروبيين باسم إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B1%D8%B4%D8%AF
+- `use175-33-rushd-marrakesh` - ابن رشد توفي في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%B1%D8%B4%D8%AF
+- `use175-34-nafis-circulation` - ابن النفيس بيتعتبر مكتشف إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3
+- `use175-35-nafis-egypt` - ابن النفيس اتعين رئيساً لأطباء إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3
+- `use175-36-thabit-number` - عدد ثابت بيتنسب لمين؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D8%A7%D8%A8%D8%AA_%D8%A8%D9%86_%D9%82%D8%B1%D8%A9
+- `use175-38-buzjani-940` - أبو الوفاء البوزجاني اتولد سنة كام ميلادي؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%88%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%A8%D9%88%D8%B2%D8%AC%D8%A7%D9%86%D9%8A
+- `use175-39-majid-title` - ابن ماجد اتلقب بإيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D8%A7%D8%AC%D8%AF
+- `use175-40-majid-julfar` - ابن ماجد ملاح وجغرافي عربي من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%85%D8%A7%D8%AC%D8%AF
+
+## المعالم والمنشآت الهندسية (24 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use176-1-eiffel-330` - برج إيفل برج حديدي ارتفاعه كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use176-3-eiffel-expo` - برج إيفل اتبنى بمناسبة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use176-4-eiffel-7m` - برج إيفل بيزوره كام مليون زائر سنوياً؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A5%D9%8A%D9%81%D9%84
+- `use176-5-wall-21196` - طول سور الصين العظيم حوالي كام كم؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use176-6-wall-2007` - سور الصين اختاروه من عجائب الدنيا السبع الجديدة في استطلاع سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use176-7-wall-defence` - سور الصين العظيم كان مشروع إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%B5%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85
+- `use176-8-pyramid-only` - الهرم الأكبر الأثر الوحيد الباقي من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use176-9-pyramid-2560` - بناء الهرم الأكبر بيرجع لحوالي سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use176-10-pyramid-khufu` - الهرم الأكبر اتبنى كمقبرة لفرعون اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1
+- `use176-12-taj-marble` - تاج محل ضريح اتبنى من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use176-13-taj-wife` - تاج محل بناه شاه جهان عشان يضم رفات مين؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use176-14-taj-agra` - تاج محل موجود في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%AC_%D9%85%D8%AD%D9%84
+- `use176-15-pisa-church` - برج بيزا هو برج جرس كاتدرائية مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use176-18-pisa-294` - سلم برج بيزا بيتألف من كام درجة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A8%D9%8A%D8%B2%D8%A7_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%84
+- `use176-19-goldengate-strait` - جسر البوابة الذهبية بيعبر مضيق اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9
+- `use176-20-goldengate-1937` - أعمال إنشاء جسر البوابة الذهبية انتهت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9
+- `use176-21-panama-oceans` - قناة بنما بتوصل بين محيطين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A8%D9%86%D9%85%D8%A7
+- `use176-26-burj-tallest` - برج خليفة أعلى إيه شيده الإنسان؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AE%D9%84%D9%8A%D9%81%D8%A9
+- `use176-27-liberty-gift` - تمثال الحرية هدية من دولة إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use176-28-liberty-eiffel` - مين اللي صمم الهيكل الإنشائي لتمثال الحرية؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9
+- `use176-29-opera-utzon` - دار أوبرا سيدني صممها مهندس دنماركي اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%B3%D9%8A%D8%AF%D9%86%D9%8A
+- `use176-30-channel-50` - نفق المانش بيربط بين أراضي دولتين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D9%82_%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%B4
+- `use176-31-skyscraper-150` - ارتفاع المبنى اللي بيتعد ناطحة سحاب أحياناً كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B7%D8%AD%D8%A9_%D8%B3%D8%AD%D8%A7%D8%A8
+- `use176-32-skyscraper-chicago` - ناطحات السحاب اتولدت في مدينة إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B7%D8%AD%D8%A9_%D8%B3%D8%AD%D8%A7%D8%A8
+
+## المعادن والطاقة (25 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use177-2-fe-abundance` - الحديد بيجي في المرتبة الكام في وفرة العناصر الكيميائية في الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use177-3-fe-1500` - استخراج الحديد من خاماته بيحتاج درجات حرارة توصل لكام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D8%AF
+- `use177-4-cu-color` - لون النحاس المميز إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use177-5-cu-conduct` - النحاس موصل جيد لإيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use177-6-cu-5000` - الإنسان صهر النحاس أول مرة بين كام سنة قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%AD%D8%A7%D8%B3
+- `use177-8-au-aqua` - الماء الملكي اللي بيأثر على الذهب بيتكون من حمضين إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use177-9-au-native` - الذهب في مكامنه بيوجد على شكله إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%B0%D9%87%D8%A8
+- `use177-10-ag-color` - لون الفضة بين إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B6%D8%A9
+- `use177-11-ag-conduct` - الفضة أعلى الفلزات في إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B6%D8%A9
+- `use177-12-al-common` - أكتر الفلزات انتشاراً في القشرة الأرضية إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
+- `use177-13-al-8` - الألومنيوم بيشكل حوالي كام في المية من كتلة سطح الأرض الصلب؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85
+- `use177-14-bronze-base` - البرونز سبيكة معدنية أساسها إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%86%D8%B2
+- `use177-15-bronze-tin` - البرونز بيضاف له حوالي 12% من إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%86%D8%B2
+- `use177-16-steel-mix` - الفولاذ خليط معدني من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0
+- `use177-17-steel-carbon` - نسبة الكربون في الفولاذ بين كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0
+- `use177-18-steel-cast` - لو الكربون زاد عن 2.1% الحديد بيبقى هش واسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0
+- `use177-19-mining-def` - التعدين عملية استخلاص إيه من باطن الأرض؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%AF%D9%8A%D9%86
+- `use177-20-salt-nacl` - ملح الطعام بيتكون أساساً من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use177-21-salt-halite` - بلورات ملح الطعام الطبيعية اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use177-22-salt-35` - ماء المحيط فيه حوالي كام جرام ملح لكل لتر؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%84%D8%AD_%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85
+- `use177-23-oil-hydro` - النفط كيميائياً مزيج معقد من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D8%B7
+- `use177-24-oil-crude` - النفط اللي بيستخرج من تحت الأرض اسمه إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%81%D8%B7
+- `use177-25-coal-color` - لون الفحم الحجري إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AD%D9%85_%D8%AD%D8%AC%D8%B1%D9%8A
+- `use177-26-coal-carbon` - الفحم الحجري بيتكون أساساً من إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AD%D9%85_%D8%AD%D8%AC%D8%B1%D9%8A
+- `use177-27-coal-peat` - الفحم بيتكون لما النباتات الميتة تتحلل وتصبح إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%AD%D9%85_%D8%AD%D8%AC%D8%B1%D9%8A
