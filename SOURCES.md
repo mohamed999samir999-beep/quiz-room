@@ -6358,3 +6358,66 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
 - `use124-38-ny-2015` - عدد اللي استخدموا مترو نيويورك سنة 2015 كان كام مليار راكب؟  
   https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%B1%D9%88_%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83
+
+## معلومات مفيدة (29 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use125-1-opec-1960` - أوبك اتأسست في كام تاريخ في بغداد؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use125-2-opec-1965` - مقر أوبك الرئيسي اتنقل لفيينا من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use125-3-opec-reserve` - نسبة احتياطيات البترول المؤكدة في دول أوبك من العالم بنهاية 2021 حوالي كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use125-4-opec-supply` - حصة أوبك من إمدادات البترول الخام حوالي كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%A8%D9%83
+- `use125-5-un-1945` - الأمم المتحدة اتأسست سنة كام بعد الحرب العالمية الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-6-un-sf` - كام دولة اجتمعت في سان فرانسيسكو سنة 1945 لصياغة ميثاق الأمم المتحدة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-7-un-charter` - ميثاق الأمم المتحدة اعتُمد في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-8-un-work` - الأمم المتحدة باشرت عملها في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-9-un-members` - عدد الدول الأعضاء في الأمم المتحدة بعد انضمام جنوب السودان سنة 2011 كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-10-eu-area` - المساحة الإجمالية لدول الاتحاد الأوروبي كام كيلومتر مربع؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use125-12-eu-1992` - معاهدة ماستريخت اللي اتأسس عليها الاتحاد الأوروبي اتمضت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A
+- `use125-13-wb-2000` - الأهداف الإنمائية للألفية اتمت الموافقة عليها من أعضاء الأمم المتحدة عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use125-14-wb-2022` - عدد نواب رئيس البنك الدولي سنة 2022 كان كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use125-15-ga-1946` - الدورة الأولى للجمعية العامة للأمم المتحدة اتعقدت في 10 كانون الثاني سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-16-ga-193` - عدد الدول الأعضاء في الأمم المتحدة النهارده كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-18-icrc-80` - اللجنة الدولية للصليب الأحمر ليها مراكز في حوالي كام بلد؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9_%D9%84%D9%84%D8%B5%D9%84%D9%8A%D8%A8_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use125-19-icrc-12000` - عدد الموظفين اللي بيعملوا مع اللجنة الدولية للصليب الأحمر أكتر من كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9_%D9%84%D9%84%D8%B5%D9%84%D9%8A%D8%A8_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1
+- `use125-20-al-1990` - جامعة الدول العربية كان مقرها في تونس من 1979 لحد سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use125-22-al-pop` - عدد سكان الوطن العربي سنة 2021 حوالي كام نسمة؟  
+  https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+- `use125-25-imf-1956` - الوجود الرسمي لصندوق النقد الدولي بدأ سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use125-26-imf-2016` - حقوق السحب الخاصة لصندوق النقد سنة 2016 كانت بقيمة كام مليار؟  
+  https://ar.wikipedia.org/wiki/%D8%B5%D9%86%D8%AF%D9%88%D9%82_%D8%A7%D9%84%D9%86%D9%82%D8%AF_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A
+- `use125-27-sc-1946` - أولى جلسات مجلس الأمن اتعقدت في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%84%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9_%D9%84%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-28-sc-peace` - بعثات حفظ السلام في مارس 2019 كانت بتضم أكتر من كام فرد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%84%D8%B3_%D8%A7%D9%84%D8%A3%D9%85%D9%86_%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9_%D9%84%D9%84%D8%A3%D9%85%D9%85_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9
+- `use125-30-icj-15` - محكمة العدل الدولية بتتألف من كام قاضياً؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use125-31-icj-178` - محكمة العدل الدولية نظرت في كام قضية لحد نوفمبر 2019؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%84_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9
+- `use125-32-fao-1945` - منظمة الأغذية والزراعة اتأسست في كام تاريخ في كيبك؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%A3%D8%BA%D8%B0%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9
+- `use125-34-fao-194` - عدد أعضاء منظمة الأغذية والزراعة لحد أغسطس 2013 كام دولة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%A3%D8%BA%D8%B0%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9
+- `use125-35-wto-1995` - منظمة التجارة العالمية بدأت عملياتها رسميًا في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
+- `use125-37-wto-98` - الدول الأعضاء في منظمة التجارة العالمية بتمثل أكتر من كام في المية من التجارة العالمية؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9
