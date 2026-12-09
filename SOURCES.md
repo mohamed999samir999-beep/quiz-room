@@ -6504,3 +6504,54 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%88%D8%A7%D9%86
 - `use126-43-aswanold-1926` - التعلية الثانية لخزان أسوان كانت عام كام؟  
   https://ar.wikipedia.org/wiki/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%88%D8%A7%D9%86
+
+## معلومات مفيدة (23 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use127-1-an225-wheels` - أنتونوف أن-225 ليها كام عجلة في كل جهة؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AA%D9%88%D9%86%D9%88%D9%81_%D8%A3%D9%86-225
+- `use127-2-an225-2022` - الطائرة الوحيدة الصالحة للخدمة من أنتونوف أن-225 اتضررت في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AA%D9%88%D9%86%D9%88%D9%81_%D8%A3%D9%86-225
+- `use127-3-a320-1988` - أول طائرة إيرباص إيه 320 اتسلمت سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_320
+- `use127-4-a350-2004` - التصميم الأولي لطائرة إيرباص إيه 350 اتقترح عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_350
+- `use127-5-a350-2006` - إيرباص انتقلت لتصميم جديد بالكامل لطائرة إيه 350 عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_350
+- `use127-6-a380-1988` - دراسات إيرباص لطائرة إيه 380 بدأت عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_380
+- `use127-7-a380-1990` - الإعلان عن مشروع إيرباص إيه 380 كان عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_380
+- `use127-8-a380-cost` - برنامج إيرباص إيه 380 اتطلق بقيمة كام مليار يورو؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_380
+- `use127-9-a380-usd` - قيمة برنامج إيرباص إيه 380 بالدولار كانت كام مليار؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_380
+- `use127-10-a380-2000` - إيرباص أطلقت برنامج إيه 380 في كام تاريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A8%D8%A7%D8%B5_%D8%A5%D9%8A%D9%87_380
+- `use127-11-b707-1958` - تصميم وبناء بوينغ 707 كان من العام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_707
+- `use127-12-b707-1979` - بناء بوينغ 707 استمر لحد عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_707
+- `use127-13-b707-cap` - القدرة الاستيعابية لطرازات بوينغ 707 بتوصل لحد كام راكب؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_707
+- `use127-14-b737-5000` - عدد اللي اتباع من طائرات بوينغ 737 حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_737
+- `use127-15-b747-years` - بوينغ 747 اتصنعت بين عامي كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_747
+- `use127-16-b747-30` - تصميم بوينغ 747 كان بهدف خفض تكلفة المقعد بنسبة كام في المية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_747
+- `use127-17-b747-1958` - طائرة بوينغ 707 دخلت الخدمة في كام شهر وسنة؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_747
+- `use127-18-b777-cap` - بوينغ 777 بتقدر تشيل لحد كام راكب في ثلاث درجات تجارية؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_777
+- `use127-19-b777-1989` - سلسلة طائرات بوينغ 777 اتعرضت أول مرة عام كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_777
+- `use127-20-b787-cap` - سعة بوينغ 787 بتتراوح لحد كام مسافر؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_787
+- `use127-21-b787-20` - استهلاك الوقود في بوينغ 787 بيقل بنسبة كام في المية عن بوينغ 767؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%8A%D9%86%D8%BA_787
+- `use127-22-concorde-1976` - طائرة كونكورد دخلت الخدمة التجارية من عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%86%D9%83%D9%88%D8%B1%D8%AF
+- `use127-23-concorde-2003` - طائرة كونكورد فضلت في الخدمة التجارية لحد عام كام؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%86%D9%83%D9%88%D8%B1%D8%AF
