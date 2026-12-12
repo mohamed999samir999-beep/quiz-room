@@ -10302,3 +10302,142 @@ Sources are Arabic Wikipedia articles read before writing; each `why` is a sente
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
 - `use184-31-blacksea-rivers` - أنهي نهر كبير بيصب في البحر الأسود بشكل رئيسي؟  
   https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF
+
+## حيوانات (22 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use185-1-panda-male` - وزن ذكر الباندا العملاقة حوالي كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%86%D8%AF%D8%A7_%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9
+- `use185-2-panda-bamboo` - أكل الباندا العملاقة تقريبًا كله إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%86%D8%AF%D8%A7_%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9
+- `use185-3-panda-captive` - حسب تقرير 2007، كام باندا كان بيعيش في الأسر داخل الصين؟  
+  https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%86%D8%AF%D8%A7_%D8%B9%D9%85%D9%84%D8%A7%D9%82%D8%A9
+- `use185-4-croc-length` - متوسط طول تمساح النيل بيوصل لحد كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use185-5-croc-weight` - وزن تمساح النيل حوالي كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+- `use185-6-whale-size` - طول الحوت الأزرق بيوصل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use185-7-dolphin-species` - عدد أنواع الدلافين حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use185-8-dolphin-speed` - بعض أنواع الدلافين بتوصل سرعتها المؤقتة لكام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use185-9-spider-threads` - عدد خيوط بيت العنكبوت بيوصل لكام خيط؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA
+- `use185-10-gazelle-speed` - بعض أنواع الغزلان بتركض بسرعة تصل لكام كيلومتر في الساعة؟  
+  https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D8%A7%D9%84
+- `use185-11-shark-size` - طول أكبر القروش البيضاء الكبيرة اللي اتلاقت وصل لكام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use185-12-goat-domestic` - الماعز من أوائل الحيوانات اللي استؤنست في إيران من حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B9%D8%B2
+- `use185-13-horse-chromosomes` - عدد أزواج الكروموسومات عند الفرس كام زوج؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B3
+- `use185-14-kingcobra-length` - طول ثعبان ملك الناشرات بيوصل كام متر؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B4%D8%B1_%28%D8%AB%D8%B9%D8%A8%D8%A7%D9%86%29
+- `use185-15-cobra-indian` - طول الناشر الهندي المكتمل النمو حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%B4%D8%B1_%28%D8%AB%D8%B9%D8%A8%D8%A7%D9%86%29
+- `use185-16-elephant-status` - الفيل الإفريقي مدرج في القائمة الحمراء كأنواع ضعيفة من سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%84_%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A
+- `use185-17-whale-antarctic` - عدد الحيتان الزرقاء في المنطقة القطبية الجنوبية قبل صيد الحيتان كان قرابة كام حوت؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%88%D8%AA_%D8%A3%D8%B2%D8%B1%D9%82
+- `use185-18-dolphin-captive` - عدد حيتان الأوركا في الأسر حوالي كام حوت؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D9%84%D9%81%D9%8A%D9%86
+- `use185-19-spider-morocco` - عدد أنواع العناكب المعروفة في المغرب حوالي كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA
+- `use185-20-ant-biomass` - النمل يمكن يشكل نسبة كام في المية من الكتلة الحيوية للطيور والثدييات البرية؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%84
+- `use185-21-shark-maturity` - القرش الأبيض الكبير بيوصل للنضج الجنسي عند عمر كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B4_%D8%A3%D8%A8%D9%8A%D8%B6_%D9%83%D8%A8%D9%8A%D8%B1
+- `use185-22-croc-giant` - العينات الأضخم من تمساح النيل اللي طولها 6.1 متر بتوصل وزنها كام كيلوجرام؟  
+  https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%B3%D8%A7%D8%AD_%D8%A7%D9%84%D9%86%D9%8A%D9%84
+
+## اختراعات واكتشافات (11 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use186-1-loco-first` - أول قاطرة بخارية عملها ريتشارد تريفيثيك كان اسمها إيه؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%B7%D8%B1%D8%A9_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%D8%A9
+- `use186-2-loco-load` - في أول تجربة للقاطرة سنة 1804 جرت حمولة وزنها كام طن؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%B7%D8%B1%D8%A9_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%D8%A9
+- `use186-4-steam-watt` - مين مخترع المحرك البخاري؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use186-5-bulb-hours` - أول مصباح كهربائي عملي لإديسون فضل شغال كام ساعة متواصلة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%A8%D8%A7%D8%AD_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A
+- `use186-7-pigeon-species` - فصيلة الحمام بتشمل كام نوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D9%85%D9%8A%D8%A9
+- `use186-8-pigeon-fledge` - فراخ الحمام بتسيب العش بعد كام يوم؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D9%85%D9%8A%D8%A9
+- `use186-9-chicken-domestic` - الدجاج اتدجّن لأول مرة من حوالي كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D8%A7%D8%AC
+- `use186-10-cat-breeds` - عدد سلالات القطط اللي اتحددت حوالي كام؟  
+  https://ar.wikipedia.org/wiki/%D9%82%D8%B7
+- `use186-11-plane-lilienthal` - محاولات ليلينتال للطيران سنة كام بتعتبر بداية الطيران المأهول؟  
+  https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9
+- `use186-12-steam-hp` - الكيلوواط بيساوي كام حصان؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%B1%D9%83_%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A
+- `use186-13-pigeon-fly` - فراخ الحمام بتبقى قادرة على الطيران عند عمر كام أسبوع؟  
+  https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%A7%D9%85%D9%8A%D8%A9
+
+## فلك (29 questions, معلومات مفيدة)
+
+Sources are Arabic Wikipedia articles read before writing; each `why` is a sentence from the page, and every `why` was machine-checked as a verbatim word-for-word run from its own page text. Pre-ship check on every row: conversion direction, each number paired with its year/population, nothing phrased as advice.
+
+- `use187-1-uranus-discovery` - مين أعلن اكتشاف كوكب أورانوس سنة 1781؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use187-2-uranus-cold` - أورانوس غلافه الجوي هو الأبرد في المجموعة الشمسية بحرارة حوالي كام كلفن؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use187-4-mars-moons` - إيه اسم قمري المريخ؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use187-5-saturn-galileo` - مين أول من رصد كوكب زحل بالمقراب؟  
+  https://ar.wikipedia.org/wiki/%D8%B2%D8%AD%D9%84
+- `use187-6-mercury-probe` - إيه أول مسبار فضائي زار كوكب عطارد؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use187-7-neptune-moons` - عدد الأقمار التابعة لنبتون اللي اتحددت كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use187-8-eclipse-duration` - مرحلة الكسوف الكلي بتتراوح بين دقيقتين وكام دقيقة في أحسن الأحوال؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B3%D9%88%D9%81_%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use187-9-eclipse-shadow` - قطر بقعة ظل القمر على الأرض بيوصل لحد كام كيلومتر في أحسن الأحوال؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D8%B3%D9%88%D9%81_%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+- `use187-10-blackhole-first` - مين لقى أول حل رياضي للنسبية العامة بيميز الثقب الأسود سنة 1916؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%82%D8%A8_%D8%A3%D8%B3%D9%88%D8%AF
+- `use187-11-blackhole-sgra` - الرامي A في قلب درب التبانة فيه ثقب أسود كتلته تقارب كام مليون كتلة شمسية؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%82%D8%A8_%D8%A3%D8%B3%D9%88%D8%AF
+- `use187-12-blackhole-ligo` - تحالف ليغو أعلن أول اكتشاف مباشر لموجات الجاذبية في فبراير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%82%D8%A8_%D8%A3%D8%B3%D9%88%D8%AF
+- `use187-13-milkyway-stars` - درب التبانة بتحوي بين 200 و400 إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D9%86%D8%A9
+- `use187-15-comet-period` - مذنب هالي بيظهر من الأرض كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D9%86%D8%A8_%D9%87%D8%A7%D9%84%D9%8A
+- `use187-16-comet-next` - مذنب هالي هيظهر تاني في منتصف سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D9%86%D8%A8_%D9%87%D8%A7%D9%84%D9%8A
+- `use187-17-comet-halley-name` - مين حدد دورات مذنب هالي الأولى سنة 1705؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D9%86%D8%A8_%D9%87%D8%A7%D9%84%D9%8A
+- `use187-18-andromeda-stars` - مجرة المرأة المسلسلة بتحوي حوالي كام نجم؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A9_%28%D9%85%D8%AC%D8%B1%D8%A9%29
+- `use187-19-andromeda-sufi` - مين أول من وصف مجرة المرأة المسلسلة رسميًا سنة 964؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A9_%28%D9%85%D8%AC%D8%B1%D8%A9%29
+- `use187-20-squirrel-genera` - فصيلة السنجابيات بتتكون من كام جنس؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%AC%D8%A7%D8%A8%D9%8A%D8%A7%D8%AA
+- `use187-21-mercury-precession` - حضيض مدار عطارد بيتغير بمعدل 43 دقيقة قوسية في كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D8%B9%D8%B7%D8%A7%D8%B1%D8%AF
+- `use187-22-mars-temp` - درجة حرارة سطح المريخ العليا بتوصل كام درجة مئوية؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE
+- `use187-23-neptune-orbit` - نبتون بيكمل دورة حول الشمس كل كام سنة؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use187-24-neptune-voyager` - مركبة فوياجر 2 حلقت قرب نبتون في أغسطس سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D9%86%D8%A8%D8%AA%D9%88%D9%86
+- `use187-25-jupiter-bright` - المشتري تالت الأجرام تألقًا في سماء الليل بعد إيه؟  
+  https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A
+- `use187-26-uranus-winds` - سرعة الرياح على أورانوس ممكن توصل كام متر في الثانية؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use187-27-uranus-voyager` - مسبار فوياجر 2 اقترب من أورانوس لأقصى درجة في يناير سنة كام؟  
+  https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3
+- `use187-28-ly-minute` - الضوء بيقطع كام مليون كيلومتر في الدقيقة؟  
+  https://ar.wikipedia.org/wiki/%D8%B3%D9%86%D8%A9_%D8%B6%D9%88%D8%A6%D9%8A%D8%A9
+- `use187-29-blackhole-11` - حتى ديسمبر 2018 اتلقى كام موجة من موجات الجاذبية؟  
+  https://ar.wikipedia.org/wiki/%D8%AB%D9%82%D8%A8_%D8%A3%D8%B3%D9%88%D8%AF
+- `use187-30-vesta-eye` - أنهي كويكب هو الوحيد اللي ينفع يتشاف بالعين المجردة؟  
+  https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%8A%D9%83%D8%A8
+- `use187-31-comet-240bc` - عودة مذنب هالي اتسجلت من قبل علماء الفلك على الأقل من سنة كام قبل الميلاد؟  
+  https://ar.wikipedia.org/wiki/%D9%85%D8%B0%D9%86%D8%A8_%D9%87%D8%A7%D9%84%D9%8A
